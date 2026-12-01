@@ -1,0 +1,189 @@
+{
+  "key": "services--cosmetic",
+  "route": "/services/cosmetic/",
+  "file": "services/cosmetic/index.html",
+  "title": "Cosmetic Dentistry",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"mega-head\" href=\"/services/cosmetic/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Cosmetic Dentistry | Lyneham Dental Care, Canberra",
+    "metaDescription": "Refine the appearance of your smile with teeth whitening and porcelain veneers at Lyneham Dental Care, Canberra: considered, consultation-led care. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--cosmetic/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "value": "Cosmetic"
+        },
+        "f6": {
+          "value": "Services"
+        },
+        "f7": {
+          "value": "Cosmetic <em>dentistry</em>"
+        },
+        "f8": {
+          "value": "Many people come to us simply wishing to feel a little more at ease with their smile, perhaps after years of everyday staining, a chip that has begun to bother them, or teeth that have never sat quite as they would like. Whatever the reason, we are happy to talk it through."
+        },
+        "f9": {
+          "value": "We will always be candid about what is realistic and what will genuinely suit you, and every cosmetic treatment begins with a relaxed consultation rather than any pressure to proceed. Results vary from person to person, and we will explain what to expect, and anything you should be aware of, before you decide."
+        },
+        "f10": {
+          "value": "Book a consultation"
+        },
+        "f11": {
+          "value": "Call {{site:phone}}"
+        },
+        "f12": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": "A smiling woman in the dental chair while her dentist checks her smile"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--cosmetic/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Cosmetic"
+        },
+        "f2": {
+          "value": "In this <em>category</em>"
+        },
+        "f3": {
+          "href": "/services/cosmetic/teeth-whitening/"
+        },
+        "f4": {
+          "src": "/images/svc-whitening.webp",
+          "alt": ""
+        },
+        "f5": {
+          "value": "Cosmetic"
+        },
+        "f6": {
+          "value": "Teeth Whitening"
+        },
+        "f7": {
+          "value": "Teeth whitening is a refined and straightforward way to lighten the colour of your teeth and freshen your smile, whether in preparation for a special occasion, or simply to address the gradual discolouration that comes with everyday life."
+        },
+        "f8": {
+          "href": "/services/cosmetic/veneers/"
+        },
+        "f9": {
+          "src": "/images/svc-veneers.webp",
+          "alt": ""
+        },
+        "f10": {
+          "value": "Cosmetic"
+        },
+        "f11": {
+          "value": "Porcelain Veneers"
+        },
+        "f12": {
+          "value": "Porcelain veneers are thin, custom-made shells of tooth-coloured ceramic, designed and bonded to the front of a tooth to refine its colour, shape or size."
+        },
+        "f13": {
+          "href": "/services/cosmetic/clear-aligners/"
+        },
+        "f14": {
+          "src": "/images/svc-clear-aligners.webp",
+          "alt": ""
+        },
+        "f15": {
+          "value": "Cosmetic"
+        },
+        "f16": {
+          "value": "Clear Aligners"
+        },
+        "f17": {
+          "value": "Clear aligners are a series of thin, removable trays that gradually move teeth into a new position."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--cosmetic/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "Crowns, which can also refine the appearance of a tooth, are covered under our restorative care: see Single-Visit Crowns and Crowns &amp; Bridges."
+        },
+        "f4": {
+          "value": "Book a consultation"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--cosmetic/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    }
+  ]
+}

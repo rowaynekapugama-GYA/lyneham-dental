@@ -1,0 +1,33 @@
+{
+  "404/s1": {
+    "label": "Page not found message",
+    "block": "notFound",
+    "html": "<section class=\"blk blk-404\" data-block=\"notFound\"><div class=\"container\">\n  <p class=\"big\" aria-hidden=\"true\">{{f1}}</p><h1>{{f2}}</h1>\n  <p class=\"lead\" style=\"margin:16px auto 28px;max-width:46ch\">{{f3}}</p>\n  <div class=\"book-pair \"><a class=\"btn btn-primary\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f4}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f5}}</a></div>\n  <p style=\"margin-top:24px\">{{f6}}</p>\n</div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f2": {
+        "type": "rich",
+        "label": "Main heading"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Link wording"
+      },
+      "f6": {
+        "type": "rich",
+        "label": "Paragraph"
+      }
+    }
+  }
+}

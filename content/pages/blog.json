@@ -1,0 +1,106 @@
+{
+  "key": "blog",
+  "route": "/blog/",
+  "file": "blog/index.html",
+  "title": "Dental Health Blog",
+  "group": "Main pages",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"nav-link\" href=\"/blog/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dental Health Blog | Lyneham Dental Care, Canberra",
+    "metaDescription": "Thoughtful oral health advice, treatment guides and practice news from the team at Lyneham Dental Care in Canberra. Read our latest articles.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": null,
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "blog/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Blog"
+        },
+        "f4": {
+          "value": "Blog"
+        },
+        "f5": {
+          "value": "News and advice from our <em>team</em>"
+        },
+        "f6": {
+          "value": "Good dental care does not begin and end in the chair. A little understanding goes a long way, and this is where we share it. From practical oral health advice to helpful guides on common treatments, our blog is written by the team at Lyneham Dental Care to help you look after your smile with confidence."
+        },
+        "f7": {
+          "value": "Here you will find seasonal tips, answers to the questions we are asked most often, news from the practice, and the occasional reminder of the small habits that make the biggest difference. Whatever brings you here, we hope you leave knowing a little more than when you arrived."
+        },
+        "f8": {
+          "value": "Please do remember that our articles offer general information rather than personal advice: every smile is different, and nothing here replaces a proper conversation with your dentist. If something you read raises a question about your own teeth, we would be glad to help."
+        },
+        "f9": {
+          "src": "/images/svc-preventative.webp",
+          "alt": "A woman smiling while brushing her teeth at the bathroom mirror"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "blog/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Articles are on the <em>way</em>"
+        },
+        "f2": {
+          "value": "Articles will appear here, newest first."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "blog/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "Ready to look after your <em>smile?</em>"
+        },
+        "f4": {
+          "value": "If something you have read has prompted a question about your own teeth, we would be glad to help. Arranging a visit is simple: our team is only a phone call away."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

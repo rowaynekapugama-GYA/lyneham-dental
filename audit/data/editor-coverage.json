@@ -1,0 +1,296 @@
+{
+ "404": {
+  "texts": [],
+  "images": [],
+  "total": 48,
+  "covered": 48,
+  "imgs": 1
+ },
+ "about-us": {
+  "texts": [],
+  "images": [],
+  "total": 112,
+  "covered": 112,
+  "imgs": 9
+ },
+ "blog": {
+  "texts": [],
+  "images": [],
+  "total": 56,
+  "covered": 56,
+  "imgs": 3
+ },
+ "book-online": {
+  "texts": [],
+  "images": [],
+  "total": 52,
+  "covered": 52,
+  "imgs": 1
+ },
+ "contact": {
+  "texts": [],
+  "images": [],
+  "total": 94,
+  "covered": 94,
+  "imgs": 3
+ },
+ "dentist-ainslie": {
+  "texts": [],
+  "images": [],
+  "total": 112,
+  "covered": 112,
+  "imgs": 7
+ },
+ "dentist-braddon": {
+  "texts": [],
+  "images": [],
+  "total": 112,
+  "covered": 112,
+  "imgs": 7
+ },
+ "dentist-dickson": {
+  "texts": [],
+  "images": [],
+  "total": 111,
+  "covered": 111,
+  "imgs": 7
+ },
+ "dentist-downer": {
+  "texts": [],
+  "images": [],
+  "total": 112,
+  "covered": 112,
+  "imgs": 7
+ },
+ "dentist-oconnor": {
+  "texts": [],
+  "images": [],
+  "total": 112,
+  "covered": 112,
+  "imgs": 7
+ },
+ "dentist-watson": {
+  "texts": [],
+  "images": [],
+  "total": 111,
+  "covered": 111,
+  "imgs": 7
+ },
+ "fees-and-payment-options": {
+  "texts": [],
+  "images": [],
+  "total": 76,
+  "covered": 76,
+  "imgs": 3
+ },
+ "home": {
+  "texts": [],
+  "images": [],
+  "total": 144,
+  "covered": 144,
+  "imgs": 12
+ },
+ "our-team": {
+  "texts": [],
+  "images": [],
+  "total": 84,
+  "covered": 84,
+  "imgs": 7
+ },
+ "our-team--dr-hung-ting-lin": {
+  "texts": [],
+  "images": [],
+  "total": 77,
+  "covered": 77,
+  "imgs": 6
+ },
+ "our-team--dr-kaitlyn-beers": {
+  "texts": [],
+  "images": [],
+  "total": 77,
+  "covered": 77,
+  "imgs": 6
+ },
+ "our-team--dr-patrick-huang": {
+  "texts": [],
+  "images": [],
+  "total": 77,
+  "covered": 77,
+  "imgs": 6
+ },
+ "our-team--dr-teresa-viengkhou": {
+  "texts": [],
+  "images": [],
+  "total": 77,
+  "covered": 77,
+  "imgs": 6
+ },
+ "patient-information": {
+  "texts": [],
+  "images": [],
+  "total": 84,
+  "covered": 84,
+  "imgs": 3
+ },
+ "privacy-policy": {
+  "texts": [],
+  "images": [],
+  "total": 130,
+  "covered": 130,
+  "imgs": 1
+ },
+ "services": {
+  "texts": [],
+  "images": [],
+  "total": 104,
+  "covered": 104,
+  "imgs": 8
+ },
+ "services--cosmetic": {
+  "texts": [],
+  "images": [],
+  "total": 74,
+  "covered": 74,
+  "imgs": 6
+ },
+ "services--cosmetic--clear-aligners": {
+  "texts": [],
+  "images": [],
+  "total": 93,
+  "covered": 93,
+  "imgs": 6
+ },
+ "services--cosmetic--teeth-whitening": {
+  "texts": [],
+  "images": [],
+  "total": 106,
+  "covered": 106,
+  "imgs": 6
+ },
+ "services--cosmetic--veneers": {
+  "texts": [],
+  "images": [],
+  "total": 97,
+  "covered": 97,
+  "imgs": 6
+ },
+ "services--general": {
+  "texts": [],
+  "images": [],
+  "total": 79,
+  "covered": 79,
+  "imgs": 8
+ },
+ "services--general--dental-emergencies": {
+  "texts": [],
+  "images": [],
+  "total": 100,
+  "covered": 100,
+  "imgs": 7
+ },
+ "services--general--extractions": {
+  "texts": [],
+  "images": [],
+  "total": 99,
+  "covered": 99,
+  "imgs": 7
+ },
+ "services--general--fillings": {
+  "texts": [],
+  "images": [],
+  "total": 97,
+  "covered": 97,
+  "imgs": 7
+ },
+ "services--general--grinding-clenching-tmj": {
+  "texts": [],
+  "images": [],
+  "total": 102,
+  "covered": 102,
+  "imgs": 8
+ },
+ "services--general--snoring-mandibular-advancement-splint": {
+  "texts": [],
+  "images": [],
+  "total": 105,
+  "covered": 105,
+  "imgs": 7
+ },
+ "services--preventative": {
+  "texts": [],
+  "images": [],
+  "total": 76,
+  "covered": 76,
+  "imgs": 7
+ },
+ "services--preventative--check-up-and-clean": {
+  "texts": [],
+  "images": [],
+  "total": 93,
+  "covered": 93,
+  "imgs": 6
+ },
+ "services--preventative--childrens-dentistry": {
+  "texts": [],
+  "images": [],
+  "total": 97,
+  "covered": 97,
+  "imgs": 6
+ },
+ "services--preventative--fissure-sealants": {
+  "texts": [],
+  "images": [],
+  "total": 94,
+  "covered": 94,
+  "imgs": 6
+ },
+ "services--preventative--mouthguards": {
+  "texts": [],
+  "images": [],
+  "total": 94,
+  "covered": 94,
+  "imgs": 6
+ },
+ "services--restorative": {
+  "texts": [],
+  "images": [],
+  "total": 79,
+  "covered": 79,
+  "imgs": 8
+ },
+ "services--restorative--cerec-one-visit-crowns": {
+  "texts": [],
+  "images": [],
+  "total": 96,
+  "covered": 96,
+  "imgs": 6
+ },
+ "services--restorative--crowns-and-bridges": {
+  "texts": [],
+  "images": [],
+  "total": 96,
+  "covered": 96,
+  "imgs": 6
+ },
+ "services--restorative--implant-restorations": {
+  "texts": [],
+  "images": [],
+  "total": 95,
+  "covered": 95,
+  "imgs": 6
+ },
+ "services--restorative--inlays-and-onlays": {
+  "texts": [],
+  "images": [],
+  "total": 96,
+  "covered": 96,
+  "imgs": 6
+ },
+ "services--restorative--root-canal-treatment": {
+  "texts": [],
+  "images": [],
+  "total": 101,
+  "covered": 101,
+  "imgs": 7
+ }
+}

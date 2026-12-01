@@ -1,0 +1,263 @@
+{
+  "key": "services--restorative--implant-restorations",
+  "route": "/services/restorative/implant-restorations/",
+  "file": "services/restorative/implant-restorations/index.html",
+  "title": "Implant Restorations",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/restorative/implant-restorations/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Implant Restorations | Lyneham Dental Care, Canberra",
+    "metaDescription": "Implant restorations at Lyneham Dental Care, Canberra: crowns and bridges made to fit on dental implants and replace missing teeth. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--restorative--implant-restorations/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/restorative/"
+        },
+        "f6": {
+          "value": "Restorative"
+        },
+        "f7": {
+          "value": "Implant restorations"
+        },
+        "f8": {
+          "value": "Restorative"
+        },
+        "f9": {
+          "value": "Implant <em>restorations</em>"
+        },
+        "f10": {
+          "value": "A dental implant replaces the root of a missing tooth. Once it has settled, it needs a crown or a bridge on top to bring back the look and function of a natural tooth. We restore dental implants with crowns and bridges made to match your smile, so that you can eat and speak with confidence again."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-implant-restorations.webp",
+          "alt": "Patient looking at her smile in a hand mirror in a dental chair",
+          "srcset": "/images/svc-implant-restorations-800.webp 800w, /images/svc-implant-restorations-1200.webp 1200w, /images/svc-implant-restorations.webp 1600w"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--restorative--implant-restorations/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Implant Restorations"
+        },
+        "f2": {
+          "value": "What an implant restoration is"
+        },
+        "f3": {
+          "value": "An implant restoration is the part of the tooth you see. A small connecting piece is attached to the implant, and a crown, or a bridge across more than one implant, is fitted to it. It is made to match the shade and shape of your surrounding teeth, so that it blends naturally with your smile."
+        },
+        "f4": {
+          "value": "Crowns and bridges on implants"
+        },
+        "f5": {
+          "value": "Where one tooth is missing, a single crown can be fitted to one implant. Where several teeth are missing, a bridge supported by implants may be an option. The right approach depends on the number and position of the implants, your bite, and the health of the surrounding teeth and gums. You can read more on our <a href=\"/services/restorative/crowns-and-bridges/\">Crowns and Bridges</a> page."
+        },
+        "f6": {
+          "value": "Is it right for you?"
+        },
+        "f7": {
+          "value": "Your dentist will examine the implant and the gum and bone around it, take any imaging needed, and explain your options clearly before any treatment begins. We do not place implants at the practice. The implant itself is placed by a surgeon or specialist, and we then make and fit the crown or bridge that goes on it. If you are still considering an implant to replace a missing tooth, we are happy to talk through your options with you."
+        },
+        "f8": {
+          "value": "Caring for an implant restoration"
+        },
+        "f9": {
+          "value": "Implant crowns and bridges are cared for much like natural teeth. Brushing twice a day, cleaning between the teeth and around the implant each day, and regular check-ups all help keep the gum and bone around the implant healthy. We will show you how to clean around your restoration and check it at each visit."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--restorative--implant-restorations/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Implant Restorations"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "What is the difference between an implant crown and a regular crown?"
+        },
+        "f4": {
+          "value": "A regular crown fits over your own tooth, while an implant crown is fitted to a dental implant that replaces the root of the tooth. Both are made to match the shade and shape of your surrounding teeth."
+        },
+        "f5": {
+          "value": "How long does an implant restoration last?"
+        },
+        "f6": {
+          "value": "With good care, implant crowns and bridges can last many years. Their lifespan depends on factors such as your oral health, your bite and your habits, and we will check them at your regular visits."
+        },
+        "f7": {
+          "value": "Will my implant restoration look natural?"
+        },
+        "f8": {
+          "value": "It is designed to match the shade and shape of your surrounding teeth, so that it blends naturally with your smile."
+        },
+        "f9": {
+          "value": "How do I look after my implant crown or bridge?"
+        },
+        "f10": {
+          "value": "Clean around it as carefully as you would your natural teeth, including between the teeth and along the gum line. We will show you the tools and techniques that suit your restoration."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--restorative--implant-restorations/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--restorative--implant-restorations/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More restorative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/restorative/"
+        },
+        "f4": {
+          "value": "All restorative care"
+        },
+        "f5": {
+          "href": "/services/restorative/crowns-and-bridges/"
+        },
+        "f6": {
+          "src": "/images/svc-crowns-bridges.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Restorative"
+        },
+        "f8": {
+          "value": "Crowns and Bridges"
+        },
+        "f9": {
+          "value": "When a tooth needs more support than a filling can offer, or a gap has been left by a missing tooth, crowns and bridges are two well-established ways to restore your smile to full strength."
+        },
+        "f10": {
+          "href": "/services/restorative/cerec-one-visit-crowns/"
+        },
+        "f11": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Restorative"
+        },
+        "f13": {
+          "value": "Single-Visit Ceramic Crowns"
+        },
+        "f14": {
+          "value": "A crown is a tailored cap that fits over a damaged or weakened tooth, restoring its strength and appearance and protecting what remains."
+        },
+        "f15": {
+          "href": "/services/restorative/inlays-and-onlays/"
+        },
+        "f16": {
+          "src": "/images/svc-inlays-onlays.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Restorative"
+        },
+        "f18": {
+          "value": "Inlays and Onlays"
+        },
+        "f19": {
+          "value": "Inlays and onlays occupy the middle ground between a filling and a crown."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--restorative--implant-restorations/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

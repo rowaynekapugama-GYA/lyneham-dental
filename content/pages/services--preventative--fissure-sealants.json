@@ -1,0 +1,271 @@
+{
+  "key": "services--preventative--fissure-sealants",
+  "route": "/services/preventative/fissure-sealants/",
+  "file": "services/preventative/fissure-sealants/index.html",
+  "title": "Fissure Sealants",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/preventative/fissure-sealants/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Fissure Sealants | Lyneham Dental Care, Canberra",
+    "metaDescription": "Fissure sealants offer simple, protective care for deep grooves in the back teeth, helping to prevent decay in children and adults. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--preventative--fissure-sealants/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/preventative/"
+        },
+        "f6": {
+          "value": "Preventative"
+        },
+        "f7": {
+          "value": "Fissure sealants"
+        },
+        "f8": {
+          "value": "Preventative"
+        },
+        "f9": {
+          "value": "Fissure <em>sealants</em>"
+        },
+        "f10": {
+          "value": "The back teeth carry natural grooves, known as fissures, that help with chewing. They are a perfectly normal feature of every smile, but when they are particularly deep or narrow, they can be difficult to clean thoroughly, even with careful brushing. Food and bacteria can settle into them, which makes these grooves one of the more common places for decay to begin. Fissure sealants offer a simple, preventative way to address this."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-fissure-sealants.webp",
+          "alt": "A smiling woman in the dental chair during an examination"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--preventative--fissure-sealants/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Fissure Sealants"
+        },
+        "f2": {
+          "value": "What a sealant is"
+        },
+        "f3": {
+          "value": "A fissure sealant is a thin protective coating applied over the grooves of a tooth, smoothing the surface so that it is easier to keep clean and harder for decay-causing bacteria to take hold. It is a preventative measure, quietly working in the background to help a healthy tooth stay that way."
+        },
+        "f4": {
+          "value": "What to expect during treatment"
+        },
+        "f5": {
+          "value": "Applying a sealant is quick and comfortable, and involves no drilling and no anaesthetic. Your dentist will first clean and prepare the tooth, then carefully apply the sealant material and set it in place. The whole process takes only a few minutes per tooth, which makes it especially well suited to children, though adults with deep grooves can benefit too."
+        },
+        "f6": {
+          "value": "Who benefits most"
+        },
+        "f7": {
+          "value": "Sealing teeth early, particularly in childhood, soon after the adult back teeth come through, offers the greatest protective benefit, as it helps prevent decay before it ever has a chance to start. That said, sealants are not only for children: adults whose back teeth have deep, hard-to-clean grooves may also find them worthwhile. Your dentist will assess whether sealants are appropriate for you or your child as part of a routine examination."
+        },
+        "f8": {
+          "value": "Sealants as part of preventative care"
+        },
+        "f9": {
+          "value": "It is worth remembering that a sealant is one helpful tool among several, rather than a substitute for good everyday habits. Regular brushing, daily flossing, a sensible diet and routine check-ups all remain essential. Used alongside these, sealants can be a sensible and cost-effective way to help protect vulnerable teeth for the long term."
+        },
+        "f10": {
+          "value": "Many parents are pleasantly surprised by how quick and uneventful the appointment is: there is no need to numb the area, and most children take it entirely in their stride. If you are weighing up whether sealants are worthwhile for your family, we are always glad to talk it through and explain what we would recommend, and why."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--preventative--fissure-sealants/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Fissure Sealants"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Are fissure sealants only for children?"
+        },
+        "f4": {
+          "value": "No. While they are most commonly applied to children's adult back teeth soon after they come through, adults with deep or hard-to-clean grooves can benefit too. Your dentist will advise whether they would help you."
+        },
+        "f5": {
+          "value": "Does having a sealant applied hurt?"
+        },
+        "f6": {
+          "value": "Not at all. The process involves no drilling and no anaesthetic. Your dentist simply cleans the tooth and applies the protective coating, which takes only a few minutes."
+        },
+        "f7": {
+          "value": "How long do fissure sealants last?"
+        },
+        "f8": {
+          "value": "Sealants can last for several years, though they do wear over time. We check them at your regular visits and can reapply or top them up if needed."
+        },
+        "f9": {
+          "value": "Do sealants mean my child won't get cavities?"
+        },
+        "f10": {
+          "value": "Sealants significantly help protect the grooves of the back teeth, but they are not a guarantee against decay and do not protect other surfaces. Good brushing, flossing, a sensible diet and regular check-ups all remain important."
+        },
+        "f11": {
+          "value": "Can sealants be placed over an existing cavity?"
+        },
+        "f12": {
+          "value": "Sealants are a preventative measure for healthy teeth. If a tooth already has decay, your dentist will discuss the most appropriate treatment with you instead."
+        },
+        "f13": {
+          "value": "How much do fissure sealants cost?"
+        },
+        "f14": {
+          "value": "The cost depends on how many teeth are involved. We are always happy to discuss this with you beforehand, and eligible children may be able to access sealants through the Child Dental Benefits Schedule."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--preventative--fissure-sealants/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--preventative--fissure-sealants/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More preventative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/preventative/"
+        },
+        "f4": {
+          "value": "All preventative care"
+        },
+        "f5": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f6": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Preventative"
+        },
+        "f8": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f9": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        },
+        "f10": {
+          "href": "/services/preventative/childrens-dentistry/"
+        },
+        "f11": {
+          "src": "/images/svc-childrens.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Preventative"
+        },
+        "f13": {
+          "value": "Children's Dentistry"
+        },
+        "f14": {
+          "value": "A child's early experiences at the dentist shape their attitude to oral health for the rest of their life."
+        },
+        "f15": {
+          "href": "/services/preventative/mouthguards/"
+        },
+        "f16": {
+          "src": "/images/svc-mouthguards.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Preventative"
+        },
+        "f18": {
+          "value": "Custom Mouthguards"
+        },
+        "f19": {
+          "value": "For anyone who plays sport, a well-made mouthguard is one of the simplest and most worthwhile ways to protect a smile."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--preventative--fissure-sealants/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

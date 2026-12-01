@@ -1,6 +1,6 @@
 # Lyneham Dental Care: go-live runbook
 
-Moving `lynehamdentalcare.com.au` from the old Drupal 7 site (built by Agileware) to this Vercel site. Updated 1 December 2026 for v1.8.0.
+Moving `lynehamdentalcare.com.au` from the old Drupal 7 site (built by Agileware) to this Vercel site. Updated 1 December 2026 for v2.0.0 (the client dashboard): the dashboard steps are section 0 and section 3, steps 3a and 14a.
 
 GYA does the switch. Nothing has been changed at the registrar, the DNS host or in Vercel's domains or settings. The docs folder is kept off the live site (`.vercelignore`).
 
@@ -28,6 +28,27 @@ Runs on a Mac from the working copy, and changes nothing:
     bash docs/check-golive.sh live                                   # straight after the switch
 
 If the preview has Vercel Deployment Protection switched on, `pre` will see 401s. Run it with protection off, or check the same addresses in a browser.
+
+## 0. The dashboard, before go-live
+
+The full setup is in `README-CMS.md`. In order, all on the staging address (`https://lyneham-dental.vercel.app`):
+
+1. In Vercel (project `lyneham-dental`), check Build and Deployment: Framework Preset Next.js, Output Directory **not** overridden, Root Directory empty (`vercel.json` sets the rest).
+2. Storage: create a **Neon** Postgres store (region Sydney, ap-southeast-2) and a **Blob** store (public, Sydney), and connect both to the project (Production and Preview). They add `DATABASE_URL` and `BLOB_READ_WRITE_TOKEN`.
+3. Environment Variables (Production and Preview): `PAYLOAD_SECRET` (a new random 48-character string), `NEXT_PUBLIC_SERVER_URL` = `https://lyneham-dental.vercel.app`, `ALLOW_FIRST_USER` = `true`. Keep the SMTP2GO variables as they are.
+4. Git, Deploy Hooks: create `Publish website` on branch `main`, and put its URL in `PUBLISH_HOOK_URL` (Production and Preview).
+5. Redeploy. Open `/admin/login`, **Create the first login** (GYA admin), then delete `ALLOW_FIRST_USER` and redeploy.
+6. Dashboard home: **Import missing content**, then Users: add the practice's login(s) as Editor with a temporary password.
+7. Run the dashboard checks below on staging, then **Reset from files** and **Publish website**, so the test edits are gone.
+
+Dashboard checks on staging (the same as `tools/qa/dashboard_e2e.py`, by hand):
+- Sign in, a wrong password message, sign out.
+- Pages: open three pages; change a word, a link and a photo (the homepage hero, by clicking the photo beside the words); Mobile view; Save changes. Preview shows them; the live page does not until Publish website.
+- A shaded detail (phone) says it is changed in Site Settings. Change the phone in Site Settings, Preview the Contact page, then change it back.
+- Write a test blog post, publish it, Publish website, and check `/blog/`, the post, and `/sitemap.xml` (the blog is now listed). Then delete it and Publish website again: `/blog/` is `noindex` again.
+- Send the contact form: the email arrives, and the enquiry is in Enquiries with "Contact form".
+- Sign in as the practice's editor: no Redirects or Users, and `/admin/users` says "That page is not here".
+- Then Reset from files, Publish website, and `bash docs/check-golive.sh pre https://lyneham-dental.vercel.app` (every line ok).
 
 ## 1. DNS today
 
@@ -77,6 +98,7 @@ If MX points at Microsoft 365 (`*.mail.protection.outlook.com`), Google (`*.goog
    - `SMTP2GO_API_KEY`: required, or the form returns "Email is not configured".
    - `SENDER_EMAIL`: a From address on a verified domain.
    - `ENQUIRY_TO`: optional. If set, include `rowayne@gyaclients.com` and, if the practice has one, its SmileOx intake address. If it isn't set, the code sends to admin@lynehamdentalcare.com.au and rowayne@gyaclients.com.
+3a. **Dashboard variables** (Production): `DATABASE_URL`, `BLOB_READ_WRITE_TOKEN`, `PAYLOAD_SECRET` and `PUBLISH_HOOK_URL` are set, `ALLOW_FIRST_USER` is **not** set, and `NEXT_PUBLIC_SERVER_URL` is still the staging address (it changes in step 14a).
 4. **Add both domains in Vercel** (project `lyneham-dental`, Settings, Domains):
    - Add `lynehamdentalcare.com.au` (leave "Redirect apex to www" unticked).
    - Add `www.lynehamdentalcare.com.au`, set to **Redirect to lynehamdentalcare.com.au**, status **308**.
@@ -122,11 +144,12 @@ If MX points at Microsoft 365 (`*.mail.protection.outlook.com`), Google (`*.goog
     - use URL Inspection to request indexing of the homepage, `/services/`, `/services/general/dental-emergencies/`, `/services/restorative/cerec-one-visit-crowns/`, `/services/preventative/check-up-and-clean/` and `/contact/`.
 12. **Bing Webmaster Tools:** import the site from Search Console.
 13. **Google Business Profile:** website link `https://lynehamdentalcare.com.au/`, and appointment link `https://lynehamdentalcare.com.au/book-online/`.
-14. **GTM:** once our team has the container ID, set `GTM_ID` in `main.js` (section 6) and push.
+14. **GTM:** once our team has the container ID, enter it in the dashboard: Site Settings, Tag Manager container ID (GYA only), Save settings, Publish website (section 6).
+14a. **The dashboard on the domain:** change `NEXT_PUBLIC_SERVER_URL` (Production) to `https://lynehamdentalcare.com.au`, redeploy, sign in at `https://lynehamdentalcare.com.au/admin` and check a page opens in the editor. Tell the practice their dashboard address and send them `docs/HOW-TO-UPDATE.md`.
 
 ### For two weeks
 
-15. Watch for 404s in Vercel (project, Logs, filter by status 404) and in Search Console (Pages, Not found). Add a redirect in `vercel.json` for any old address that turns up, above the last rule (the trailing-slash rule must stay last).
+15. Watch for 404s in Vercel (project, Logs, filter by status 404) and in Search Console (Pages, Not found). Add a redirect for any old address that turns up: dashboard, Redirects (GYA only), then Publish website. Old Drupal patterns that should be permanent belong in `data/legacy-redirects.json` instead.
 16. Keep the old hosting for at least two weeks as a fallback, and longer if email lives there.
 
 ### Rollback
@@ -137,21 +160,21 @@ Put the apex A record and www record back to the old values from the saved DNS c
 
 Every old address takes **one** redirect (301, or a single 308 where only a trailing slash is added) to a working page. The full map, with the reason for each, is in `docs/SEO-HANDOVER.md`.
 
-How it works in `vercel.json`: the old-site redirects come first and match with or without a trailing slash (`{/}?`). The last rule adds the trailing slash to any other page address in one 308. Vercel's `trailingSlash` setting was removed in v1.8.0, because Vercel applies it **before** the redirects, which sent `/service/extractions` to `/service/extractions/` and then a 404. `/api/` and `/.well-known/` are left alone by the slash rule.
+How it works since v2.0.0: `src/middleware.ts` checks the old-site addresses first (`data/legacy-redirects.json`, with or without a trailing slash, ignoring capitals as Vercel's own matching did), then the dashboard's Redirects, then adds the trailing slash to any other page address in one 308. `/api/`, `/admin`, `/cms` and `/.well-known/` are left alone by the slash rule. Anything that is not a page or a file gets the branded 404 page with a real 404 status. (v1.8.0 did the same in `vercel.json`; Vercel's `trailingSlash` setting stays unused, because it runs before redirects.)
 
 ## 5. Indexing on preview and live
 
-- `vercel.json` sends `X-Robots-Tag: noindex, nofollow` only when the host matches `*.vercel.app`. The preview and every deployment address stay out of Google; `lynehamdentalcare.com.au` doesn't match, so it's indexable from the moment it points at Vercel.
+- `next.config.mjs` sends `X-Robots-Tag: noindex, nofollow` when the host matches `*.vercel.app`, and always on `/admin`, `/cms` and `/api` (which `robots.txt` also disallows). The preview and every deployment address stay out of Google; `lynehamdentalcare.com.au` doesn't match, so it's indexable from the moment it points at Vercel.
 - Canonicals, Open Graph URLs and images, schema `url` and `item` addresses, `sitemap.xml` and `robots.txt` all use `https://lynehamdentalcare.com.au` already. There is no hard-coded `vercel.app` in any served file.
 - Until the switch, link previews of the vercel.app address take their image from the live domain, which still serves Drupal, so shared preview links show no image. That fixes itself at the switch.
 
 ## 6. Tracking
 
-`main.js`, at the top, `SITE.GTM_ID`. Empty means off: no tag loads. To turn it on, set it to the container ID (for example `GTM_ID: 'GTM-ABC1234',`), push, and GTM loads on every page. The existing `book_online` click event already goes into `window.dataLayer`, so a GTM trigger on the custom event `book_online` picks it up. The Content-Security-Policy already allows Google Tag Manager, GA4 and the Meta Pixel.
+Dashboard, Site Settings, **Tag Manager container ID** (GYA only). Empty means off: no tag loads. Enter the container ID (for example `GTM-ABC1234`), Save settings, Publish website: the build writes it into `main.js` and GTM loads on every public page, never in the dashboard. The existing `book_online` click event already goes into `window.dataLayer`, so a GTM trigger on the custom event `book_online` picks it up. GA4 and the Meta Pixel are added inside Tag Manager. The Content-Security-Policy already allows Google Tag Manager, GA4 and the Meta Pixel.
 
 ## 7. Security headers (production)
 
-`vercel.json` sends `Strict-Transport-Security` (two years, no `includeSubDomains`, so a mail or webmail subdomain on plain http isn't affected), `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy` and a `Content-Security-Policy` that allows Google Fonts, the Google Maps embed, the Zavy iframe, Google Tag Manager and GA4, the Meta Pixel and Vercel's preview toolbar. If a future tag is blocked, the browser console says "Refused to load ... Content Security Policy"; add its domain to the matching directive.
+`next.config.mjs` sends `Strict-Transport-Security` (two years, no `includeSubDomains`, so a mail or webmail subdomain on plain http isn't affected), `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy` and a `Content-Security-Policy` that allows Google Fonts, the Google Maps embed, the Zavy iframe, Google Tag Manager and GA4, the Meta Pixel and Vercel's preview toolbar. If a future tag is blocked, the browser console says "Refused to load ... Content Security Policy"; add its domain to the matching directive.
 
 ## 8. Open items
 
@@ -163,5 +186,6 @@ How it works in `vercel.json`: the old-site redirects come first and match with 
 - [ ] Before and after photos (none on the site yet). Each needs consent and a "results vary" line.
 - [ ] Blog articles: the content team to supply, or migrate selected old posts after an AHPRA review. `/blog/` is `noindex, follow` and out of the sitemap until then.
 - [ ] Footer ABN (optional): "© 2026 Lyneham Dental Care. ABN 80 436 631 241. All rights reserved."
-- [ ] Client dashboard: this static site has none, so every change goes through GYA (see README).
+- [x] Client dashboard: added in v2.0.0 (`README-CMS.md`). Set it up before go-live (section 0).
+- [ ] CDBS ages: the site says "aged 2 to 17". Check the current eligibility with Services Australia (it may now start from birth); then it is one change in Site Settings, CDBS ages.
 - [ ] The launch date and time.

@@ -1,0 +1,268 @@
+{
+  "key": "services--preventative--check-up-and-clean",
+  "route": "/services/preventative/check-up-and-clean/",
+  "file": "services/preventative/check-up-and-clean/index.html",
+  "title": "Dental Check-up & Clean",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/preventative/check-up-and-clean/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dental Check-up & Clean | Lyneham Dental Care, Canberra",
+    "metaDescription": "Thorough, gentle dental examinations and professional cleaning at Lyneham Dental Care, Canberra: the foundation of lasting oral health. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--preventative--check-up-and-clean/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/preventative/"
+        },
+        "f6": {
+          "value": "Preventative"
+        },
+        "f7": {
+          "value": "Examinations and professional cleaning"
+        },
+        "f8": {
+          "value": "Preventative"
+        },
+        "f9": {
+          "value": "Examinations and professional <em>cleaning</em>"
+        },
+        "f10": {
+          "value": "A regular dental examination is the cornerstone of good oral health. It is the appointment that quietly does the most for your smile, allowing us to keep a careful watch on your teeth and gums, to address minor issues before they progress, and to leave you feeling fresh and well cared for. For many people it is also a welcome reset: a chance to ask the small questions that have been on their mind, and to feel confident that everything is in good order."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-preventative.webp",
+          "alt": "A woman smiling while brushing her teeth at the bathroom mirror"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--preventative--check-up-and-clean/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f2": {
+          "value": "What a thorough examination involves"
+        },
+        "f3": {
+          "value": "Your dentist will carefully examine your teeth, gums and the soft tissues of your mouth, looking for any early signs of decay, gum concerns or other changes that are easier to manage when caught early. This is also an opportunity to talk through anything you have noticed yourself, whether that is sensitivity, a rough edge, or simply a question about your routine. We take the time to explain what we see in plain terms, so you always leave understanding the state of your oral health and what, if anything, is worth keeping an eye on."
+        },
+        "f4": {
+          "value": "Professional cleaning, gently done"
+        },
+        "f5": {
+          "value": "Even with diligent brushing and flossing, plaque gradually hardens into tartar in places a toothbrush cannot reach. During your clean, we use professional scaling to remove this build-up, followed by a polish to leave your teeth feeling smooth and refreshed. Keeping tartar in check helps maintain healthy gums and fresher breath, and supports the long-term health of the bone and tissues that hold your teeth in place. Our approach is unhurried and gentle throughout."
+        },
+        "f6": {
+          "value": "Radiographs, when they are needed"
+        },
+        "f7": {
+          "value": "From time to time, your dentist may recommend a digital radiograph (x-ray) to see areas not visible to the eye, such as between the teeth or beneath the gumline. Our imaging is digital, which keeps radiation exposure low, and we will only ever take radiographs when they genuinely add to your care, and always with your consent."
+        },
+        "f8": {
+          "value": "How often should you visit?"
+        },
+        "f9": {
+          "value": "There is no single rule that suits everyone. How frequently you should attend depends on your individual needs and history, and your dentist will recommend a rhythm tailored to you rather than a fixed schedule. Paired with good habits at home, regular brushing, daily flossing and a sensible diet, consistent visits help keep your teeth and gums healthy for years to come."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--preventative--check-up-and-clean/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How long does a check-up and clean take?"
+        },
+        "f4": {
+          "value": "Most appointments take around 30 to 45 minutes, depending on what is involved. If it has been some time since your last visit, or there is more cleaning required, we may allow a little longer so we never feel rushed."
+        },
+        "f5": {
+          "value": "Does a scale and clean hurt?"
+        },
+        "f6": {
+          "value": "For most people it is comfortable, though you may feel some sensitivity if your gums are a little inflamed or it has been a while between cleans. Let us know if anything feels tender and we will adjust our approach: keeping you comfortable is always our priority."
+        },
+        "f7": {
+          "value": "How often should I have a dental check-up?"
+        },
+        "f8": {
+          "value": "It varies from person to person. Many people attend every six to twelve months, but your dentist will suggest an interval based on your individual needs after examining your teeth and gums."
+        },
+        "f9": {
+          "value": "Are dental x-rays safe?"
+        },
+        "f10": {
+          "value": "Our x-rays are digital, which keeps radiation exposure very low. We take them only when they will genuinely help your diagnosis or treatment, and always with your consent. If you are pregnant or have any concerns, please let us know."
+        },
+        "f11": {
+          "value": "Can I claim a check-up and clean through my health fund?"
+        },
+        "f12": {
+          "value": "If you hold private health cover with dental, you can claim on the spot through HICAPS, so you settle only the gap. What you can claim back depends on your individual level of cover."
+        },
+        "f13": {
+          "value": "It has been years since I last saw a dentist: will I be judged?"
+        },
+        "f14": {
+          "value": "Not at all. We see people in this situation often, and there is no lecture waiting for you. We will simply take a gentle look, talk you through where things stand, and help you move forward at a pace you are comfortable with."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--preventative--check-up-and-clean/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--preventative--check-up-and-clean/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More preventative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/preventative/"
+        },
+        "f4": {
+          "value": "All preventative care"
+        },
+        "f5": {
+          "href": "/services/preventative/childrens-dentistry/"
+        },
+        "f6": {
+          "src": "/images/svc-childrens.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Preventative"
+        },
+        "f8": {
+          "value": "Children's Dentistry"
+        },
+        "f9": {
+          "value": "A child's early experiences at the dentist shape their attitude to oral health for the rest of their life."
+        },
+        "f10": {
+          "href": "/services/preventative/fissure-sealants/"
+        },
+        "f11": {
+          "src": "/images/svc-fissure-sealants.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Preventative"
+        },
+        "f13": {
+          "value": "Fissure Sealants"
+        },
+        "f14": {
+          "value": "The back teeth carry natural grooves, known as fissures, that help with chewing."
+        },
+        "f15": {
+          "href": "/services/preventative/mouthguards/"
+        },
+        "f16": {
+          "src": "/images/svc-mouthguards.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Preventative"
+        },
+        "f18": {
+          "value": "Custom Mouthguards"
+        },
+        "f19": {
+          "value": "For anyone who plays sport, a well-made mouthguard is one of the simplest and most worthwhile ways to protect a smile."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--preventative--check-up-and-clean/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

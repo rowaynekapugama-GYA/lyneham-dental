@@ -1,0 +1,301 @@
+{
+  "key": "services--cosmetic--teeth-whitening",
+  "route": "/services/cosmetic/teeth-whitening/",
+  "file": "services/cosmetic/teeth-whitening/index.html",
+  "title": "Teeth Whitening",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/cosmetic/teeth-whitening/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Teeth Whitening | Lyneham Dental Care, Canberra",
+    "metaDescription": "Professional take-home teeth whitening with custom-made trays at Lyneham Dental Care, Canberra. Suitability assessed first. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--cosmetic--teeth-whitening/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/cosmetic/"
+        },
+        "f6": {
+          "value": "Cosmetic"
+        },
+        "f7": {
+          "value": "Teeth whitening"
+        },
+        "f8": {
+          "value": "Cosmetic"
+        },
+        "f9": {
+          "value": "Teeth <em>whitening</em>"
+        },
+        "f10": {
+          "value": "Teeth whitening is a refined and straightforward way to lighten the colour of your teeth and freshen your smile, whether in preparation for a special occasion, or simply to address the gradual discolouration that comes with everyday life. It is one of the gentler cosmetic treatments, and for many people a noticeable lift to their confidence comes from a relatively small change."
+        },
+        "f11": {
+          "value": "Book a consultation"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-whitening.webp",
+          "alt": "A smiling woman making a heart shape with her hands around her smile"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--cosmetic--teeth-whitening/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Teeth Whitening"
+        },
+        "f2": {
+          "value": "Why teeth become discoloured"
+        },
+        "f3": {
+          "value": "Teeth darken and stain for all sorts of reasons. Everyday culprits include tea, coffee, red wine and certain foods, while age, some medications and natural variation all play a part too. Understanding the cause of your discolouration matters, because it helps us advise whether whitening is likely to achieve the result you have in mind."
+        },
+        "f4": {
+          "value": "Our tailored, take-home approach"
+        },
+        "f5": {
+          "value": "We favour a gentle, professional take-home method. After assessing your teeth, we create custom-made trays designed to fit them precisely, along with a whitening gel for you to use at home according to our guidance. The custom fit means the gel is held evenly against your teeth, which supports a more consistent, comfortable result, and lets you whiten at your own pace in your own time."
+        },
+        "f6": {
+          "value": "In-chair whitening"
+        },
+        "f7": {
+          "value": "If you would prefer to whiten your teeth at the practice, we also offer in-chair whitening with the Philips Zoom whitening system. It is carried out in a single appointment, rather than over a series of days at home. In-chair whitening is currently provided by <a href=\"/our-team/dr-teresa-viengkhou/\">Dr Teresa Viengkhou</a>, who also sees you for the consultation beforehand."
+        },
+        "f8": {
+          "value": "At your appointment, we protect your gums and lips, then apply a professional whitening gel to your teeth, checking how they are responding as we go. We will talk you through each step, so you know what to expect before we begin."
+        },
+        "f9": {
+          "value": "Before your in-chair appointment"
+        },
+        "f10": {
+          "value": "As with take-home whitening, we start with a check-up to make sure whitening is suitable for you, and that any decay or gum problems are looked after first. We will also discuss whether in-chair or take-home whitening suits you better."
+        },
+        "f11": {
+          "value": "It is done at the practice, in one appointment, using the Philips Zoom system"
+        },
+        "f12": {
+          "value": "A check-up first confirms that whitening is suitable for you"
+        },
+        "f13": {
+          "value": "It lightens natural teeth only, not fillings, crowns or veneers"
+        },
+        "f14": {
+          "value": "Results vary between people. Some people notice temporary tooth sensitivity after whitening."
+        },
+        "f15": {
+          "value": "Is whitening right for you?"
+        },
+        "f16": {
+          "value": "Whitening is not suitable for everyone, and it is important to be realistic about what it can achieve. It will not change the colour of existing fillings, crowns or veneers, and certain types of discolouration respond better than others. This is precisely why your dentist will examine your teeth first, so we can advise whether whitening is appropriate for you and what result is realistic, rather than promising an outcome we cannot be sure of. Some patients experience temporary sensitivity, which we will discuss with you beforehand."
+        },
+        "f17": {
+          "value": "Keeping your smile bright"
+        },
+        "f18": {
+          "value": "Whitening is not permanent, and your results will gradually fade as everyday foods and drinks take their toll. Good habits help, and your custom trays can often be used for occasional top-ups down the track. We are happy to advise on maintaining your result at your regular visits."
+        },
+        "f19": {
+          "value": "Throughout the process, we are here to answer your questions and make sure you feel confident using your kit at home. If at any point you are unsure, or notice anything unexpected, simply get in touch and we will be glad to help."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--cosmetic--teeth-whitening/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Teeth Whitening"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Is professional teeth whitening safe?"
+        },
+        "f4": {
+          "value": "When carried out under a dentist's guidance, whitening is a well-established treatment. We assess your teeth first to make sure it is suitable for you, and explain how to use your kit safely and effectively."
+        },
+        "f5": {
+          "value": "Will whitening work on my teeth?"
+        },
+        "f6": {
+          "value": "It depends on the type and cause of discolouration, which is why we examine your teeth first. Whitening will not change the colour of fillings, crowns or veneers, and some stains respond better than others: we will give you an honest view of what is realistic."
+        },
+        "f7": {
+          "value": "Does teeth whitening cause sensitivity?"
+        },
+        "f8": {
+          "value": "Some people experience temporary sensitivity during or after whitening, which usually settles. We will talk you through how to manage this before you begin."
+        },
+        "f9": {
+          "value": "How long do whitening results last?"
+        },
+        "f10": {
+          "value": "Results are not permanent and gradually fade as everyday foods and drinks stain the teeth again. With good habits and occasional top-ups using your custom trays, you can help maintain your result."
+        },
+        "f11": {
+          "value": "Why not just use an over-the-counter whitening kit?"
+        },
+        "f12": {
+          "value": "Custom trays made by your dentist fit precisely and hold the gel evenly against your teeth, which supports a safer, more even result. A dental assessment first also ensures whitening is suitable for you."
+        },
+        "f13": {
+          "value": "Can I whiten my teeth if I have fillings or crowns?"
+        },
+        "f14": {
+          "value": "Whitening does not change the colour of existing fillings, crowns or veneers, so these may stand out afterwards. Your dentist will take this into account and discuss your options with you."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--cosmetic--teeth-whitening/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book a consultation"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--cosmetic--teeth-whitening/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More cosmetic <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/cosmetic/"
+        },
+        "f4": {
+          "value": "All cosmetic care"
+        },
+        "f5": {
+          "href": "/services/cosmetic/veneers/"
+        },
+        "f6": {
+          "src": "/images/svc-veneers.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Cosmetic"
+        },
+        "f8": {
+          "value": "Veneers"
+        },
+        "f9": {
+          "value": "Porcelain veneers are thin, custom-made shells of tooth-coloured ceramic, designed and bonded to the front of a tooth to refine its colour, shape or size."
+        },
+        "f10": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f11": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Related"
+        },
+        "f13": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f14": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        },
+        "f15": {
+          "href": "/services/cosmetic/clear-aligners/"
+        },
+        "f16": {
+          "src": "/images/svc-clear-aligners.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Cosmetic"
+        },
+        "f18": {
+          "value": "Clear Aligners"
+        },
+        "f19": {
+          "value": "Clear aligners are a series of thin, removable trays that gradually move teeth into a new position."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--cosmetic--teeth-whitening/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        },
+        "f2": {
+          "value": "Results vary between individuals."
+        }
+      }
+    }
+  ]
+}

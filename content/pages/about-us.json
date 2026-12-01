@@ -1,0 +1,330 @@
+{
+  "key": "about-us",
+  "route": "/about-us/",
+  "file": "about-us/index.html",
+  "title": "About Lyneham Dental Care",
+  "group": "Main pages",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"nav-link\" href=\"/about-us/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "About Lyneham Dental Care | Family-Owned Practice, Canberra",
+    "metaDescription": "An independent, family-owned dental practice caring for Canberra for over thirty years. Discover the people and the standards behind Lyneham Dental Care.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-12-01",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "about-us/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "About Us"
+        },
+        "f4": {
+          "value": "About Us"
+        },
+        "f5": {
+          "value": "A practice Canberra has trusted for over thirty <em>years</em>"
+        },
+        "f6": {
+          "value": "Lyneham Dental Care has long been a quietly reassuring presence at the Lyneham Shops: the kind of practice people return to for decades, and recommend to their families. Here is a little of who we are."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "about-us/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/cerec-unit.webp",
+          "alt": "Dr Patrick Huang at the CEREC unit at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Since 1993"
+        },
+        "f3": {
+          "value": "Our <em>story</em>"
+        },
+        "f4": {
+          "value": "The practice was founded in 1993 by Dr Max Tam, with a straightforward philosophy: look after people properly, and treat them as you would your own family. Dr Patrick Huang took over its care in 2011 and has continued in that same tradition ever since."
+        },
+        "f5": {
+          "value": "More than thirty years on, we remain independent and family owned, and we believe that matters. It allows us to take the time each patient deserves, to maintain genuine continuity of care, and to build the kind of lasting relationships that make a visit to the dentist feel a great deal less daunting."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "about-us/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/welcome-xray.webp",
+          "alt": "A clinician positioning the digital X-ray unit at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Precision"
+        },
+        "f3": {
+          "value": "Dental microscopes"
+        },
+        "f4": {
+          "value": "Imaging"
+        },
+        "f5": {
+          "value": "Low-dose digital radiography"
+        },
+        "f6": {
+          "value": "Technology"
+        },
+        "f7": {
+          "value": "Single-visit ceramic and zirconia restorations"
+        },
+        "f8": {
+          "value": "Infection control"
+        },
+        "f9": {
+          "value": "ACT infection control regulations"
+        },
+        "f10": {
+          "value": "Safety and Quality"
+        },
+        "f11": {
+          "value": "Safety and quality, without <em>compromise</em>"
+        },
+        "f12": {
+          "value": "Behind every comfortable appointment is a great deal of careful work you will never have to think about, and that is precisely the point."
+        },
+        "f13": {
+          "value": "We adhere fully to the ACT’s infection control regulations. Our dental records are digital and are stored in an Australian-based cloud database. We use digital radiography so very low radiation exposure is needed for accurate x-rays. We use a Zeiss Pico dental operating microscope. The view through the microscope enlarges the surface of a tooth to the size of a dinner plate. This perspective allows more precise diagnoses and minimally invasive interventions can be undertaken. We are also able to design and place full-ceramic restorations in a single visit, preserving more of your natural tooth in the process."
+        },
+        "f14": {
+          "value": "In short: the standards are exacting, so that your experience can be calm."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "about-us/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Approach"
+        },
+        "f2": {
+          "value": "Why patients stay with <em>us</em>"
+        },
+        "f3": {
+          "value": "Independent and family owned, with a genuine investment in our community."
+        },
+        "f4": {
+          "value": "Dentists committed to ongoing professional education."
+        },
+        "f5": {
+          "value": "Unhurried, attentive appointments, never rushed."
+        },
+        "f6": {
+          "value": "Modern technology, including a Gemini diode soft tissue laser, microscopes and single-visit crowns."
+        },
+        "f7": {
+          "value": "Care for every age and stage of life."
+        },
+        "f8": {
+          "value": "On-the-spot health fund claims through HICAPS."
+        },
+        "f9": {
+          "value": "Complimentary parking at the Lyneham Shops."
+        },
+        "f10": {
+          "value": "A team that takes the time to listen."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "about-us/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "about-us/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Dentists"
+        },
+        "f2": {
+          "value": "The people behind your <em>care</em>"
+        },
+        "f3": {
+          "href": "/our-team/dr-patrick-huang/"
+        },
+        "f4": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang"
+        },
+        "f5": {
+          "value": "Dr Patrick Huang"
+        },
+        "f6": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f7": {
+          "value": "Principal Dentist"
+        },
+        "f8": {
+          "value": "View profile"
+        },
+        "f9": {
+          "href": "/our-team/dr-kaitlyn-beers/"
+        },
+        "f10": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers"
+        },
+        "f11": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f12": {
+          "value": "BDS (Adel)"
+        },
+        "f13": {
+          "value": "Associate Dentist"
+        },
+        "f14": {
+          "value": "View profile"
+        },
+        "f15": {
+          "href": "/our-team/dr-hung-ting-lin/"
+        },
+        "f16": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin"
+        },
+        "f17": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f18": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f19": {
+          "value": "Associate Dentist"
+        },
+        "f20": {
+          "value": "View profile"
+        },
+        "f21": {
+          "href": "/our-team/dr-teresa-viengkhou/"
+        },
+        "f22": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou"
+        },
+        "f23": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f24": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f25": {
+          "value": "Associate Dentist"
+        },
+        "f26": {
+          "value": "View profile"
+        },
+        "f27": {
+          "href": "/our-team/"
+        },
+        "f28": {
+          "value": "Meet the team"
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "about-us/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/hero-b.webp",
+          "alt": "The Lyneham Dental Care team at the practice reception"
+        },
+        "f2": {
+          "value": "Visit us"
+        },
+        "f3": {
+          "value": "We would be glad to meet <em>you</em>"
+        },
+        "f4": {
+          "value": "Whether you are returning or visiting for the first time, you are warmly welcome at Lyneham Dental Care."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

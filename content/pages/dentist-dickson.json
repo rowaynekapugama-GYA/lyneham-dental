@@ -1,0 +1,304 @@
+{
+  "key": "dentist-dickson",
+  "route": "/dentist-dickson/",
+  "file": "dentist-dickson/index.html",
+  "title": "Dentist Near Dickson",
+  "group": "Suburb pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dentist Near Dickson | Lyneham Dental Care, Canberra",
+    "metaDescription": "A trusted dentist near Dickson. Lyneham Dental Care offers gentle care a short distance away, with complimentary parking. New patients welcome. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-12-01",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "dentist-dickson/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Trusted dental care, close to Dickson"
+        },
+        "f4": {
+          "value": "Dentist near Dickson"
+        },
+        "f5": {
+          "value": "Trusted dental care, close to <em>Dickson</em>"
+        },
+        "f6": {
+          "value": "For more than thirty years, Lyneham Dental Care has cared for the inner north with a steady hand and a gentle approach, from our practice at the Lyneham Shops, a short distance west of Dickson. We are an independent, family-owned practice built on something simple but increasingly rare: the time to listen, and advice you can trust."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/svc-childrens.webp",
+          "alt": "A smiling child in the dental chair with a dentist"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "dentist-dickson/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f3": {
+          "value": "There is a difference between being treated and being cared for. As an independent, family-owned practice, we take the time to understand your concerns, explain your options clearly, and let you decide on your care without pressure, all in a calm, unhurried setting designed around your comfort."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "dentist-dickson/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We offer the full range of everyday dental care, considered and tailored to you:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/preventative/"
+        },
+        "f7": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Preventative"
+        },
+        "f10": {
+          "value": "Examinations, professional cleans and children’s dentistry."
+        },
+        "f11": {
+          "href": "/services/general/"
+        },
+        "f12": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "General"
+        },
+        "f15": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding and snoring."
+        },
+        "f16": {
+          "href": "/services/cosmetic/"
+        },
+        "f17": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "Cosmetic"
+        },
+        "f20": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "dentist-dickson/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Dickson"
+        },
+        "f2": {
+          "value": "Convenient for <em>Dickson</em>"
+        },
+        "f3": {
+          "value": "A short distance from the Dickson shops and light rail."
+        },
+        "f4": {
+          "value": "Complimentary parking directly outside, with public transport close by."
+        },
+        "f5": {
+          "value": "On-the-spot health fund claims through HICAPS, simply settle the gap."
+        },
+        "f6": {
+          "value": "Care for every age and stage of life."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "dentist-dickson/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Finding us from <em>Dickson</em>"
+        },
+        "f3": {
+          "value": "You will find us at {{site:street}}, at the Lyneham Shops, just west of Dickson. The two suburbs are linked by the Sullivans Creek path, and the practice is an easy few minutes away by car, bus or bike, with complimentary parking directly outside."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Opening hours"
+        },
+        "f6": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "value": "Get directions"
+        },
+        "f10": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "dentist-dickson/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Dickson"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How far is the practice from Dickson?"
+        },
+        "f4": {
+          "value": "We are at the Lyneham Shops, just to the west of the Dickson precinct: a short trip by car, bus or bike."
+        },
+        "f5": {
+          "value": "Is parking available?"
+        },
+        "f6": {
+          "value": "Yes, there is complimentary parking directly outside the practice, with public transport close by."
+        },
+        "f7": {
+          "value": "Are you accepting new patients from Dickson?"
+        },
+        "f8": {
+          "value": "We are, and we would be glad to welcome you. Department of Veterans’ Affairs (DVA) patients are also always welcome."
+        },
+        "f9": {
+          "value": "Can I claim through my health fund on the day?"
+        },
+        "f10": {
+          "value": "Yes, we offer instant claims through HICAPS, so you simply settle the gap. Please bring your health fund card with you."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "dentist-dickson/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome to Dickson <em>patients</em>"
+        },
+        "f4": {
+          "value": "Whether it is a routine examination or something more involved, we would be delighted to care for your smile."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

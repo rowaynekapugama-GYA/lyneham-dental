@@ -1,0 +1,280 @@
+{
+  "key": "services--cosmetic--veneers",
+  "route": "/services/cosmetic/veneers/",
+  "file": "services/cosmetic/veneers/index.html",
+  "title": "Porcelain Veneers",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/cosmetic/veneers/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Porcelain Veneers | Lyneham Dental Care, Canberra",
+    "metaDescription": "Custom porcelain veneers at Lyneham Dental Care, Canberra, to refine the look of discoloured, worn or uneven teeth. A consultation-led approach. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-12-01",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--cosmetic--veneers/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/cosmetic/"
+        },
+        "f6": {
+          "value": "Cosmetic"
+        },
+        "f7": {
+          "value": "Porcelain veneers"
+        },
+        "f8": {
+          "value": "Cosmetic"
+        },
+        "f9": {
+          "value": "Porcelain <em>veneers</em>"
+        },
+        "f10": {
+          "value": "Porcelain veneers are thin, custom-made shells of tooth-coloured ceramic, designed and bonded to the front of a tooth to refine its colour, shape or size. Crafted well, they look entirely natural: most people will simply notice a graceful, even smile rather than the veneers themselves. They are one of the most versatile cosmetic treatments, and a considered way to address several concerns at once."
+        },
+        "f11": {
+          "value": "Book a consultation"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-veneers.webp",
+          "alt": "A dentist holding a shade guide beside a smiling woman&#x27;s teeth"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--cosmetic--veneers/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Veneers"
+        },
+        "f2": {
+          "value": "What veneers can help with"
+        },
+        "f3": {
+          "value": "Veneers can be a lasting way to improve the appearance of teeth that are discoloured, worn, chipped or a little uneven, or to soften small gaps between teeth. Whether you are addressing a single tooth that has always bothered you or refining several together, we plan everything carefully with you. We use our CEREC technology or work alongside skilled local technicians, depending on what will achieve the best result for your situation."
+        },
+        "f4": {
+          "value": "A considered decision"
+        },
+        "f5": {
+          "value": "Because veneers involve gently preparing the surface of the tooth, they are a decision worth taking time over, and we would not have it any other way. The process begins with a full consultation, during which we examine your teeth, discuss whether veneers are genuinely the right choice for you, and talk through what they can and cannot achieve. Results vary from person to person, and there is never any pressure or rush to proceed."
+        },
+        "f6": {
+          "value": "Caring for your veneers"
+        },
+        "f7": {
+          "value": "Well-made veneers are durable, but they benefit from the same care as your natural teeth: regular brushing, daily flossing and routine check-ups. It is also wise to avoid using your teeth as tools or biting very hard objects, which can risk damage. With sensible care, veneers can give many years of service, and we will keep an eye on them at your regular visits."
+        },
+        "f8": {
+          "value": "Exploring your options"
+        },
+        "f9": {
+          "value": "Veneers are one of several ways to refine a smile, and they are not always the most appropriate. As part of your consultation, we are glad to discuss alternatives, such as whitening or bonding, so that you can make a fully informed choice about what suits you best."
+        },
+        "f10": {
+          "value": "Careful planning is central to achieving a result you will be happy with, and we take the time to understand what you are hoping for before any treatment begins. Where it helps, we can talk through the likely appearance in advance, so that you have a clear sense of what to expect. As with any cosmetic treatment, we would always rather take the time to get it right than rush a decision."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--cosmetic--veneers/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Veneers"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Do veneers look natural?"
+        },
+        "f4": {
+          "value": "Crafted well and matched to your smile, porcelain veneers look very natural. We plan their shape and shade carefully with you so that the result complements your face and your other teeth."
+        },
+        "f5": {
+          "value": "Are veneers permanent?"
+        },
+        "f6": {
+          "value": "Because a small amount of the tooth surface is usually prepared, veneers are a long-term commitment. They are durable but not indestructible, and may eventually need replacing. We will explain all of this during your consultation."
+        },
+        "f7": {
+          "value": "How long do porcelain veneers last?"
+        },
+        "f8": {
+          "value": "With good care, veneers can last many years. Their lifespan depends on factors such as your habits and oral health, and we will help you keep them in good condition at your regular visits."
+        },
+        "f9": {
+          "value": "Will getting veneers hurt?"
+        },
+        "f10": {
+          "value": "Preparing the teeth is generally comfortable, and we make sure you are at ease throughout. Some people notice mild sensitivity afterwards, which usually settles."
+        },
+        "f11": {
+          "value": "Are veneers right for everyone?"
+        },
+        "f12": {
+          "value": "Not always. Veneers suit some situations better than others, and alternatives such as whitening or bonding may be more appropriate. A consultation lets us give you honest, tailored advice."
+        },
+        "f13": {
+          "value": "Can I whiten veneers later?"
+        },
+        "f14": {
+          "value": "Whitening does not change the colour of veneers, so it is best to decide on your desired shade beforehand. We will take this into account when planning your treatment."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--cosmetic--veneers/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book a consultation"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--cosmetic--veneers/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More cosmetic <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/cosmetic/"
+        },
+        "f4": {
+          "value": "All cosmetic care"
+        },
+        "f5": {
+          "href": "/services/cosmetic/teeth-whitening/"
+        },
+        "f6": {
+          "src": "/images/svc-whitening.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Cosmetic"
+        },
+        "f8": {
+          "value": "Teeth Whitening"
+        },
+        "f9": {
+          "value": "Teeth whitening is a refined and straightforward way to lighten the colour of your teeth and freshen your smile, whether in preparation for a special occasion, or simply to address the gradual discolouration that comes with everyday life."
+        },
+        "f10": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f11": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Related"
+        },
+        "f13": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f14": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        },
+        "f15": {
+          "href": "/services/cosmetic/clear-aligners/"
+        },
+        "f16": {
+          "src": "/images/svc-clear-aligners.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Cosmetic"
+        },
+        "f18": {
+          "value": "Clear Aligners"
+        },
+        "f19": {
+          "value": "Clear aligners are a series of thin, removable trays that gradually move teeth into a new position."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--cosmetic--veneers/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        },
+        "f4": {
+          "value": "Results vary between individuals."
+        }
+      }
+    }
+  ]
+}

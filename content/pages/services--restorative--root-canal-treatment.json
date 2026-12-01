@@ -1,0 +1,297 @@
+{
+  "key": "services--restorative--root-canal-treatment",
+  "route": "/services/restorative/root-canal-treatment/",
+  "file": "services/restorative/root-canal-treatment/index.html",
+  "title": "Root Canal Treatment",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/restorative/root-canal-treatment/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Root Canal Treatment | Lyneham Dental Care, Canberra",
+    "metaDescription": "Root canal treatment at Lyneham Dental Care, Canberra, to treat an inflamed or infected tooth so that it can be kept. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--restorative--root-canal-treatment/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/restorative/"
+        },
+        "f6": {
+          "value": "Restorative"
+        },
+        "f7": {
+          "value": "Root canal treatment"
+        },
+        "f8": {
+          "value": "Restorative"
+        },
+        "f9": {
+          "value": "Root canal <em>treatment</em>"
+        },
+        "f10": {
+          "value": "Root canal treatment treats inflamed or infected pulp, the soft tissue inside a tooth, so that the tooth can be kept rather than removed. It is a tooth-saving procedure, and it can relieve the pain an infected tooth causes. Understanding what it involves often goes a long way towards easing any apprehension."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-root-canal.webp",
+          "alt": "Patient smiling in a dental chair",
+          "srcset": "/images/svc-root-canal-800.webp 800w, /images/svc-root-canal-1200.webp 1200w, /images/svc-root-canal.webp 1600w"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--restorative--root-canal-treatment/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Root Canal Treatment"
+        },
+        "f2": {
+          "value": "What the treatment is for"
+        },
+        "f3": {
+          "value": "Deep within each tooth lies a soft tissue called the pulp, which contains the nerves and blood vessels. The pulp can become inflamed or infected through decay, a crack, an injury or persistent grinding. Root canal treatment removes the affected pulp, then cleans and seals the inside of the tooth, so that you can keep your natural tooth rather than have it removed."
+        },
+        "f4": {
+          "value": "When it may be needed"
+        },
+        "f5": {
+          "value": "Several signs may suggest that root canal treatment is worth considering:"
+        },
+        "f6": {
+          "value": "Lingering sensitivity to hot or cold"
+        },
+        "f7": {
+          "value": "Swollen or tender gums"
+        },
+        "f8": {
+          "value": "Pain when biting or chewing"
+        },
+        "f9": {
+          "value": "A persistent or throbbing ache"
+        },
+        "f10": {
+          "value": "Swelling of the face"
+        },
+        "f11": {
+          "value": "A small bump on the gum, which may indicate an abscess"
+        },
+        "f12": {
+          "value": "The steps"
+        },
+        "f13": {
+          "value": "Your dentist will first assess the tooth and may take a digital radiograph to map the roots. Treatment is carried out using our Zeiss Pico dental operating microscope, which magnifies the inside of the tooth. The area is numbed, the affected pulp is carefully removed, and the root canals are cleaned, shaped and sealed. In many cases the tooth is later protected with a crown, to keep it strong for the long term. We will explain each step so you always know what to expect."
+        },
+        "f14": {
+          "src": "/images/root-canal-cross-section.webp",
+          "alt": "Line illustration of a tooth cross-section showing the crown, pulp and root canals"
+        },
+        "f15": {
+          "value": "What to expect afterwards"
+        },
+        "f16": {
+          "value": "Some tenderness afterwards is common and usually settles within a few days. With good care, a treated tooth can last for many years, and we will check it at your regular visits. If a tooth cannot be saved, your dentist will talk you through the alternatives honestly."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--restorative--root-canal-treatment/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Root Canal Treatment"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Is root canal treatment painful?"
+        },
+        "f4": {
+          "value": "The area is numbed before treatment begins, and we check that you are comfortable throughout. Treatment often relieves the pain an infected tooth causes. Some tenderness afterwards is common and usually settles within a few days."
+        },
+        "f5": {
+          "value": "Why save the tooth rather than remove it?"
+        },
+        "f6": {
+          "value": "Keeping your natural tooth is almost always preferable: it is generally stronger and better for eating than a replacement, and helps maintain your bite and the surrounding teeth. Root canal treatment allows us to save a tooth that might otherwise be lost."
+        },
+        "f7": {
+          "value": "How do I know if I need root canal treatment?"
+        },
+        "f8": {
+          "value": "Signs include lingering sensitivity, pain when biting, a persistent ache, swelling, or a bump on the gum. Only an examination, often with an x-ray, can confirm it, so please come and see us if you have concerns."
+        },
+        "f9": {
+          "value": "Will I need a crown after root canal treatment?"
+        },
+        "f10": {
+          "value": "In many cases, a tooth that has had root canal treatment is later protected with a crown to keep it strong. Your dentist will advise whether this is recommended for your tooth."
+        },
+        "f11": {
+          "value": "How many appointments does root canal treatment take?"
+        },
+        "f12": {
+          "value": "It depends on the tooth and the situation; some cases are completed in one visit, others over more than one. Your dentist will explain what to expect for your particular tooth."
+        },
+        "f13": {
+          "value": "How long does a treated tooth last?"
+        },
+        "f14": {
+          "value": "With good care, a tooth that has had root canal treatment can last for many years. Regular brushing, daily flossing and routine check-ups all help, and any recommended crown adds further protection."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--restorative--root-canal-treatment/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--restorative--root-canal-treatment/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More restorative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/restorative/"
+        },
+        "f4": {
+          "value": "All restorative care"
+        },
+        "f5": {
+          "href": "/services/restorative/cerec-one-visit-crowns/"
+        },
+        "f6": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Restorative"
+        },
+        "f8": {
+          "value": "CEREC One-Visit Crowns"
+        },
+        "f9": {
+          "value": "A crown is a tailored cap that fits over a damaged or weakened tooth, restoring its strength and appearance and protecting what remains."
+        },
+        "f10": {
+          "href": "/services/restorative/crowns-and-bridges/"
+        },
+        "f11": {
+          "src": "/images/svc-crowns-bridges.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Restorative"
+        },
+        "f13": {
+          "value": "Crowns &amp; Bridges"
+        },
+        "f14": {
+          "value": "When a tooth needs more support than a filling can offer, or a gap has been left by a missing tooth, crowns and bridges are two well-established ways to restore your smile to full strength."
+        },
+        "f15": {
+          "href": "/services/restorative/inlays-and-onlays/"
+        },
+        "f16": {
+          "src": "/images/svc-inlays-onlays.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Restorative"
+        },
+        "f18": {
+          "value": "Inlays &amp; Onlays"
+        },
+        "f19": {
+          "value": "Inlays and onlays occupy the middle ground between a filling and a crown."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--restorative--root-canal-treatment/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

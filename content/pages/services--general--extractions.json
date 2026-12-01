@@ -1,0 +1,293 @@
+{
+  "key": "services--general--extractions",
+  "route": "/services/general/extractions/",
+  "file": "services/general/extractions/index.html",
+  "title": "Tooth Extractions",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/general/extractions/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Tooth Extractions | Lyneham Dental Care, Canberra",
+    "metaDescription": "Gentle, careful tooth extractions in Canberra when a tooth cannot be saved, though we will always seek to preserve it first. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-12-01",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--general--extractions/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/general/"
+        },
+        "f6": {
+          "value": "General"
+        },
+        "f7": {
+          "value": "Tooth extractions"
+        },
+        "f8": {
+          "value": "General"
+        },
+        "f9": {
+          "value": "Tooth <em>extractions</em>"
+        },
+        "f10": {
+          "value": "Wherever it is possible, our preference is always to save a natural tooth rather than remove it. If a tooth is damaged, our first course is to explore every reasonable means of restoring it, with a filling, a crown, or another treatment. Removing a tooth is never our starting point, but occasionally it becomes the kindest option for your overall oral health, and when it does, we are here to make the experience as calm and comfortable as possible."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-extractions.webp",
+          "alt": "A smiling woman holding up a removed tooth"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--general--extractions/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Tooth Extractions"
+        },
+        "f2": {
+          "value": "When an extraction may be necessary"
+        },
+        "f3": {
+          "value": "There are several reasons a tooth may need to be removed: severe decay or damage beyond repair, advanced gum disease, or a tooth that is causing problems for those around it. In each case, your dentist will examine the tooth, take a digital radiograph to understand the size, shape and position of the roots, and discuss your options fully before anything is decided. You will always be well informed and comfortable with the plan before we proceed."
+        },
+        "f4": {
+          "value": "What to expect on the day"
+        },
+        "f5": {
+          "value": "Before an extraction, your dentist will make sure the area is thoroughly numb, so that the procedure itself is comfortable. You may feel some pressure, but it should not be painful. We work gently and steadily, explaining what is happening as we go, and we will give you clear guidance on what to expect afterwards before you leave."
+        },
+        "f6": {
+          "value": "Looking after the area afterwards"
+        },
+        "f7": {
+          "value": "Some tenderness and minor swelling are normal in the days following an extraction, and usually settle quickly. We will provide simple aftercare advice, including how to keep the area clean and comfortable while it heals, and we are always available should you have any concerns during your recovery."
+        },
+        "f8": {
+          "value": "Complex cases and replacing a tooth"
+        },
+        "f9": {
+          "value": "For more involved extractions, we will refer you to a trusted specialist colleague to ensure you receive the most appropriate care. And where a tooth has been removed, we are glad to discuss options for restoring the gap in due course, so that your bite and the appearance of your smile can be maintained."
+        },
+        "f10": {
+          "value": "We understand, too, that cost and timing are practical considerations, and we are always glad to talk these through before anything is arranged. Our aim is for you to feel fully informed and unhurried, with the time and space to ask any question on your mind."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--general--extractions/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Tooth Extractions"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Will having a tooth removed hurt?"
+        },
+        "f4": {
+          "value": "We make sure the area is thoroughly numb beforehand, so you should feel pressure rather than pain during the procedure. Most discomfort afterwards is mild and settles within a few days with simple care."
+        },
+        "f5": {
+          "value": "How long does it take to recover from an extraction?"
+        },
+        "f6": {
+          "value": "Many people feel much better within a few days, though this varies depending on the tooth and the individual. We will give you clear aftercare advice to support a smooth recovery."
+        },
+        "f7": {
+          "value": "What should I do after a tooth is taken out?"
+        },
+        "f8": {
+          "value": "Follow the aftercare advice we provide, keep the area clean, avoid vigorous rinsing at first, and rest where you can. If you have any concerns as you heal, please contact us."
+        },
+        "f9": {
+          "value": "Can I replace the tooth that was removed?"
+        },
+        "f10": {
+          "value": "Yes, there are several ways to restore a gap, and we are happy to discuss the options that suit your situation once the area has healed."
+        },
+        "f11": {
+          "value": "Why might my dentist refer me elsewhere for an extraction?"
+        },
+        "f12": {
+          "value": "Some extractions are more complex and are best handled by a specialist colleague. Referring you in these cases ensures you receive the most appropriate care."
+        },
+        "f13": {
+          "value": "Is it really necessary to remove the tooth?"
+        },
+        "f14": {
+          "value": "We only ever recommend an extraction when a tooth genuinely cannot be saved or is affecting your wider oral health. Your dentist will always explain why, and discuss any alternatives, before proceeding."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--general--extractions/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--general--extractions/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More general <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/general/"
+        },
+        "f4": {
+          "value": "All general care"
+        },
+        "f5": {
+          "href": "/services/general/fillings/"
+        },
+        "f6": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "General"
+        },
+        "f8": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f9": {
+          "value": "A filling is often the simplest and most effective way to restore a tooth affected by decay or minor damage."
+        },
+        "f10": {
+          "href": "/services/general/dental-emergencies/"
+        },
+        "f11": {
+          "src": "/images/svc-emergencies.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "General"
+        },
+        "f13": {
+          "value": "Dental Emergencies"
+        },
+        "f14": {
+          "value": "Dental pain and injuries rarely arrive at a convenient moment, and they can be both distressing and difficult to ignore."
+        },
+        "f15": {
+          "href": "/services/general/grinding-clenching-tmj/"
+        },
+        "f16": {
+          "src": "/images/svc-bruxism.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "General"
+        },
+        "f18": {
+          "value": "Grinding &amp; Clenching (Bruxism)/TMJ"
+        },
+        "f19": {
+          "value": "Do you wake with a tense or aching jaw, or experience headaches you cannot quite explain?"
+        },
+        "f20": {
+          "href": "/services/general/snoring-mandibular-advancement-splint/"
+        },
+        "f21": {
+          "src": "/images/svc-snoring.webp",
+          "alt": ""
+        },
+        "f22": {
+          "value": "General"
+        },
+        "f23": {
+          "value": "Snoring &amp; Mandibular Advancement Splints"
+        },
+        "f24": {
+          "value": "Snoring can be a sign of sleep apnoea. A custom splint is one treatment option once it has been diagnosed through a sleep study."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--general--extractions/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

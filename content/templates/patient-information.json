@@ -1,0 +1,240 @@
+{
+  "patient-information/s1": {
+    "label": "Page header",
+    "block": "pageHero",
+    "html": "<section class=\"blk-inner-hero on-dark\" data-block=\"pageHero\">\n  <div class=\"container inner-hero-grid\">\n    <div class=\"inner-hero-copy rv\">\n      <nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li><a href=\"{{f1.href}}\">{{f2}}</a></li><li aria-current=\"page\">{{f3}}</li></ol></nav>\n      <p class=\"eyebrow\">{{f4}}</p>\n      <h1>{{f5}}</h1>\n      <div class=\"lead\"><p>{{f6}}</p></div>\n      <div class=\"book-pair\"><a class=\"btn btn-light\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f7}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f8}}</a></div>\n    </div><div class=\"page-hero-media framed rv d1\"><img src=\"{{f9.src}}\" alt=\"{{f9.alt}}\" width=\"2000\" height=\"1508\" loading=\"eager\" decoding=\"async\" data-slot=\"welcome-xray\"><span class=\"photo-tag\"></span></div>\n  </div>\n</section>",
+    "fields": {
+      "f1": {
+        "type": "href",
+        "label": "Link: Home",
+        "group": "1"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "1"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Page name in the breadcrumb"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f5": {
+        "type": "rich",
+        "label": "Main heading"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Link wording"
+      },
+      "f9": {
+        "type": "image",
+        "label": "Photo"
+      }
+    }
+  },
+  "patient-information/s2": {
+    "label": "Information: Our commitment to you",
+    "block": "cards",
+    "html": "<section class=\"blk tint-1\" data-block=\"cards\"><div class=\"container\"><div class=\"card-grid c4 sec-cards\">{{#L1}}</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Heading",
+        "group": "1"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Heading",
+        "group": "2"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Heading",
+        "group": "3"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Heading",
+        "group": "4"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f9": {
+        "type": "text",
+        "label": "Heading",
+        "group": "5"
+      },
+      "f10": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "5"
+      },
+      "f11": {
+        "type": "text",
+        "label": "Heading",
+        "group": "6"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Heading",
+        "group": "7"
+      },
+      "f14": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "7"
+      },
+      "f15": {
+        "type": "text",
+        "label": "Heading",
+        "group": "8"
+      },
+      "f16": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "8"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Card",
+        "items": {
+          "1": "<article class=\"f-card sec-card rv\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z\"/><path d=\"M9 12l2 2 4-4.5\"/></svg><h2>{{f1}}</h2><div class=\"prose\"><p>{{f2}}</p></div></article>",
+          "2": "<article class=\"f-card sec-card rv d1\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg><h2>{{f3}}</h2><div class=\"prose\"><p>{{f4}}</p></div></article>",
+          "3": "<article class=\"f-card sec-card rv d2\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg><h2>{{f5}}</h2><div class=\"prose\"><p>{{f6}}</p></div></article>",
+          "4": "<article class=\"f-card sec-card rv\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5V12l3 2\"/></svg><h2>{{f7}}</h2><div class=\"prose\"><p>{{f8}}</p></div></article>",
+          "5": "<article class=\"f-card sec-card rv d1\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3.5l9.5 16.5h-19z\"/><path d=\"M12 10v4.5M12 17.5v.5\"/></svg><h2>{{f9}}</h2><div class=\"prose\"><p>{{f10}}</p></div></article>",
+          "6": "<article class=\"f-card sec-card rv d2\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"2.5\"/><path d=\"M3 10h18M7 14.5h4\"/></svg><h2>{{f11}}</h2><div class=\"prose\"><p>{{f12}}</p></div></article>",
+          "7": "<article class=\"f-card sec-card rv\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"2.5\"/><path d=\"M3 10h18M7 14.5h4\"/></svg><h2>{{f13}}</h2><div class=\"prose\"><p>{{f14}}</p></div></article>",
+          "8": "<article class=\"f-card sec-card rv d1\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6.1 7-11.3A7 7 0 0 0 5 9.7C5 14.9 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg><h2>{{f15}}</h2><div class=\"prose\"><p>{{f16}}</p></div></article>"
+        },
+        "seps": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  "patient-information/s3": {
+    "label": "Numbers",
+    "block": "stats",
+    "html": "<section class=\"blk tight\" data-block=\"stats\"><div class=\"container\">\n  <div class=\"stats-band on-dark rv\"><div class=\"stats-grid\">\n    <div class=\"stats-intro\"><span class=\"si\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5.5c-1.5-1.8-3.6-2.6-5.5-2C4 4.3 3 6.6 3.4 9.3c.5 3.4 1.8 8.4 3.3 10.9.6 1 2 .8 2.3-.3l1.2-4.6c.4-1.5 3.2-1.5 3.6 0l1.2 4.6c.3 1.1 1.7 1.3 2.3.3 1.5-2.5 2.8-7.5 3.3-10.9.4-2.7-.6-5-3.1-5.8-1.9-.6-4 .2-5.5 2z\"/></svg></span><p>{{f1}}</p></div>\n    {{#L1}}\n  </div></div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Bold text",
+        "group": "1"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Text",
+        "group": "1"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Bold text",
+        "group": "2"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Text",
+        "group": "2"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Bold text",
+        "group": "3"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Text",
+        "group": "3"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Card",
+        "items": {
+          "1": "<div class=\"stat\"><strong>{{f2}}</strong><span>{{f3}}</span></div>",
+          "2": "<div class=\"stat\"><strong>{{f4}}</strong><span>{{f5}}</span></div>",
+          "3": "<div class=\"stat\"><strong>{{f6}}</strong><span>{{f7}}</span></div>"
+        },
+        "seps": [
+          "\n    ",
+          "\n    "
+        ]
+      }
+    }
+  },
+  "patient-information/s4": {
+    "label": "Practice feature band",
+    "block": "practiceFeature",
+    "html": "<section class=\"blk blk-feature tint-1\" data-block=\"practiceFeature\"><div class=\"container\"><div class=\"feature-wrap\">\n  <div class=\"feature-media rv\"><img style=\"object-position:45% 45%\" src=\"{{f1.src}}\" alt=\"{{f1.alt}}\" width=\"2000\" height=\"1508\" loading=\"lazy\" decoding=\"async\" data-slot=\"practice-waiting-room\"></div>\n  <div class=\"feature-panel rv d2\"><p class=\"eyebrow\">{{f2}}</p><p class=\"panel-lead\">{{f3}}</p><div class=\"book-pair \"><a class=\"btn btn-primary\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f4}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f5}}</a></div></div>\n</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "image",
+        "label": "Photo"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f3": {
+        "type": "rich",
+        "label": "Paragraph"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Link wording"
+      }
+    }
+  }
+}

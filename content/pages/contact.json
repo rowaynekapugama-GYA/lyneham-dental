@@ -1,0 +1,177 @@
+{
+  "key": "contact",
+  "route": "/contact/",
+  "file": "contact/index.html",
+  "title": "Contact Us",
+  "group": "Main pages",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"nav-link\" href=\"/contact/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Contact Us | Lyneham Dental Care, Lyneham, Canberra",
+    "metaDescription": "Visit Lyneham Dental Care at {{site:address}}. Open {{site:hoursSummary}}, with complimentary parking. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "contact/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Contact"
+        },
+        "f4": {
+          "value": "Contact"
+        },
+        "f5": {
+          "value": "Contact <em>us</em>"
+        },
+        "f6": {
+          "value": "We would be glad to hear from you, whether you are arranging your first visit or simply have a question. The quickest way to reach us is by telephone, though you are equally welcome to send us a message using the form below."
+        },
+        "f7": {
+          "value": "Call {{site:phone}}"
+        },
+        "f8": {
+          "src": "/images/contact-hero.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "contact/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Make an <em>appointment</em>"
+        },
+        "f2": {
+          "value": "Please call us on {{site:phone}}, or complete the form below and we will respond as soon as we can."
+        },
+        "f3": {
+          "value": "Name"
+        },
+        "f4": {
+          "value": "Phone"
+        },
+        "f5": {
+          "value": "Email"
+        },
+        "f6": {
+          "value": "Preferred contact method"
+        },
+        "f7": {
+          "value": "Phone"
+        },
+        "f8": {
+          "value": "Email"
+        },
+        "f9": {
+          "value": "Message"
+        },
+        "f10": {
+          "value": "I agree to Lyneham Dental Care using these details to respond to my enquiry, as set out in the <a href=\"/privacy-policy/\">privacy policy</a>."
+        },
+        "f11": {
+          "value": "Send enquiry"
+        },
+        "f12": {
+          "value": "<a href=\"/book-online/\" data-book>Book online</a> any time, call us on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>, or send an enquiry using the form above."
+        },
+        "f13": {
+          "value": "Lyneham Dental Care"
+        },
+        "f14": {
+          "value": "Address"
+        },
+        "f15": {
+          "value": "Phone"
+        },
+        "f16": {
+          "value": "Email"
+        },
+        "f17": {
+          "value": "Hours"
+        },
+        "f18": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f19": {
+          "value": "Parking"
+        },
+        "f20": {
+          "value": "Complimentary parking outside at the Lyneham Shops."
+        },
+        "f21": {
+          "value": "Location and parking"
+        },
+        "f22": {
+          "value": "You will find us at the Lyneham Shops on Hall Street, with public transport nearby and complimentary parking directly outside."
+        },
+        "f23": {
+          "value": "Get directions"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "contact/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome <em>awaits</em>"
+        },
+        "f4": {
+          "value": "New patients and Veterans’ Affairs patients are always welcome at Lyneham Dental Care. We look forward to caring for your smile."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "contact/s4",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "privacy-policy/s1": {
+    "label": "Page header",
+    "block": "pageHero",
+    "html": "<section class=\"blk blk-page-hero\" data-block=\"pageHero\">\n  <div class=\"container\"><div class=\"page-hero-grid no-media\">\n    <div class=\"rv\">\n      <nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li><a href=\"{{f1.href}}\">{{f2}}</a></li><li aria-current=\"page\">{{f3}}</li></ol></nav>\n      <p class=\"eyebrow\">{{f4}}</p>\n      <h1>{{f5}}</h1>\n      <p class=\"lead\">{{f6}}</p>\n      \n    </div>\n  </div></div>\n</section>",
+    "fields": {
+      "f1": {
+        "type": "href",
+        "label": "Link: Home",
+        "group": "1"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "1"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Page name in the breadcrumb"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Main heading"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Paragraph"
+      }
+    }
+  },
+  "privacy-policy/s2": {
+    "label": "Policy text: 1. About this policy",
+    "block": "legal",
+    "html": "<section class=\"blk\" data-block=\"legal\"><div class=\"container\">{{#L1}}</div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Heading",
+        "group": "1"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f4": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Heading",
+        "group": "2"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f7": {
+        "type": "rich",
+        "label": "List item",
+        "group": "2"
+      },
+      "f8": {
+        "type": "rich",
+        "label": "List item",
+        "group": "2"
+      },
+      "f9": {
+        "type": "rich",
+        "label": "List item",
+        "group": "2"
+      },
+      "f10": {
+        "type": "rich",
+        "label": "List item",
+        "group": "2"
+      },
+      "f11": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f14": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f15": {
+        "type": "text",
+        "label": "Heading",
+        "group": "3"
+      },
+      "f16": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f17": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f18": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f19": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f20": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f21": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f22": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f23": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f24": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f25": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f26": {
+        "type": "text",
+        "label": "List item",
+        "group": "3"
+      },
+      "f27": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f28": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f29": {
+        "type": "text",
+        "label": "Heading",
+        "group": "4"
+      },
+      "f30": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f31": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f32": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f33": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f34": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f35": {
+        "type": "text",
+        "label": "Heading",
+        "group": "5"
+      },
+      "f36": {
+        "type": "rich",
+        "label": "List item",
+        "group": "5"
+      },
+      "f37": {
+        "type": "rich",
+        "label": "List item",
+        "group": "5"
+      },
+      "f38": {
+        "type": "rich",
+        "label": "List item",
+        "group": "5"
+      },
+      "f39": {
+        "type": "rich",
+        "label": "List item",
+        "group": "5"
+      },
+      "f40": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "5"
+      },
+      "f41": {
+        "type": "text",
+        "label": "Heading",
+        "group": "6"
+      },
+      "f42": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f43": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f44": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f45": {
+        "type": "text",
+        "label": "List item",
+        "group": "6"
+      },
+      "f46": {
+        "type": "rich",
+        "label": "List item",
+        "group": "6"
+      },
+      "f47": {
+        "type": "rich",
+        "label": "List item",
+        "group": "6"
+      },
+      "f48": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f49": {
+        "type": "rich",
+        "label": "List item",
+        "group": "6"
+      },
+      "f50": {
+        "type": "rich",
+        "label": "List item",
+        "group": "6"
+      },
+      "f51": {
+        "type": "rich",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f52": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "6"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Card",
+        "items": {
+          "1": "<div class=\"prose-split\"><h2>{{f1}}</h2><div class=\"prose\"><p>{{f2}}</p>\n<p>{{f3}}</p>\n<p>{{f4}}</p></div></div>",
+          "2": "<div class=\"prose-split\"><h2>{{f5}}</h2><div class=\"prose\"><p>{{f6}}</p>\n<ul><li>{{f7}}</li>\n<li>{{f8}}</li>\n<li>{{f9}}</li>\n<li>{{f10}}</li></ul>\n<p>{{f11}}</p>\n<p>{{f12}}</p>\n<p>{{f13}}</p>\n<p>{{f14}}</p></div></div>",
+          "3": "<div class=\"prose-split\"><h2>{{f15}}</h2><div class=\"prose\"><p>{{f16}}</p>\n<ul><li>{{f17}}</li>\n<li>{{f18}}</li>\n<li>{{f19}}</li>\n<li>{{f20}}</li></ul>\n<p>{{f21}}</p>\n<ul><li>{{f22}}</li>\n<li>{{f23}}</li>\n<li>{{f24}}</li>\n<li>{{f25}}</li>\n<li>{{f26}}</li></ul>\n<p>{{f27}}</p>\n<p>{{f28}}</p></div></div>",
+          "4": "<div class=\"prose-split\"><h2>{{f29}}</h2><div class=\"prose\"><p>{{f30}}</p>\n<p>{{f31}}</p>\n<p>{{f32}}</p>\n<p>{{f33}}</p>\n<p>{{f34}}</p></div></div>",
+          "5": "<div class=\"prose-split\"><h2>{{f35}}</h2><div class=\"prose\"><ul><li>{{f36}}</li>\n<li>{{f37}}</li>\n<li>{{f38}}</li>\n<li>{{f39}}</li></ul>\n<p>{{f40}}</p></div></div>",
+          "6": "<div class=\"prose-split\"><h2>{{f41}}</h2><div class=\"prose\"><p>{{f42}}</p>\n<p>{{f43}}</p>\n<p>{{f44}}</p>\n<ul><li>{{f45}}</li><li>{{f46}}</li><li>{{f47}}</li></ul>\n<p>{{f48}}</p>\n<ul><li>{{f49}}</li>\n<li>{{f50}}</li></ul>\n<p>{{f51}}</p>\n<p class=\"policy-updated\">{{f52}}</p></div></div>"
+        },
+        "seps": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "key": "services--general--fillings",
+  "route": "/services/general/fillings/",
+  "file": "services/general/fillings/index.html",
+  "title": "Tooth-Coloured Fillings",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/general/fillings/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Tooth-Coloured Fillings | Lyneham Dental Care, Canberra",
+    "metaDescription": "Natural-looking, tooth-coloured fillings at Lyneham Dental Care, Canberra: discreet, gentle repairs that preserve your natural tooth. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--general--fillings/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/general/"
+        },
+        "f6": {
+          "value": "General"
+        },
+        "f7": {
+          "value": "Tooth-coloured fillings"
+        },
+        "f8": {
+          "value": "General"
+        },
+        "f9": {
+          "value": "Tooth-coloured <em>fillings</em>"
+        },
+        "f10": {
+          "value": "A filling is often the simplest and most effective way to restore a tooth affected by decay or minor damage. It is one of the most common treatments in dentistry, and, done well, one of the most quietly satisfying, returning a tooth to comfort and function with very little fuss. Because we use tooth-coloured materials, the repair blends naturally with your existing teeth, so the result is discreet and indistinguishable from the rest of your smile."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-fillings.webp",
+          "alt": "A dentist examining a patient&#x27;s teeth with a mirror and probe"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--general--fillings/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f2": {
+          "value": "When a filling is needed"
+        },
+        "f3": {
+          "value": "Decay, a small chip or a crack can all create a space where a tooth begins to break down. Left unattended, these small problems tend to grow, which is why early treatment is so worthwhile: a minor repair today is almost always simpler, quicker and gentler than a larger one later. Signs worth having checked include sensitivity to hot or cold, a rough edge your tongue keeps finding, mild discomfort when chewing, or a visible mark or hole in a tooth."
+        },
+        "f4": {
+          "value": "What to expect during treatment"
+        },
+        "f5": {
+          "value": "Your dentist will first make sure the area is comfortably numb, then gently remove any decay and clean the tooth before placing and shaping the filling material. Once set, the filling is adjusted so that your bite feels natural and even. Most fillings are completed in a single, straightforward appointment, and we take care to keep you relaxed and comfortable throughout."
+        },
+        "f6": {
+          "value": "Caring for your tooth afterwards"
+        },
+        "f7": {
+          "value": "Your tooth may feel a little sensitive for a short while after a filling, which usually settles on its own. Looking after a filled tooth is much like looking after any other: regular brushing, daily flossing and routine check-ups will help it last. We will keep an eye on your fillings at each visit and let you know if any ever need attention."
+        },
+        "f8": {
+          "value": "Our approach"
+        },
+        "f9": {
+          "value": "Our guiding principle is always to preserve as much of your natural tooth as possible, and to recommend only what is genuinely required. We will examine the tooth, explain honestly what we find, and talk you through your options so that you can decide with confidence."
+        },
+        "f10": {
+          "value": "If you feel anxious about dental treatment, please do let us know. We look after many patients who find appointments daunting, and we will happily take things at a pace that suits you, explaining each step, and pausing whenever you need a moment."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--general--fillings/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Does getting a filling hurt?"
+        },
+        "f4": {
+          "value": "We make sure the area is comfortably numb before we begin, so the procedure itself should not hurt. Some mild sensitivity afterwards is normal and usually settles within a few days."
+        },
+        "f5": {
+          "value": "How do I know if I need a filling?"
+        },
+        "f6": {
+          "value": "Common signs include sensitivity, a rough edge, discomfort when chewing, or a visible mark on a tooth, but decay can also be present without symptoms. A regular check-up is the most reliable way to catch it early."
+        },
+        "f7": {
+          "value": "Are tooth-coloured fillings as strong as silver ones?"
+        },
+        "f8": {
+          "value": "Modern tooth-coloured materials are strong, durable and bond well to the tooth. Your dentist will recommend the most suitable material for the size and position of your filling."
+        },
+        "f9": {
+          "value": "How long will a filling last?"
+        },
+        "f10": {
+          "value": "With good care, fillings can last many years, though no filling lasts forever. Regular check-ups allow us to monitor them and replace any that wear over time."
+        },
+        "f11": {
+          "value": "Why does my tooth still feel sensitive after a filling?"
+        },
+        "f12": {
+          "value": "Some sensitivity after a filling is common and usually settles within a week or two. If it persists or worsens, please get in touch so we can check the tooth."
+        },
+        "f13": {
+          "value": "Can a filling fix a chipped tooth?"
+        },
+        "f14": {
+          "value": "Often, yes, a tooth-coloured filling can repair a small chip discreetly. For larger damage, your dentist may suggest an alternative such as a crown, and will talk you through the options."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--general--fillings/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--general--fillings/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More general <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/general/"
+        },
+        "f4": {
+          "value": "All general care"
+        },
+        "f5": {
+          "href": "/services/general/extractions/"
+        },
+        "f6": {
+          "src": "/images/svc-extractions.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "General"
+        },
+        "f8": {
+          "value": "Tooth Extractions"
+        },
+        "f9": {
+          "value": "Wherever it is possible, our preference is always to save a natural tooth rather than remove it."
+        },
+        "f10": {
+          "href": "/services/general/dental-emergencies/"
+        },
+        "f11": {
+          "src": "/images/svc-emergencies.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "General"
+        },
+        "f13": {
+          "value": "Dental Emergencies"
+        },
+        "f14": {
+          "value": "Dental pain and injuries rarely arrive at a convenient moment, and they can be both distressing and difficult to ignore."
+        },
+        "f15": {
+          "href": "/services/general/grinding-clenching-tmj/"
+        },
+        "f16": {
+          "src": "/images/svc-bruxism.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "General"
+        },
+        "f18": {
+          "value": "Grinding &amp; Clenching (Bruxism)/TMJ"
+        },
+        "f19": {
+          "value": "Do you wake with a tense or aching jaw, or experience headaches you cannot quite explain?"
+        },
+        "f20": {
+          "href": "/services/general/snoring-mandibular-advancement-splint/"
+        },
+        "f21": {
+          "src": "/images/svc-snoring.webp",
+          "alt": ""
+        },
+        "f22": {
+          "value": "General"
+        },
+        "f23": {
+          "value": "Snoring &amp; Mandibular Advancement Splints"
+        },
+        "f24": {
+          "value": "Snoring can be a sign of sleep apnoea. A custom splint is one treatment option once it has been diagnosed through a sleep study."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--general--fillings/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

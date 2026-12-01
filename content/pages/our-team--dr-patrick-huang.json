@@ -1,0 +1,184 @@
+{
+  "key": "our-team--dr-patrick-huang",
+  "route": "/our-team/dr-patrick-huang/",
+  "file": "our-team/dr-patrick-huang/index.html",
+  "title": "Dr Patrick Huang",
+  "group": "Team",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/our-team/dr-patrick-huang/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dr Patrick Huang | Principal Dentist | Lyneham Dental Care",
+    "metaDescription": "Meet Dr Patrick Huang, Principal Dentist at Lyneham Dental Care in Canberra: calm, considered, and dedicated to cosmetic and restorative dentistry.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "our-team--dr-patrick-huang/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Our Team"
+        },
+        "f5": {
+          "value": "Dr Patrick Huang"
+        },
+        "f6": {
+          "value": "Principal Dentist"
+        },
+        "f7": {
+          "value": "Dr Patrick <em>Huang</em>"
+        },
+        "f8": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f9": {
+          "value": "Principal Dentist"
+        },
+        "f10": {
+          "value": "Dr Patrick Huang completed a Bachelor of Science in his native Vancouver before earning his Bachelor of Dentistry at the University of Sydney in 2007. After several years in private practice in Sydney, he was drawn to Canberra, and in 2011 became Principal Dentist at Lyneham Dental Care."
+        },
+        "f11": {
+          "value": "Patrick believes that good dentistry begins with a good conversation. He works closely with his patients to help them make well-informed decisions, with a particular dedication to cosmetic and restorative dentistry. Committed to continuing education, he is forever refining his craft, and his calm, measured manner has put many an anxious patient at ease."
+        },
+        "f12": {
+          "value": "Outside the practice, Patrick enjoys exploring Canberra with his wife and son. He loves watching his son play basketball and recently started running. He welcomes any recommendations for running trails. He is proud to call Canberra home, while remaining a steadfast supporter of the Vancouver Canucks."
+        },
+        "f13": {
+          "value": "Book with our team"
+        },
+        "f14": {
+          "value": "Call {{site:phone}}"
+        },
+        "f15": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang, Principal Dentist at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "our-team--dr-patrick-huang/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Team"
+        },
+        "f2": {
+          "value": "Meet the rest of the <em>team</em>"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Back to Our Team"
+        },
+        "f5": {
+          "href": "/our-team/dr-kaitlyn-beers/"
+        },
+        "f6": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers"
+        },
+        "f7": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f8": {
+          "value": "BDS (Adel)"
+        },
+        "f9": {
+          "value": "Associate Dentist"
+        },
+        "f10": {
+          "value": "View profile"
+        },
+        "f11": {
+          "href": "/our-team/dr-hung-ting-lin/"
+        },
+        "f12": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin"
+        },
+        "f13": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f14": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f15": {
+          "value": "Associate Dentist"
+        },
+        "f16": {
+          "value": "View profile"
+        },
+        "f17": {
+          "href": "/our-team/dr-teresa-viengkhou/"
+        },
+        "f18": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou"
+        },
+        "f19": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f20": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f21": {
+          "value": "Associate Dentist"
+        },
+        "f22": {
+          "value": "View profile"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "our-team--dr-patrick-huang/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book with our team"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

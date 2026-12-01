@@ -1,0 +1,307 @@
+{
+  "key": "dentist-downer",
+  "route": "/dentist-downer/",
+  "file": "dentist-downer/index.html",
+  "title": "Dentist Near Downer",
+  "group": "Suburb pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dentist Near Downer | Lyneham Dental Care, Canberra",
+    "metaDescription": "A gentle dentist close to Downer. Lyneham Dental Care welcomes new patients, with complimentary parking and HICAPS claims. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "dentist-downer/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Trusted dental care, close to Downer"
+        },
+        "f4": {
+          "value": "Dentist near Downer"
+        },
+        "f5": {
+          "value": "Trusted dental care, close to <em>Downer</em>"
+        },
+        "f6": {
+          "value": "Lyneham Dental Care is one of the closest practices to Downer, a short distance to the west at the Lyneham Shops. Independent and family owned, we have cared for the inner north with a steady hand and a gentle approach for more than thirty years."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": "A smiling woman in the dental chair"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "dentist-downer/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f3": {
+          "value": "Being independent and family owned means continuity of care, familiar faces, and the time to do things properly. Our dentists listen first, explain your options clearly, and help you decide on your care at a pace that suits you, with advice you can trust."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "dentist-downer/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We provide the full range of everyday dental care, considered and tailored to you:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/preventative/"
+        },
+        "f7": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Preventative"
+        },
+        "f10": {
+          "value": "Examinations, professional cleans and children’s dentistry."
+        },
+        "f11": {
+          "href": "/services/general/"
+        },
+        "f12": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "General"
+        },
+        "f15": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding and snoring."
+        },
+        "f16": {
+          "href": "/services/cosmetic/"
+        },
+        "f17": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "Cosmetic"
+        },
+        "f20": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "dentist-downer/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Downer"
+        },
+        "f2": {
+          "value": "Convenient for <em>Downer</em>"
+        },
+        "f3": {
+          "value": "One of the closest dental practices to Downer."
+        },
+        "f4": {
+          "value": "Complimentary parking directly outside, with public transport close by."
+        },
+        "f5": {
+          "value": "An independent and family-owned practice."
+        },
+        "f6": {
+          "value": "On-the-spot health fund claims through HICAPS."
+        },
+        "f7": {
+          "value": "Care for every age and stage of life."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "dentist-downer/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Finding us from <em>Downer</em>"
+        },
+        "f3": {
+          "value": "We are at {{site:street}}, at the Lyneham Shops, only a short drive west of Downer through the quiet inner-north streets, with complimentary parking directly outside."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Opening hours"
+        },
+        "f6": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "value": "Get directions"
+        },
+        "f10": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "dentist-downer/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Downer"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How far is the practice from Downer?"
+        },
+        "f4": {
+          "value": "Only a short distance: we are one of the closest dental practices to Downer, at the Lyneham Shops just to the west."
+        },
+        "f5": {
+          "value": "Is parking available?"
+        },
+        "f6": {
+          "value": "Yes, there is complimentary parking directly outside the practice."
+        },
+        "f7": {
+          "value": "Are you accepting new patients from Downer?"
+        },
+        "f8": {
+          "value": "We are, and we would be glad to welcome you. Department of Veterans’ Affairs (DVA) patients are also always welcome."
+        },
+        "f9": {
+          "value": "Can I claim my health fund benefit on the spot?"
+        },
+        "f10": {
+          "value": "Yes, we offer instant claims through HICAPS, so you only settle the gap. Please bring your card."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "dentist-downer/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome to Downer <em>patients</em>"
+        },
+        "f4": {
+          "value": "Being so close by, we would be delighted to become your local dental practice."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

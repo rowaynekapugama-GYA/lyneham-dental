@@ -1,0 +1,73 @@
+{
+  "practiceName": "Lyneham Dental Care",
+  "phone": "02 6249 1785",
+  "email": "admin@lynehamdentalcare.com.au",
+  "address": {
+    "street": "45 Hall Street",
+    "suburb": "Lyneham",
+    "state": "ACT",
+    "postcode": "2602",
+    "landmark": "at the Lyneham Shops"
+  },
+  "hours": [
+    {
+      "day": "Monday",
+      "open": true,
+      "opens": "08:30",
+      "closes": "17:30"
+    },
+    {
+      "day": "Tuesday",
+      "open": true,
+      "opens": "08:30",
+      "closes": "17:30"
+    },
+    {
+      "day": "Wednesday",
+      "open": true,
+      "opens": "08:30",
+      "closes": "17:30"
+    },
+    {
+      "day": "Thursday",
+      "open": true,
+      "opens": "08:30",
+      "closes": "17:30"
+    },
+    {
+      "day": "Friday",
+      "open": true,
+      "opens": "08:30",
+      "closes": "17:30"
+    },
+    {
+      "day": "Saturday",
+      "open": false,
+      "opens": "",
+      "closes": ""
+    },
+    {
+      "day": "Sunday",
+      "open": false,
+      "opens": "",
+      "closes": ""
+    }
+  ],
+  "abn": "80 436 631 241",
+  "cdbsAges": "2 to 17",
+  "areaServed": "Canberra",
+  "acceptingNewPatients": true,
+  "bookingUrl": "https://bookings.zavy360.com/booking/lynehamdentalcare/locations/34a0f83b-1793-4307-8b63-6accc1ebb4ad/reasons",
+  "mapLink": "https://www.google.com/maps/place/Lyneham+Dental+Care/data=!4m2!3m1!1s0x0:0x88be657c269b8f4d",
+  "mapEmbed": "https://www.google.com/maps?q=Lyneham+Dental+Care,+45+Hall+Street,+Lyneham+ACT+2602&output=embed",
+  "mapCid": "9853424618631302989",
+  "logo": "/logo.png",
+  "schemaImage": "/images/hero-a.webp",
+  "tracking": {
+    "gtmId": ""
+  },
+  "hideFromGoogle": false,
+  "seoDefaults": {
+    "ogImage": "/images/og-lyneham-dental-care.jpg"
+  }
+}

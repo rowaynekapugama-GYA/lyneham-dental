@@ -1,5 +1,49 @@
 # Changelog
 
+## v2.0.0 (1 December 2026): the client dashboard
+
+Built from main at b6463ad (v1.8.0). Same repo (`rowaynekapugama-GYA/lyneham-dental`), an update, not a new one.
+
+Commit message: "dashboard: GYA client dashboard (SCOFIS standard) on Next.js and Payload, public site unchanged"
+
+### The public site: unchanged
+- Every one of the 42 pages (41 and the 404) is rendered from `content/` and is byte for byte the v1.8.0 file (`npm run qa:parity`: 42 of 42 identical). A pixel check at 1280 and 390 px on six pages found no difference.
+- Same addresses: the 41 old-address rules (43 old addresses) each land in one 301; the trailing slash is one 308, never on `/api/` or `/.well-known/`; the branded 404 returns a real 404. Tested against the production build: 345 addresses compared with v1.8.0 on Vercel's route compiler.
+- Same headers: HSTS (no includeSubDomains), the same public Content-Security-Policy, `noindex` on `*.vercel.app`, the same caching.
+- Planned differences, both outside the pages:
+  - `robots.txt` adds `Disallow: /admin/` and `Disallow: /cms/` (it already had `/api/`).
+  - `main.js`: the Tag Manager loader also checks it is not in the dashboard (`/admin`, `/cms`), and its container ID and phone number are now written from Site Settings at build time (empty container: nothing loads, as before).
+
+### New: the client dashboard at /admin
+- The GYA standard (SCOFIS) dashboard: sign in, sidebar (Dashboard, Pages, Blog Posts, Media Library, Team, Enquiries, SEO, Site Settings, Redirects and Users for GYA only), top bar with View site and the user's role.
+- **Visual page editor** for all 42 pages and Header, menu and footer: the real page in the middle (Desktop 1280 px, Mobile 390 px), click any wording to edit it in place (accent words, bold and links kept), click any photo to replace it (including the hero photos under their shade), click a button or link and Change link. Content | SEO | Sections | Settings panel, PHOTOS ON THIS PAGE with Describe the photo and Replace, Put back the original photo, Save changes and Publish website kept separate, and a warning before leaving with unsaved changes.
+- Coverage: every visible word and photo on every page can be edited by clicking (3,215 wording spots, 531 shaded practice details), except the menu (part of the design) and the skip link.
+- **Sections**: every section by name, drag to reorder, the switch to hide, open as a form; 108 groups of repeated cards, questions and rows can be added (copied), reordered and removed.
+- **Practice details** (phone, email, address, hours, ABN, CDBS ages) are shaded chips in the wording, changed once in Site Settings, and flow into every page, the header and footer, `tel:` links, the SEO wording and the Dentist schema.
+- **Footer** wording editable from any page; it changes every page.
+- **Earlier versions**: the last 20 saves of each page, with Put this version back.
+- **Blog Posts**: list (All, Published, Drafts, search), editor with the AHPRA reminder, Publish and Unpublish. The first published post adds the blog's cards, the article page with Article and Breadcrumb schema, the sitemap entries, and takes the noindex off `/blog/`; unpublishing the last one puts it all back.
+- **Media Library** (Vercel Blob, public, Sydney): drop zone, search, grid, Describe the photo, Replace everywhere, Delete. Uploads become WebP at most 2400 px; big phone photos are shrunk in the browser first.
+- **Enquiries**: every contact form submission is saved with its form name (as well as emailed), All and Not followed up, search, Followed up and notes, Download for Excel (CSV).
+- **SEO**: every page and post with Good, Short, Too long or Missing for the title and description, a Worth a look filter and an Edit pop-up.
+- **Site Settings**: only what the site shows. GYA only: map embed, Tag Manager container ID (moved here from `main.js`), enquiry recipients, Google business details and Hide the whole website from Google.
+- **Team** opens the Our Team page in the editor (order kept: Dr Huang, Dr Beers, Dr Lin, Dr Viengkhou; no photos of non-dentist staff).
+- **Roles**: admin (GYA) and editor (practice). Editors never see Redirects, Users, the import tools or the GYA-only settings, and the API refuses them too. A temporary password must be changed at the first sign in. The first login is made on `/admin/login` while `ALLOW_FIRST_USER` is set; Payload's `/cms/create-first-user` is always closed.
+- Payload's own admin is at `/cms` (GYA only). `/admin`, `/cms` and the APIs are `noindex`, out of the sitemap and disallowed in `robots.txt`, with their own Content-Security-Policy (the public one is not loosened). Tag Manager never loads in the dashboard or its editor.
+
+### The contact form
+- Same address (`/api/enquiry`), checks, replies, Reply-To and variables (`SMTP2GO_API_KEY`, `SENDER_EMAIL`, `ENQUIRY_TO`), with the same fallback recipients (admin@lynehamdentalcare.com.au and rowayne@gyaclients.com). Now a Next.js route, and every submission is also saved to Enquiries. Nothing submitted is ever written to the logs.
+
+### Under the hood
+- Next.js 15.4 hosts `/admin`, `/cms` and the APIs; Payload 3.90 with Neon Postgres (migrations, `push` off) and Vercel Blob. `vercel.json` sets the framework, install and build commands and the Sydney region.
+- `content/` (the site as data) was converted once from the v1.8.0 files by `tools/extract-static-site/extract.py`; the build pulls the dashboard into it, and falls back to it with no database, an empty one or one not imported yet.
+- Removed: the root page folders, `404.html`, `sitemap.xml` and `robots.txt` (now generated into `public/` at build time), `api/enquiry.js` (now `src/app/api/enquiry`). Images, CSS and icons moved into `public/` unchanged.
+- QA: `qa:parity`, `qa:editor`, `qa:banned`, `qa:secrets`, `qa:dashes`, and `tools/qa/` (the dashboard browser drive and the staging audit).
+
+### Not changed
+- No client wording, names, qualifications, photos, prices or tracking IDs. The AHPRA scan only flags (`data/ahpra-flagged.json`, the audit report).
+- Not migrated: the old "History of Lyneham Dental Care" post.
+
 ## v1.8.0 (1 December 2026): launch readiness
 
 Built from main at ccd07bc (v1.7.3).

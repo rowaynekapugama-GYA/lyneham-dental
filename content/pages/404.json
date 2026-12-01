@@ -1,0 +1,55 @@
+{
+  "key": "404",
+  "route": null,
+  "file": "404.html",
+  "title": "Page not found (404)",
+  "group": "Legal and practice information",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": false
+  },
+  "seo": {
+    "metaTitle": "Page not found | Lyneham Dental Care",
+    "metaDescription": "The page you are looking for could not be found.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "noindex, follow",
+    "noindex": false
+  },
+  "lastmod": null,
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "404/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "404"
+        },
+        "f2": {
+          "value": "We can't find <em>that page</em>"
+        },
+        "f3": {
+          "value": "The page may have moved when we updated our website. These links may help."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        },
+        "f6": {
+          "value": "<a href=\"/\">Home</a> &nbsp; <a href=\"/services/\">Services</a> &nbsp; <a href=\"/contact/\">Contact</a>"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "key": "privacy-policy",
+  "route": "/privacy-policy/",
+  "file": "privacy-policy/index.html",
+  "title": "Privacy Policy and Health Records",
+  "group": "Legal and practice information",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Privacy Policy and Health Records | Lyneham Dental Care",
+    "metaDescription": "How Lyneham Dental Care collects, uses, stores and protects your personal and health information, and how to access your records or make a complaint.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-12-01",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "privacy-policy/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Privacy Policy"
+        },
+        "f4": {
+          "value": "Legal"
+        },
+        "f5": {
+          "value": "Privacy policy"
+        },
+        "f6": {
+          "value": "How Lyneham Dental Care collects, uses and protects your personal and health information."
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "privacy-policy/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "1. About this policy"
+        },
+        "f2": {
+          "value": "Lyneham Dental Care is a private dental practice at {{site:address}}. The practice is operated by The Trustee for The LDC Trust (ABN {{site:abn}}). This policy explains how we collect, use, store and share your personal information, including your health information, and how you can see or correct it."
+        },
+        "f3": {
+          "value": "We handle personal information in line with the Privacy Act 1988 (Cth), including the Australian Privacy Principles, and the Health Records (Privacy and Access) Act 1997 (ACT). The policy applies to patients, parents and guardians of patients, people who contact us, and visitors to our website."
+        },
+        "f4": {
+          "value": "You can ask us for a free copy of this policy in another form, such as a printed copy, at reception or by calling <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        },
+        "f5": {
+          "value": "2. What we collect and how"
+        },
+        "f6": {
+          "value": "We collect the information we need to provide safe, appropriate dental care and to run the practice. This may include:"
+        },
+        "f7": {
+          "value": "<strong>Contact and identity details:</strong> your name, date of birth, address, phone number, email address and emergency contact"
+        },
+        "f8": {
+          "value": "<strong>Health information:</strong> your medical and dental history, medications, allergies, examination notes, radiographs (x-rays), photographs, scans, treatment plans and records of the care we provide"
+        },
+        "f9": {
+          "value": "<strong>Payment and claim details:</strong> your health fund, Medicare number (for the Child Dental Benefits Schedule), Department of Veterans’ Affairs (DVA) details and payment records"
+        },
+        "f10": {
+          "value": "<strong>For children:</strong> the details of a parent or guardian"
+        },
+        "f11": {
+          "value": "We usually collect this information from you directly: when you book, fill in our patient forms, attend an appointment, call or email us, send an enquiry through our website, or book online."
+        },
+        "f12": {
+          "value": "Sometimes we receive information from others, such as a referring dentist or doctor, a specialist, a health fund, Medicare or DVA, or a parent, guardian or carer. We only do this where it is needed for your care or you would reasonably expect it."
+        },
+        "f13": {
+          "value": "You can ask to deal with us anonymously or under a different name, for example for a general enquiry. For treatment and claims, we need your real details."
+        },
+        "f14": {
+          "value": "<strong>CCTV.</strong> We use CCTV at the practice for security, with signs where cameras operate."
+        },
+        "f15": {
+          "value": "3. How we use and share your information"
+        },
+        "f16": {
+          "value": "We use your information to:"
+        },
+        "f17": {
+          "value": "assess, diagnose and treat you, and plan your care"
+        },
+        "f18": {
+          "value": "send appointment reminders and recalls by SMS and email (you can tell us which you prefer)"
+        },
+        "f19": {
+          "value": "process payments and claims with your health fund through HICAPS, and with Medicare (Child Dental Benefits Schedule) or DVA where they apply"
+        },
+        "f20": {
+          "value": "meet our legal, professional and insurance obligations, and improve the quality and safety of our care"
+        },
+        "f21": {
+          "value": "We only share your information where it is needed for your care, where you have agreed, or where the law requires or allows it. This may include:"
+        },
+        "f22": {
+          "value": "specialists, doctors and other health practitioners involved in your care, such as when we refer you"
+        },
+        "f23": {
+          "value": "dental laboratories that make crowns, bridges, mouthguards and other appliances"
+        },
+        "f24": {
+          "value": "your health fund, Medicare and DVA, to process claims"
+        },
+        "f25": {
+          "value": "the service providers who help us run the practice, such as our practice management and online booking system (Zavy), IT support and our website and email providers, who may only use the information to provide their service to us"
+        },
+        "f26": {
+          "value": "our insurers and professional advisers, and government bodies where the law requires it"
+        },
+        "f27": {
+          "value": "We do not sell your personal information."
+        },
+        "f28": {
+          "value": "<strong>Marketing.</strong> We don’t currently send newsletters or promotional messages. If that changes, we will only send them with your consent, and you will be able to opt out at any time. Appointment reminders and recalls are part of your care, not marketing."
+        },
+        "f29": {
+          "value": "4. Storage, security and how long we keep records"
+        },
+        "f30": {
+          "value": "Our patient records are digital and are kept in Zavy, our practice management system, which stores them in Australia. Digital x-rays are stored on a server at the practice, with cloud backup through Datto; our IT provider, Biztech, has confirmed that this backup is stored in Australia. Digital impressions (3D scans of your teeth) are stored and processed through DS Core, a Dentsply Sirona service, in Sydney."
+        },
+        "f31": {
+          "value": "We protect your records with password-protected accounts, access limited to team members who need it, secure systems and staff confidentiality obligations. Any paper documents are kept securely and destroyed securely when no longer needed."
+        },
+        "f32": {
+          "value": "<strong>Information sent overseas.</strong> Patient records are stored in Australia. If you send an enquiry through our website, your message passes through our website host and email delivery service before it reaches us, and these providers may process it outside Australia, including in the United States. Please don’t include detailed health information in a website enquiry; we’ll discuss that with you directly."
+        },
+        "f33": {
+          "value": "<strong>How long we keep records.</strong> As required by ACT law, we keep health records for at least seven years after the last entry for adults. For a patient who was under 18 at the time of treatment, we keep them at least until they turn 25. After these periods, records may be securely destroyed or de-identified."
+        },
+        "f34": {
+          "value": "<strong>Data breaches.</strong> If a data breach is likely to cause you serious harm, we will notify you and the Office of the Australian Information Commissioner, as required by the Notifiable Data Breaches scheme."
+        },
+        "f35": {
+          "value": "5. Our website"
+        },
+        "f36": {
+          "value": "<strong>Enquiry form:</strong> when you send an enquiry, we receive your name, phone number, email address, preferred contact method, message and the page you sent it from. We use these only to reply to you."
+        },
+        "f37": {
+          "value": "<strong>Online booking:</strong> our <a href=\"/book-online/\">Book Online</a> page uses Zavy, our practice management system. The details you enter there go straight into our booking system to make your appointment, and Zavy handles them on our behalf."
+        },
+        "f38": {
+          "value": "<strong>Map and fonts:</strong> our map and the fonts on our website are provided by Google. When a page loads them, your browser connects to Google, which may record your IP address and set cookies under its own privacy policy."
+        },
+        "f39": {
+          "value": "<strong>Cookies and analytics:</strong> we do not currently use analytics or advertising cookies on our website. If we add tools such as Google Analytics, we will update this policy first."
+        },
+        "f40": {
+          "value": "Our website links to other websites, such as health funds and government services. We are not responsible for their privacy practices."
+        },
+        "f41": {
+          "value": "6. Access, correction and complaints"
+        },
+        "f42": {
+          "value": "<strong>Seeing your records.</strong> You can ask to see your records or get a copy, in writing or at reception. We will respond within 14 days, as ACT law requires. We may need to confirm your identity first. There is no charge to transfer your records to another practitioner. If a fee applies for copies or a summary, it will be within the limits set under ACT law, and we will tell you before it is charged. In limited cases the law allows us to refuse access, and we will explain why in writing."
+        },
+        "f43": {
+          "value": "<strong>Correcting your information.</strong> If any of your details are wrong or out of date, please tell us and we will correct them. If we disagree that a health record needs changing, you can ask us to attach your statement to it."
+        },
+        "f44": {
+          "value": "<strong>Questions and complaints.</strong> Our Practice Manager, Fay Timmings, looks after privacy questions and complaints. Please contact her first so we can try to resolve your concern. We aim to respond within 30 days."
+        },
+        "f45": {
+          "value": "Post: Fay Timmings, Practice Manager, Lyneham Dental Care, {{site:address}}"
+        },
+        "f46": {
+          "value": "Phone: <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>"
+        },
+        "f47": {
+          "value": "Email: <a href=\"mailto:{{site:email}}\">{{site:email}}</a>"
+        },
+        "f48": {
+          "value": "If you are not satisfied with our response, you can contact:"
+        },
+        "f49": {
+          "value": "<strong>ACT Human Rights Commission</strong> (health services and health records in the ACT): <a href=\"tel:0262052222\">02 6205 2222</a>, <a href=\"https://www.hrc.act.gov.au/health\" target=\"_blank\" rel=\"noopener\">hrc.act.gov.au</a>"
+        },
+        "f50": {
+          "value": "<strong>Office of the Australian Information Commissioner:</strong> <a href=\"tel:1300363992\">1300 363 992</a>, <a href=\"https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us\" target=\"_blank\" rel=\"noopener\">oaic.gov.au</a>"
+        },
+        "f51": {
+          "value": "<strong>Changes to this policy.</strong> We may update this policy from time to time. The current version is always on our website."
+        },
+        "f52": {
+          "value": "Last updated: 24 November 2026"
+        }
+      }
+    }
+  ]
+}

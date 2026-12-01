@@ -1,0 +1,263 @@
+{
+  "key": "services--cosmetic--clear-aligners",
+  "route": "/services/cosmetic/clear-aligners/",
+  "file": "services/cosmetic/clear-aligners/index.html",
+  "title": "Clear Aligners",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/cosmetic/clear-aligners/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Clear Aligners | Lyneham Dental Care, Canberra",
+    "metaDescription": "Clear aligners at Lyneham Dental Care, Canberra: removable clear trays that gradually move teeth, after an assessment to check they suit you. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--cosmetic--clear-aligners/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/cosmetic/"
+        },
+        "f6": {
+          "value": "Cosmetic"
+        },
+        "f7": {
+          "value": "Clear aligners"
+        },
+        "f8": {
+          "value": "Cosmetic"
+        },
+        "f9": {
+          "value": "Clear <em>aligners</em>"
+        },
+        "f10": {
+          "value": "Clear aligners are a series of thin, removable trays that gradually move teeth into a new position. Because they are clear, they are discreet to wear, and they can be taken out to eat, brush and floss. Every treatment begins with an assessment, so that we can advise whether aligners are suitable for you."
+        },
+        "f11": {
+          "value": "Book a consultation"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-clear-aligners.webp",
+          "alt": "Person holding a pair of clear aligners",
+          "srcset": "/images/svc-clear-aligners-800.webp 800w, /images/svc-clear-aligners-1200.webp 1200w, /images/svc-clear-aligners.webp 1600w"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--cosmetic--clear-aligners/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Clear Aligners"
+        },
+        "f2": {
+          "value": "How clear aligners work"
+        },
+        "f3": {
+          "value": "We use the Angel Aligner system. Each set of aligners is made for your teeth and is designed to move them a small amount. You wear each set for a set period, usually for most of the day and night, before moving on to the next. Over the course of treatment, your teeth gradually move towards the planned position."
+        },
+        "f4": {
+          "value": "Are aligners right for you?"
+        },
+        "f5": {
+          "value": "Not everyone is suited to clear aligners. Some bite problems and more complex tooth movements are better treated in other ways. Your dentist will examine your teeth and gums, take any records needed, and explain whether aligners are suitable for you, what they could realistically achieve, and the alternatives, before you decide."
+        },
+        "f6": {
+          "value": "Living with aligners"
+        },
+        "f7": {
+          "value": "Aligners need to be worn as directed to work as planned, and taken out to eat or to drink anything other than water. Some people notice pressure or mild discomfort when they start a new set, which usually settles within a few days. We will see you regularly to check your progress."
+        },
+        "f8": {
+          "value": "After treatment"
+        },
+        "f9": {
+          "value": "Once your teeth have moved, they need to be held in their new position, usually with a retainer. We will explain how to look after your retainer and your teeth, so that you can keep your result for the long term."
+        },
+        "f10": {
+          "value": "Results vary between people, and we will explain what is realistic for your teeth before you begin."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--cosmetic--clear-aligners/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Clear Aligners"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Are clear aligners suitable for everyone?"
+        },
+        "f4": {
+          "value": "No. Some situations are better treated in other ways, which is why every treatment starts with an assessment. Your dentist will explain your options."
+        },
+        "f5": {
+          "value": "How long does treatment take?"
+        },
+        "f6": {
+          "value": "It depends on how much your teeth need to move. Your dentist will give you an estimate after your assessment."
+        },
+        "f7": {
+          "value": "Do clear aligners hurt?"
+        },
+        "f8": {
+          "value": "Many people feel some pressure or mild discomfort for a day or two after starting a new set of aligners. This usually settles quickly."
+        },
+        "f9": {
+          "value": "Will I need a retainer afterwards?"
+        },
+        "f10": {
+          "value": "In most cases, yes. Teeth can drift back after treatment, so a retainer helps hold them in their new position."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--cosmetic--clear-aligners/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book a consultation"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--cosmetic--clear-aligners/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More cosmetic <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/cosmetic/"
+        },
+        "f4": {
+          "value": "All cosmetic care"
+        },
+        "f5": {
+          "href": "/services/cosmetic/teeth-whitening/"
+        },
+        "f6": {
+          "src": "/images/svc-whitening.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Cosmetic"
+        },
+        "f8": {
+          "value": "Teeth Whitening"
+        },
+        "f9": {
+          "value": "Teeth whitening is a refined and straightforward way to lighten the colour of your teeth and freshen your smile, whether in preparation for a special occasion, or simply to address the gradual discolouration that comes with everyday life."
+        },
+        "f10": {
+          "href": "/services/cosmetic/veneers/"
+        },
+        "f11": {
+          "src": "/images/svc-veneers.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Cosmetic"
+        },
+        "f13": {
+          "value": "Porcelain Veneers"
+        },
+        "f14": {
+          "value": "Porcelain veneers are thin, custom-made shells of tooth-coloured ceramic, designed and bonded to the front of a tooth to refine its colour, shape or size."
+        },
+        "f15": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f16": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Related"
+        },
+        "f18": {
+          "value": "Examinations and Professional Cleaning"
+        },
+        "f19": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--cosmetic--clear-aligners/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        },
+        "f2": {
+          "value": "Results vary between individuals."
+        }
+      }
+    }
+  ]
+}

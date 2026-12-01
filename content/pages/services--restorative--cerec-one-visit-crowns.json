@@ -1,0 +1,277 @@
+{
+  "key": "services--restorative--cerec-one-visit-crowns",
+  "route": "/services/restorative/cerec-one-visit-crowns/",
+  "file": "services/restorative/cerec-one-visit-crowns/index.html",
+  "title": "Single-Visit Crowns (CEREC)",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/restorative/cerec-one-visit-crowns/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Single-Visit Crowns (CEREC) | Lyneham Dental Care, Canberra",
+    "metaDescription": "Custom ceramic crowns designed and placed in a single visit at Lyneham Dental Care, Canberra: no moulds, no temporary crown, no second appointment. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--restorative--cerec-one-visit-crowns/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/restorative/"
+        },
+        "f6": {
+          "value": "Restorative"
+        },
+        "f7": {
+          "value": "Single-visit ceramic crowns"
+        },
+        "f8": {
+          "value": "Restorative"
+        },
+        "f9": {
+          "value": "Single-visit ceramic <em>crowns</em>"
+        },
+        "f10": {
+          "value": "A crown is a tailored cap that fits over a damaged or weakened tooth, restoring its strength and appearance and protecting what remains. Crowns are one of the most dependable ways to give a compromised tooth a new lease of life, and at Lyneham Dental Care, we are often able to complete the entire process in a single visit, sparing you the inconvenience of moulds, temporary crowns and a second appointment."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-cerec.webp",
+          "alt": "A smiling older woman relaxed in the dental chair"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--restorative--cerec-one-visit-crowns/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "CEREC One-Visit Crowns"
+        },
+        "f2": {
+          "value": "When a crown is recommended"
+        },
+        "f3": {
+          "value": "Your dentist may suggest a crown when a tooth is significantly weakened, heavily filled, cracked, or has undergone root canal treatment and needs protecting. A crown can also restore a tooth that has worn down or broken. In each case, the aim is the same: to protect and preserve your natural tooth, keeping it strong and comfortable for everyday use."
+        },
+        "f4": {
+          "value": "The benefit of single-visit dentistry"
+        },
+        "f5": {
+          "value": "Using the CEREC system, we take a precise digital scan of your tooth, with no need for conventional putty moulds, design your ceramic crown on screen, and craft it here at the practice while you wait. The finished crown is placed the same day, which removes the need for a temporary crown or a return visit. Where CEREC is not the most suitable choice for your particular tooth, we work with skilled local technicians instead, and will always recommend the option that serves you best."
+        },
+        "f6": {
+          "value": "A natural-looking, lasting result"
+        },
+        "f7": {
+          "value": "Modern ceramic crowns are designed to look and feel like a natural tooth, matched in shade and shape to blend with your smile. They are strong and hard-wearing, and with good care can last many years. We will check your crown at your regular visits to make sure it continues to serve you well."
+        },
+        "f8": {
+          "value": "Caring for your crown"
+        },
+        "f9": {
+          "value": "A crowned tooth is cared for much like any other: regular brushing, daily flossing and routine check-ups will help it last. While crowns are durable, it is wise to avoid biting very hard objects. If you ever notice any discomfort or a change in how your crown feels, please let us know."
+        },
+        "f10": {
+          "value": "Because the entire process is completed in one appointment, a single-visit crown can be a particularly convenient option for busy patients, or for anyone who would simply prefer to avoid the wait and the return trip that a traditional crown involves."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--restorative--cerec-one-visit-crowns/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "CEREC One-Visit Crowns"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "What is the advantage of a single-visit crown?"
+        },
+        "f4": {
+          "value": "A single-visit crown is designed, made and placed in one appointment, so there is no need for putty moulds, a temporary crown or a second visit. It is a convenient, comfortable option for many patients."
+        },
+        "f5": {
+          "value": "Does getting a crown hurt?"
+        },
+        "f6": {
+          "value": "We make sure the tooth is comfortably numb while it is prepared, so the procedure should not hurt. Some mild sensitivity afterwards is normal and usually settles."
+        },
+        "f7": {
+          "value": "How long do ceramic crowns last?"
+        },
+        "f8": {
+          "value": "With good care, crowns can last many years. Their lifespan depends on factors such as your oral health and habits, and we will monitor your crown at your regular check-ups."
+        },
+        "f9": {
+          "value": "Will my crown look natural?"
+        },
+        "f10": {
+          "value": "Yes, ceramic crowns are matched in shade and shape to blend with your surrounding teeth, so the result looks and feels natural."
+        },
+        "f11": {
+          "value": "Is a single-visit crown suitable for every tooth?"
+        },
+        "f12": {
+          "value": "It suits many situations, but not all. Where CEREC is not the best choice for your particular tooth, we work with skilled local technicians instead, and will recommend the most appropriate option for you."
+        },
+        "f13": {
+          "value": "How do I look after a crowned tooth?"
+        },
+        "f14": {
+          "value": "Care for it as you would any tooth: regular brushing, daily flossing and routine visits. Avoid biting very hard objects, and let us know if your crown ever feels uncomfortable."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--restorative--cerec-one-visit-crowns/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--restorative--cerec-one-visit-crowns/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More restorative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/restorative/"
+        },
+        "f4": {
+          "value": "All restorative care"
+        },
+        "f5": {
+          "href": "/services/restorative/crowns-and-bridges/"
+        },
+        "f6": {
+          "src": "/images/svc-crowns-bridges.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Restorative"
+        },
+        "f8": {
+          "value": "Crowns &amp; Bridges"
+        },
+        "f9": {
+          "value": "When a tooth needs more support than a filling can offer, or a gap has been left by a missing tooth, crowns and bridges are two well-established ways to restore your smile to full strength."
+        },
+        "f10": {
+          "href": "/services/restorative/inlays-and-onlays/"
+        },
+        "f11": {
+          "src": "/images/svc-inlays-onlays.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Restorative"
+        },
+        "f13": {
+          "value": "Inlays &amp; Onlays"
+        },
+        "f14": {
+          "value": "Inlays and onlays occupy the middle ground between a filling and a crown."
+        },
+        "f15": {
+          "href": "/services/restorative/root-canal-treatment/"
+        },
+        "f16": {
+          "src": "/images/svc-root-canal.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Restorative"
+        },
+        "f18": {
+          "value": "Root Canal Treatment"
+        },
+        "f19": {
+          "value": "Root canal treatment treats inflamed or infected pulp inside a tooth, so that the tooth can be kept rather than removed."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--restorative--cerec-one-visit-crowns/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

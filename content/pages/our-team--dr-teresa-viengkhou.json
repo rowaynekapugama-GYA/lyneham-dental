@@ -1,0 +1,184 @@
+{
+  "key": "our-team--dr-teresa-viengkhou",
+  "route": "/our-team/dr-teresa-viengkhou/",
+  "file": "our-team/dr-teresa-viengkhou/index.html",
+  "title": "Dr Teresa Viengkhou",
+  "group": "Team",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/our-team/dr-teresa-viengkhou/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dr Teresa Viengkhou | Dentist | Lyneham Dental Care, Canberra",
+    "metaDescription": "Meet Dr Teresa Viengkhou at Lyneham Dental Care in Canberra: a thoughtful dentist offering general care, teeth whitening and snore-appliance consultations.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "our-team--dr-teresa-viengkhou/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Our Team"
+        },
+        "f5": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f6": {
+          "value": "Associate Dentist"
+        },
+        "f7": {
+          "value": "Dr Teresa <em>Viengkhou</em>"
+        },
+        "f8": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f9": {
+          "value": "Associate Dentist"
+        },
+        "f10": {
+          "value": "Dr Teresa Viengkhou grew up in suburban Melbourne and completed her dental studies at the University of Sydney. She practised in Tasmania before making Canberra her home."
+        },
+        "f11": {
+          "value": "Honest, compassionate and patient-centred, Teresa enjoys the variety of general dentistry, and also offers teeth whitening and mandibular advancement splint (snore appliance) consultations. Her favourite part of any appointment is getting to know each patient and tailoring treatment to their individual goals."
+        },
+        "f12": {
+          "value": "Still relatively new to the city, Teresa is always grateful for a recommendation on a good bushwalk or a fine coffee. In her free time she enjoys exploring Canberra with her husband and experimenting with new recipes at home."
+        },
+        "f13": {
+          "value": "Book with our team"
+        },
+        "f14": {
+          "value": "Call {{site:phone}}"
+        },
+        "f15": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou, Associate Dentist at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "our-team--dr-teresa-viengkhou/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Team"
+        },
+        "f2": {
+          "value": "Meet the rest of the <em>team</em>"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Back to Our Team"
+        },
+        "f5": {
+          "href": "/our-team/dr-patrick-huang/"
+        },
+        "f6": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang"
+        },
+        "f7": {
+          "value": "Dr Patrick Huang"
+        },
+        "f8": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f9": {
+          "value": "Principal Dentist"
+        },
+        "f10": {
+          "value": "View profile"
+        },
+        "f11": {
+          "href": "/our-team/dr-kaitlyn-beers/"
+        },
+        "f12": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers"
+        },
+        "f13": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f14": {
+          "value": "BDS (Adel)"
+        },
+        "f15": {
+          "value": "Associate Dentist"
+        },
+        "f16": {
+          "value": "View profile"
+        },
+        "f17": {
+          "href": "/our-team/dr-hung-ting-lin/"
+        },
+        "f18": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin"
+        },
+        "f19": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f20": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f21": {
+          "value": "Associate Dentist"
+        },
+        "f22": {
+          "value": "View profile"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "our-team--dr-teresa-viengkhou/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book with our team"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "note": "Client-approved wording that the word scan matches. Reported to the practice in audit/AUDIT-REPORT.md (section 13); never rewritten by GYA without the practice's approval.",
+  "flagged": [
+    {
+      "file": "content/pages/services--general--dental-emergencies.json",
+      "phrase": "acting quickly gives the best chance of a good outcome",
+      "why": "\"best\" as advice, not a claim"
+    },
+    {
+      "file": "content/pages/services--general--dental-emergencies.json",
+      "phrase": "We can advise on the best course and arrange to see you",
+      "why": "\"best\" as advice, not a claim"
+    },
+    {
+      "file": "content/pages/services--general--dental-emergencies.json",
+      "phrase": "will do our best to see you as soon as possible",
+      "why": "\"do our best\" is an effort, not a claim"
+    },
+    {
+      "file": "content/pages/services--general--grinding-clenching-tmj.json",
+      "phrase": "gives us the best chance of protecting your teeth",
+      "why": "\"best\" as advice, not a claim"
+    },
+    {
+      "file": "content/pages/services--general--snoring-mandibular-advancement-splint.json",
+      "phrase": "The best starting point is a consultation",
+      "why": "\"best\" as advice, not a claim"
+    },
+    {
+      "file": "content/pages/services--preventative--fissure-sealants.json",
+      "phrase": "they are not a guarantee against decay",
+      "why": "says there is no guarantee: the opposite of a guarantee claim"
+    },
+    {
+      "file": "content/pages/services--restorative--cerec-one-visit-crowns.json",
+      "phrase": "Where CEREC is not the best choice for your particular tooth",
+      "why": "\"best\" about suitability, not a claim"
+    },
+    {
+      "file": "content/pages/services--restorative--crowns-and-bridges.json",
+      "phrase": "the best starting point is a consultation",
+      "why": "\"best\" as advice, not a claim"
+    },
+    {
+      "file": "content/pages/services--restorative--inlays-and-onlays.json",
+      "phrase": "it offers the best of both worlds",
+      "why": "an idiom about the treatment; low risk, the practice may prefer to reword"
+    },
+    {
+      "file": "content/pages/services--cosmetic--veneers.json",
+      "phrase": "depending on what will achieve the best result for your situation",
+      "why": "\"best\" about choosing a method for the patient; low risk"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "key": "services--restorative",
+  "route": "/services/restorative/",
+  "file": "services/restorative/index.html",
+  "title": "Restorative Dentistry",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"mega-head\" href=\"/services/restorative/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Restorative Dentistry | Lyneham Dental Care, Canberra",
+    "metaDescription": "Restorative dentistry in Canberra: single-visit crowns, crowns and bridges, inlays and onlays, and root canal treatment. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--restorative/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "value": "Restorative"
+        },
+        "f6": {
+          "value": "Services"
+        },
+        "f7": {
+          "value": "Restorative <em>dentistry</em>"
+        },
+        "f8": {
+          "value": "When a tooth has been damaged, restorative dentistry brings back its strength, shape and function, so that you can eat, speak and smile with confidence again. Throughout, we preserve as much of your natural tooth as we possibly can, using modern techniques such as our single-visit ceramic system."
+        },
+        "f9": {
+          "value": "Book an appointment"
+        },
+        "f10": {
+          "value": "Call {{site:phone}}"
+        },
+        "f11": {
+          "src": "/images/cerec-unit.webp",
+          "alt": "A dentist designing a restoration at the CEREC unit at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--restorative/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Restorative"
+        },
+        "f2": {
+          "value": "In this <em>category</em>"
+        },
+        "f3": {
+          "href": "/services/restorative/cerec-one-visit-crowns/"
+        },
+        "f4": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f5": {
+          "value": "Restorative"
+        },
+        "f6": {
+          "value": "Single-Visit Ceramic Crowns"
+        },
+        "f7": {
+          "value": "A crown is a tailored cap that fits over a damaged or weakened tooth, restoring its strength and appearance and protecting what remains."
+        },
+        "f8": {
+          "href": "/services/restorative/crowns-and-bridges/"
+        },
+        "f9": {
+          "src": "/images/svc-crowns-bridges.webp",
+          "alt": ""
+        },
+        "f10": {
+          "value": "Restorative"
+        },
+        "f11": {
+          "value": "Crowns and Bridges"
+        },
+        "f12": {
+          "value": "When a tooth needs more support than a filling can offer, or a gap has been left by a missing tooth, crowns and bridges are two well-established ways to restore your smile to full strength."
+        },
+        "f13": {
+          "href": "/services/restorative/implant-restorations/"
+        },
+        "f14": {
+          "src": "/images/svc-implant-restorations.webp",
+          "alt": ""
+        },
+        "f15": {
+          "value": "Restorative"
+        },
+        "f16": {
+          "value": "Implant Restorations"
+        },
+        "f17": {
+          "value": "We restore dental implants with crowns and bridges made to match your smile, so that you can eat and speak with confidence again."
+        },
+        "f18": {
+          "href": "/services/restorative/inlays-and-onlays/"
+        },
+        "f19": {
+          "src": "/images/svc-inlays-onlays.webp",
+          "alt": ""
+        },
+        "f20": {
+          "value": "Restorative"
+        },
+        "f21": {
+          "value": "Inlays and Onlays"
+        },
+        "f22": {
+          "value": "Inlays and onlays occupy the middle ground between a filling and a crown."
+        },
+        "f23": {
+          "href": "/services/restorative/root-canal-treatment/"
+        },
+        "f24": {
+          "src": "/images/svc-root-canal.webp",
+          "alt": ""
+        },
+        "f25": {
+          "value": "Restorative"
+        },
+        "f26": {
+          "value": "Root Canal Treatment"
+        },
+        "f27": {
+          "value": "Root canal treatment treats inflamed or infected pulp inside a tooth, so that the tooth can be kept rather than removed."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--restorative/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "If you are unsure what your tooth requires, we would be glad to examine it and talk you through the options."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--restorative/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,897 @@
+{
+ "404": {
+  "status": 404,
+  "branded": true,
+  "robots_meta": "noindex, follow"
+ },
+ "inventory": [
+  {
+   "status": 200,
+   "title": "Lyneham Dental Care | Trusted Dentists in Lyneham, Canberra",
+   "title_len": 59,
+   "desc_len": 158,
+   "h1": [
+    "Everyday dentistry, done really well"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/",
+   "in_sitemap": true,
+   "editable": "144/144 words, 12/12 photos",
+   "path": "/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "About Lyneham Dental Care | Family-Owned Practice, Canberra",
+   "title_len": 59,
+   "desc_len": 153,
+   "h1": [
+    "A practice Canberra has trusted for over thirty years"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/about-us/",
+   "in_sitemap": true,
+   "editable": "112/112 words, 9/9 photos",
+   "path": "/about-us/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dental Health Blog | Lyneham Dental Care, Canberra",
+   "title_len": 50,
+   "desc_len": 141,
+   "h1": [
+    "News and advice from our team"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/blog/",
+   "in_sitemap": false,
+   "editable": "56/56 words, 3/3 photos",
+   "path": "/blog/",
+   "notes": "robots: noindex, follow"
+  },
+  {
+   "status": 200,
+   "title": "Book Online | Lyneham Dental Care, Lyneham, Canberra",
+   "title_len": 52,
+   "desc_len": 144,
+   "h1": [
+    "Book your appointment"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/book-online/",
+   "in_sitemap": true,
+   "editable": "52/52 words, 1/1 photos",
+   "path": "/book-online/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Contact Us | Lyneham Dental Care, Lyneham, Canberra",
+   "title_len": 51,
+   "desc_len": 150,
+   "h1": [
+    "Contact us"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/contact/",
+   "in_sitemap": true,
+   "editable": "94/94 words, 3/3 photos",
+   "path": "/contact/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dentist Near Ainslie | Lyneham Dental Care, Canberra",
+   "title_len": 52,
+   "desc_len": 159,
+   "h1": [
+    "Gentle dental care for Ainslie"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/dentist-ainslie/",
+   "in_sitemap": true,
+   "editable": "112/112 words, 7/7 photos",
+   "path": "/dentist-ainslie/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dentist Near Braddon | Lyneham Dental Care, Canberra",
+   "title_len": 52,
+   "desc_len": 163,
+   "h1": [
+    "Considered dental care near Braddon"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/dentist-braddon/",
+   "in_sitemap": true,
+   "editable": "112/112 words, 7/7 photos",
+   "path": "/dentist-braddon/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dentist Near Dickson | Lyneham Dental Care, Canberra",
+   "title_len": 52,
+   "desc_len": 162,
+   "h1": [
+    "Trusted dental care, close to Dickson"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/dentist-dickson/",
+   "in_sitemap": true,
+   "editable": "111/111 words, 7/7 photos",
+   "path": "/dentist-dickson/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dentist Near Downer | Lyneham Dental Care, Canberra",
+   "title_len": 51,
+   "desc_len": 141,
+   "h1": [
+    "Trusted dental care, close to Downer"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/dentist-downer/",
+   "in_sitemap": true,
+   "editable": "112/112 words, 7/7 photos",
+   "path": "/dentist-downer/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dentist Near O’Connor | Lyneham Dental Care, Canberra",
+   "title_len": 53,
+   "desc_len": 149,
+   "h1": [
+    "Trusted dental care for O’Connor"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/dentist-oconnor/",
+   "in_sitemap": true,
+   "editable": "112/112 words, 7/7 photos",
+   "path": "/dentist-oconnor/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dentist Near Watson | Lyneham Dental Care, Canberra",
+   "title_len": 51,
+   "desc_len": 164,
+   "h1": [
+    "Trusted dental care near Watson"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/dentist-watson/",
+   "in_sitemap": true,
+   "editable": "111/111 words, 7/7 photos",
+   "path": "/dentist-watson/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Fees & Payment Options | Lyneham Dental Care, Canberra",
+   "title_len": 54,
+   "desc_len": 164,
+   "h1": [
+    "Fees and payment options"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/fees-and-payment-options/",
+   "in_sitemap": true,
+   "editable": "76/76 words, 3/3 photos",
+   "path": "/fees-and-payment-options/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Our Team | The Dentists of Lyneham Dental Care, Canberra",
+   "title_len": 56,
+   "desc_len": 151,
+   "h1": [
+    "The people behind your care"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/our-team/",
+   "in_sitemap": true,
+   "editable": "84/84 words, 7/7 photos",
+   "path": "/our-team/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dr Hung-Ting Lin | Dentist | Lyneham Dental Care, Canberra",
+   "title_len": 58,
+   "desc_len": 146,
+   "h1": [
+    "Dr Hung-Ting Lin"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/our-team/dr-hung-ting-lin/",
+   "in_sitemap": true,
+   "editable": "77/77 words, 6/6 photos",
+   "path": "/our-team/dr-hung-ting-lin/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dr Kaitlyn Beers | Dentist | Lyneham Dental Care, Canberra",
+   "title_len": 58,
+   "desc_len": 149,
+   "h1": [
+    "Dr Kaitlyn Beers"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/our-team/dr-kaitlyn-beers/",
+   "in_sitemap": true,
+   "editable": "77/77 words, 6/6 photos",
+   "path": "/our-team/dr-kaitlyn-beers/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dr Patrick Huang | Principal Dentist | Lyneham Dental Care",
+   "title_len": 58,
+   "desc_len": 147,
+   "h1": [
+    "Dr Patrick Huang"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/our-team/dr-patrick-huang/",
+   "in_sitemap": true,
+   "editable": "77/77 words, 6/6 photos",
+   "path": "/our-team/dr-patrick-huang/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dr Teresa Viengkhou | Dentist | Lyneham Dental Care, Canberra",
+   "title_len": 61,
+   "desc_len": 155,
+   "h1": [
+    "Dr Teresa Viengkhou"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/our-team/dr-teresa-viengkhou/",
+   "in_sitemap": true,
+   "editable": "77/77 words, 6/6 photos",
+   "path": "/our-team/dr-teresa-viengkhou/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Patient Information | Lyneham Dental Care, Canberra",
+   "title_len": 51,
+   "desc_len": 158,
+   "h1": [
+    "Information for our patients"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/patient-information/",
+   "in_sitemap": true,
+   "editable": "84/84 words, 3/3 photos",
+   "path": "/patient-information/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Privacy Policy and Health Records | Lyneham Dental Care",
+   "title_len": 55,
+   "desc_len": 149,
+   "h1": [
+    "Privacy policy"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/privacy-policy/",
+   "in_sitemap": true,
+   "editable": "130/130 words, 1/1 photos",
+   "path": "/privacy-policy/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Our Dental Services | Lyneham Dental Care, Canberra",
+   "title_len": 51,
+   "desc_len": 152,
+   "h1": [
+    "Considered care for every smile"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/",
+   "in_sitemap": true,
+   "editable": "104/104 words, 8/8 photos",
+   "path": "/services/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Cosmetic Dentistry | Lyneham Dental Care, Canberra",
+   "title_len": 50,
+   "desc_len": 166,
+   "h1": [
+    "Cosmetic dentistry"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/cosmetic/",
+   "in_sitemap": true,
+   "editable": "74/74 words, 6/6 photos",
+   "path": "/services/cosmetic/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Clear Aligners | Lyneham Dental Care, Canberra",
+   "title_len": 46,
+   "desc_len": 160,
+   "h1": [
+    "Clear aligners"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/cosmetic/clear-aligners/",
+   "in_sitemap": true,
+   "editable": "93/93 words, 6/6 photos",
+   "path": "/services/cosmetic/clear-aligners/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Teeth Whitening | Lyneham Dental Care, Canberra",
+   "title_len": 47,
+   "desc_len": 142,
+   "h1": [
+    "Teeth whitening"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/cosmetic/teeth-whitening/",
+   "in_sitemap": true,
+   "editable": "106/106 words, 6/6 photos",
+   "path": "/services/cosmetic/teeth-whitening/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Porcelain Veneers | Lyneham Dental Care, Canberra",
+   "title_len": 49,
+   "desc_len": 163,
+   "h1": [
+    "Porcelain veneers"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/cosmetic/veneers/",
+   "in_sitemap": true,
+   "editable": "97/97 words, 6/6 photos",
+   "path": "/services/cosmetic/veneers/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "General Dentistry | Lyneham Dental Care, Canberra",
+   "title_len": 49,
+   "desc_len": 157,
+   "h1": [
+    "General dentistry"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/general/",
+   "in_sitemap": true,
+   "editable": "79/79 words, 8/8 photos",
+   "path": "/services/general/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Emergency Dentist | Lyneham Dental Care, Canberra",
+   "title_len": 49,
+   "desc_len": 149,
+   "h1": [
+    "Emergency dental care"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/general/dental-emergencies/",
+   "in_sitemap": true,
+   "editable": "100/100 words, 7/7 photos",
+   "path": "/services/general/dental-emergencies/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Tooth Extractions | Lyneham Dental Care, Canberra",
+   "title_len": 49,
+   "desc_len": 143,
+   "h1": [
+    "Tooth extractions"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/general/extractions/",
+   "in_sitemap": true,
+   "editable": "99/99 words, 7/7 photos",
+   "path": "/services/general/extractions/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Tooth-Coloured Fillings | Lyneham Dental Care, Canberra",
+   "title_len": 55,
+   "desc_len": 152,
+   "h1": [
+    "Tooth-coloured fillings"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/general/fillings/",
+   "in_sitemap": true,
+   "editable": "97/97 words, 7/7 photos",
+   "path": "/services/general/fillings/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Teeth Grinding, Clenching & Jaw Pain | Lyneham Dental Care",
+   "title_len": 58,
+   "desc_len": 152,
+   "h1": [
+    "Teeth grinding, clenching and jaw concerns"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/general/grinding-clenching-tmj/",
+   "in_sitemap": true,
+   "editable": "102/102 words, 8/8 photos",
+   "path": "/services/general/grinding-clenching-tmj/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Snoring Appliances (MAS) | Lyneham Dental Care, Canberra",
+   "title_len": 56,
+   "desc_len": 154,
+   "h1": [
+    "Snoring and mandibular advancement splints"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/general/snoring-mandibular-advancement-splint/",
+   "in_sitemap": true,
+   "editable": "105/105 words, 7/7 photos",
+   "path": "/services/general/snoring-mandibular-advancement-splint/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Preventative Dentistry | Lyneham Dental Care, Canberra",
+   "title_len": 54,
+   "desc_len": 154,
+   "h1": [
+    "Preventative care"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/preventative/",
+   "in_sitemap": true,
+   "editable": "76/76 words, 7/7 photos",
+   "path": "/services/preventative/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dental Check-up & Clean | Lyneham Dental Care, Canberra",
+   "title_len": 55,
+   "desc_len": 154,
+   "h1": [
+    "Examinations and professional cleaning"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/preventative/check-up-and-clean/",
+   "in_sitemap": true,
+   "editable": "93/93 words, 6/6 photos",
+   "path": "/services/preventative/check-up-and-clean/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Children's Dentistry | Lyneham Dental Care, Canberra",
+   "title_len": 52,
+   "desc_len": 145,
+   "h1": [
+    "Caring for younger smiles"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/preventative/childrens-dentistry/",
+   "in_sitemap": true,
+   "editable": "97/97 words, 6/6 photos",
+   "path": "/services/preventative/childrens-dentistry/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Fissure Sealants | Lyneham Dental Care, Canberra",
+   "title_len": 48,
+   "desc_len": 150,
+   "h1": [
+    "Fissure sealants"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/preventative/fissure-sealants/",
+   "in_sitemap": true,
+   "editable": "94/94 words, 6/6 photos",
+   "path": "/services/preventative/fissure-sealants/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Custom Sports Mouthguards | Lyneham Dental Care, Canberra",
+   "title_len": 57,
+   "desc_len": 162,
+   "h1": [
+    "Custom mouthguards"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/preventative/mouthguards/",
+   "in_sitemap": true,
+   "editable": "94/94 words, 6/6 photos",
+   "path": "/services/preventative/mouthguards/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Restorative Dentistry | Lyneham Dental Care, Canberra",
+   "title_len": 53,
+   "desc_len": 139,
+   "h1": [
+    "Restorative dentistry"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/restorative/",
+   "in_sitemap": true,
+   "editable": "79/79 words, 8/8 photos",
+   "path": "/services/restorative/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Single-Visit Crowns (CEREC) | Lyneham Dental Care, Canberra",
+   "title_len": 59,
+   "desc_len": 166,
+   "h1": [
+    "Single-visit ceramic crowns"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/restorative/cerec-one-visit-crowns/",
+   "in_sitemap": true,
+   "editable": "96/96 words, 6/6 photos",
+   "path": "/services/restorative/cerec-one-visit-crowns/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Dental Crowns & Bridges | Lyneham Dental Care, Canberra",
+   "title_len": 55,
+   "desc_len": 147,
+   "h1": [
+    "Crowns and bridges"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/restorative/crowns-and-bridges/",
+   "in_sitemap": true,
+   "editable": "96/96 words, 6/6 photos",
+   "path": "/services/restorative/crowns-and-bridges/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Implant Restorations | Lyneham Dental Care, Canberra",
+   "title_len": 52,
+   "desc_len": 150,
+   "h1": [
+    "Implant restorations"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/restorative/implant-restorations/",
+   "in_sitemap": true,
+   "editable": "95/95 words, 6/6 photos",
+   "path": "/services/restorative/implant-restorations/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Inlays & Onlays | Lyneham Dental Care, Canberra",
+   "title_len": 47,
+   "desc_len": 155,
+   "h1": [
+    "Inlays and onlays"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/restorative/inlays-and-onlays/",
+   "in_sitemap": true,
+   "editable": "96/96 words, 6/6 photos",
+   "path": "/services/restorative/inlays-and-onlays/",
+   "notes": ""
+  },
+  {
+   "status": 200,
+   "title": "Root Canal Treatment | Lyneham Dental Care, Canberra",
+   "title_len": 52,
+   "desc_len": 136,
+   "h1": [
+    "Root canal treatment"
+   ],
+   "canonical": "https://lynehamdentalcare.com.au/services/restorative/root-canal-treatment/",
+   "in_sitemap": true,
+   "editable": "101/101 words, 7/7 photos",
+   "path": "/services/restorative/root-canal-treatment/",
+   "notes": ""
+  }
+ ],
+ "orphans": [],
+ "placeholders": [
+  {
+   "page": "/",
+   "match": "loads here",
+   "context": "1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. Consid"
+  },
+  {
+   "page": "/contact/",
+   "match": "loads here",
+   "context": "ntment Call 02 6249 1785 Map of 45 Hall Street, Lyneham loads here when online. Considered,"
+  },
+  {
+   "page": "/dentist-ainslie/",
+   "match": "loads here",
+   "context": "6249 1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. Ainslie Frequently asked"
+  },
+  {
+   "page": "/dentist-braddon/",
+   "match": "loads here",
+   "context": "6249 1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. Braddon Frequently asked"
+  },
+  {
+   "page": "/dentist-dickson/",
+   "match": "loads here",
+   "context": "6249 1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. Dickson Frequently asked"
+  },
+  {
+   "page": "/dentist-downer/",
+   "match": "loads here",
+   "context": "6249 1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. Downer Frequently asked q"
+  },
+  {
+   "page": "/dentist-oconnor/",
+   "match": "loads here",
+   "context": "6249 1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. O'Connor Frequently asked"
+  },
+  {
+   "page": "/dentist-watson/",
+   "match": "loads here",
+   "context": "6249 1785 Get directions Map of 45 Hall Street, Lyneham loads here when online. Watson Frequently asked q"
+  }
+ ],
+ "links": {
+  "total_links": 4527,
+  "unique_internal_targets": 41,
+  "broken": [],
+  "redirecting": [],
+  "tel_not_0262491785": [
+   [
+    "/privacy-policy/",
+    "tel:0262052222",
+    "02 6205 2222"
+   ],
+   [
+    "/privacy-policy/",
+    "tel:1300363992",
+    "1300 363 992"
+   ]
+  ],
+  "tel_links": 279,
+  "book_buttons": 206,
+  "book_not_to_book_online": [],
+  "book_button_wording": {
+   "Book an appointment": 146,
+   "Book": 41,
+   "Book online": 1,
+   "Book with our team": 8,
+   "Book a consultation": 10
+  },
+  "links_to_vercel_app": [],
+  "links_to_old_drupal_addresses": [],
+  "external_links": [
+   "https://bookings.zavy360.com/booking/lynehamdentalcare/locations/34a0f83b-1793-4307-8b63-6accc1ebb4ad/reasons",
+   "https://www.google.com/maps/place/Lyneham+Dental+Care/data=!4m2!3m1!1s0x0:0x88be657c269b8f4d",
+   "https://www.hrc.act.gov.au/health",
+   "https://www.oaic.gov.au/privacy/privacy-complaints/lodge-a-privacy-complaint-with-us"
+  ],
+  "buttons": 206,
+  "button_kinds": {
+   "Services": 82,
+   "Our Team": 82,
+   "(icon)": 41,
+   "Send enquiry": 1
+  }
+ },
+ "assets": {
+  "hosts_in_pages": {
+   "lynehamdentalcare.com.au": [
+    "/apple-touch-icon.png",
+    "/favicon.png",
+    "/images/cerec-unit.webp",
+    "/images/contact-hero.webp",
+    "/images/fees-hero.webp",
+    "/images/grinding-splint-model.webp",
+    "/images/hero-a.webp",
+    "/images/hero-b.webp"
+   ],
+   "fonts.googleapis.com": [
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+   ],
+   "fonts.gstatic.com": [
+    "https://fonts.gstatic.com"
+   ],
+   "www.google.com": [
+    "https://www.google.com/maps?q=Lyneham+Dental+Care,+45+Hall+Street,+Lyneham+ACT+2602&output=embed"
+   ],
+   "bookings.zavy360.com": [
+    "https://bookings.zavy360.com",
+    "https://bookings.zavy360.com/booking/lynehamdentalcare/locations/34a0f83b-1793-4307-8b63-6accc1ebb4ad/reasons"
+   ]
+  },
+  "hosts_in_css": [],
+  "hosts_in_main_js": [
+   "bookings.zavy360.com",
+   "www.googletagmanager.com"
+  ],
+  "images_over_300kb": [],
+  "missing_local_assets": []
+ },
+ "title_outside_50_60": [
+  [
+   "/our-team/dr-teresa-viengkhou/",
+   61,
+   "Dr Teresa Viengkhou | Dentist | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/cosmetic/clear-aligners/",
+   46,
+   "Clear Aligners | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/cosmetic/teeth-whitening/",
+   47,
+   "Teeth Whitening | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/cosmetic/veneers/",
+   49,
+   "Porcelain Veneers | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/general/",
+   49,
+   "General Dentistry | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/general/dental-emergencies/",
+   49,
+   "Emergency Dentist | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/general/extractions/",
+   49,
+   "Tooth Extractions | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/preventative/fissure-sealants/",
+   48,
+   "Fissure Sealants | Lyneham Dental Care, Canberra"
+  ],
+  [
+   "/services/restorative/inlays-and-onlays/",
+   47,
+   "Inlays & Onlays | Lyneham Dental Care, Canberra"
+  ]
+ ],
+ "desc_outside_140_160": [
+  [
+   "/dentist-braddon/",
+   163
+  ],
+  [
+   "/dentist-dickson/",
+   162
+  ],
+  [
+   "/dentist-watson/",
+   164
+  ],
+  [
+   "/fees-and-payment-options/",
+   164
+  ],
+  [
+   "/services/cosmetic/",
+   166
+  ],
+  [
+   "/services/cosmetic/veneers/",
+   163
+  ],
+  [
+   "/services/preventative/mouthguards/",
+   162
+  ],
+  [
+   "/services/restorative/",
+   139
+  ],
+  [
+   "/services/restorative/cerec-one-visit-crowns/",
+   166
+  ],
+  [
+   "/services/restorative/root-canal-treatment/",
+   136
+  ]
+ ],
+ "seo": {
+  "pages_200": 41,
+  "pages": 41,
+  "one_h1_each": true,
+  "canonical_self_apex": [],
+  "og_complete": [],
+  "og_image_absolute_jpeg": [
+   "https://lynehamdentalcare.com.au/images/og-lyneham-dental-care.jpg"
+  ],
+  "og_url_equals_canonical": [],
+  "twitter_card": [
+   "summary_large_image"
+  ],
+  "schema_counts": {
+   "Dentist": 8,
+   "BreadcrumbList": 40,
+   "FAQPage": 23
+  },
+  "dentist_blocks_identical": true,
+  "faq_schema_matches_page": true,
+  "faq_mismatch": [],
+  "breadcrumb_on_inner_pages": 40,
+  "sitemap_urls": 40,
+  "sitemap_all_200_and_indexable": true,
+  "sitemap_lastmod_dates": [
+   "2026-11-24",
+   "2026-12-01"
+  ],
+  "sitemap_has_blog": false,
+  "sitemap_has_admin": false,
+  "blog_robots": "noindex, follow",
+  "robots_txt": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /cms/\n\nSitemap: https://lynehamdentalcare.com.au/sitemap.xml\n",
+  "staging_header_noindex": "noindex, nofollow",
+  "production_header": null,
+  "admin_noindex_header": "noindex, nofollow",
+  "cms_noindex_header": "noindex, nofollow",
+  "hsts": "max-age=63072000",
+  "csp_public_present": true
+ },
+ "facts": {
+  "every_page_has": {
+   "phone": 41,
+   "tel": 41,
+   "address": 41,
+   "postcode": 41,
+   "hours": 41,
+   "abn": 1,
+   "cdbs": 2,
+   "email": 41
+  },
+  "other_phone_numbers_on_pages": {
+   "02 6205 2222": 1
+  },
+  "schema_dentist": {
+   "name": "Lyneham Dental Care",
+   "telephone": "+61 2 6249 1785",
+   "email": "admin@lynehamdentalcare.com.au",
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "AU",
+    "addressLocality": "Lyneham",
+    "addressRegion": "ACT",
+    "postalCode": "2602",
+    "streetAddress": "45 Hall Street"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "closes": "17:30",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "08:30"
+    }
+   ],
+   "areaServed": "Canberra",
+   "isAcceptingNewPatients": true,
+   "hasMap": "https://maps.google.com/?cid=9853424618631302989"
+  },
+  "team_profiles": {
+   "/our-team/dr-hung-ting-lin/": [
+    "Dr Hung-Ting Lin"
+   ],
+   "/our-team/dr-kaitlyn-beers/": [
+    "Dr Kaitlyn Beers"
+   ],
+   "/our-team/dr-patrick-huang/": [
+    "Dr Patrick Huang"
+   ],
+   "/our-team/dr-teresa-viengkhou/": [
+    "Dr Teresa Viengkhou"
+   ]
+  },
+  "team_order_on_our_team": [
+   "Dr Patrick Huang",
+   "Dr Kaitlyn Beers",
+   "Dr Hung-Ting Lin",
+   "Dr Teresa Viengkhou"
+  ]
+ }
+}

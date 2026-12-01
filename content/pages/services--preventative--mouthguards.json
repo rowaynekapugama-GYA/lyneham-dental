@@ -1,0 +1,271 @@
+{
+  "key": "services--preventative--mouthguards",
+  "route": "/services/preventative/mouthguards/",
+  "file": "services/preventative/mouthguards/index.html",
+  "title": "Custom Sports Mouthguards",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/preventative/mouthguards/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Custom Sports Mouthguards | Lyneham Dental Care, Canberra",
+    "metaDescription": "Custom-fitted sports mouthguards at Lyneham Dental Care, Canberra: comfortable, reliable protection for teeth and jaws, in a choice of colours. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--preventative--mouthguards/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/preventative/"
+        },
+        "f6": {
+          "value": "Preventative"
+        },
+        "f7": {
+          "value": "Custom mouthguards"
+        },
+        "f8": {
+          "value": "Preventative"
+        },
+        "f9": {
+          "value": "Custom <em>mouthguards</em>"
+        },
+        "f10": {
+          "value": "For anyone who plays sport, a well-made mouthguard is one of the simplest and most worthwhile ways to protect a smile. A single knock can undo a great deal of careful dental work and lead to pain, expense and time in the chair, yet it is so easily prevented. A custom mouthguard cushions the teeth, gums and jaw against impact, and is compulsory in many sporting codes for good reason."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-mouthguards.webp",
+          "alt": "A smiling child holding a blue mouthguard"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--preventative--mouthguards/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Custom Mouthguards"
+        },
+        "f2": {
+          "value": "Why a custom mouthguard is worth it"
+        },
+        "f3": {
+          "value": "Over-the-counter, boil-and-bite mouthguards are certainly better than nothing, but they rarely fit as well. A custom mouthguard is made to the precise shape of your mouth, which means it is more comfortable, stays securely in place, and allows you to breathe and speak more easily. Comfort matters more than it might seem: a guard that fits well is a guard that actually gets worn, which is the whole point."
+        },
+        "f4": {
+          "value": "How a custom mouthguard is made"
+        },
+        "f5": {
+          "value": "Creating your mouthguard begins with taking an impression or scan of your teeth, from which a guard is crafted to fit you exactly. The result is a snug, protective fit tailored to your mouth. We make ours in a range of colours, so you can choose one to suit you or your child: a small detail that makes a real difference to younger players, who are far more enthusiastic about wearing something they have chosen themselves."
+        },
+        "f6": {
+          "value": "Protecting growing smiles"
+        },
+        "f7": {
+          "value": "Custom mouthguards are especially valuable for children and teenagers, whose teeth and jaws are still developing and particularly worth protecting. As young mouths change, a guard may need to be remade from time to time to ensure it continues to fit well: we are happy to check the fit and advise as your child grows."
+        },
+        "f8": {
+          "value": "Caring for your mouthguard"
+        },
+        "f9": {
+          "value": "A little care helps your mouthguard last. Rinse it after use, clean it gently, and store it in its ventilated case away from heat, which can distort the fit. Bring it along to your regular check-ups and we can make sure it is still doing its job properly."
+        },
+        "f10": {
+          "value": "If you already own a mouthguard, it is worth bringing it along to your next visit so we can check that it still fits well and offers proper protection. A guard that has become loose or worn over time may not be doing its job as effectively as it should, and a quick look is all it takes to be sure."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--preventative--mouthguards/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Custom Mouthguards"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "Why not just buy a mouthguard from the chemist?"
+        },
+        "f4": {
+          "value": "Over-the-counter guards are inexpensive but rarely fit well, which makes them less comfortable, less protective and less likely to be worn. A custom guard is made to fit your mouth precisely, so it does its job far better."
+        },
+        "f5": {
+          "value": "Which sports need a mouthguard?"
+        },
+        "f6": {
+          "value": "Any sport with a risk of a knock to the mouth is worth protecting against, and mouthguards are compulsory in many contact sports. If you are unsure, we are happy to advise."
+        },
+        "f7": {
+          "value": "How long does a custom mouthguard last?"
+        },
+        "f8": {
+          "value": "With good care, an adult's mouthguard can last several seasons. Children's guards often need remaking sooner, as their teeth and jaws are still developing and changing."
+        },
+        "f9": {
+          "value": "How do I clean and store my mouthguard?"
+        },
+        "f10": {
+          "value": "Rinse it after each use, clean it gently, and keep it in a ventilated case away from heat, which can warp it. Bring it to your check-ups so we can inspect the fit."
+        },
+        "f11": {
+          "value": "Can my child wear a mouthguard with braces?"
+        },
+        "f12": {
+          "value": "Mouthguards can often be made to accommodate orthodontic work, though the design may differ. Let us know your situation and we will advise on the most suitable option."
+        },
+        "f13": {
+          "value": "How long does it take to get a custom mouthguard?"
+        },
+        "f14": {
+          "value": "After we take an impression or scan of your teeth, your custom guard is made and ready to collect shortly afterwards. We recommend arranging it before the season begins so it is ready when you need it."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--preventative--mouthguards/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--preventative--mouthguards/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More preventative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/preventative/"
+        },
+        "f4": {
+          "value": "All preventative care"
+        },
+        "f5": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f6": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Preventative"
+        },
+        "f8": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f9": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        },
+        "f10": {
+          "href": "/services/preventative/childrens-dentistry/"
+        },
+        "f11": {
+          "src": "/images/svc-childrens.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Preventative"
+        },
+        "f13": {
+          "value": "Children's Dentistry"
+        },
+        "f14": {
+          "value": "A child's early experiences at the dentist shape their attitude to oral health for the rest of their life."
+        },
+        "f15": {
+          "href": "/services/preventative/fissure-sealants/"
+        },
+        "f16": {
+          "src": "/images/svc-fissure-sealants.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Preventative"
+        },
+        "f18": {
+          "value": "Fissure Sealants"
+        },
+        "f19": {
+          "value": "The back teeth carry natural grooves, known as fissures, that help with chewing."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--preventative--mouthguards/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

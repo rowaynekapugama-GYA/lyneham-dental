@@ -1,0 +1,442 @@
+[
+ {
+  "check": "first login screen while ALLOW_FIRST_USER is on and there are no users",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Payload's /cms/create-first-user stays 404",
+  "ok": true,
+  "detail": "404"
+ },
+ {
+  "check": "first login creates a GYA admin and signs in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "a second \"first login\" is refused",
+  "ok": true,
+  "detail": "409"
+ },
+ {
+  "check": "wrong password shows a plain message",
+  "ok": true,
+  "detail": "That email or password is not right. Please try again."
+ },
+ {
+  "check": "sign in works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "sidebar order matches SCOFIS (no Before & After)",
+  "ok": true,
+  "detail": "Dashboard, Pages, Blog Posts, Media Library, Team, Enquiries, SEO, Site Settings, Redirects, Users"
+ },
+ {
+  "check": "sidebar foot: View website, Signed in as, Sign out",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "top bar: practice name, View site, avatar and role",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Import missing content copies every page into the dashboard",
+  "ok": true,
+  "detail": "42 pages"
+ },
+ {
+  "check": "amber notice: changes not on the website yet",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "notice about the publish hook is absent when PUBLISH_HOOK_URL is set",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "quick actions: three cards",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Pages are grouped",
+  "ok": true,
+  "detail": "Main pages, Treatments and services, Team, Suburb pages, Legal and practice information, Shared parts"
+ },
+ {
+  "check": "Header, menu and footer listed separately",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "page search",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "coverage: every visible text and photo on all 42 pages is editable by clicking (or a Site Settings chip, the menu or the blog cards)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor top bar: Pages, page name, Desktop | Mobile, saved state, Preview, View, Save changes",
+  "ok": true,
+  "detail": "Pages | Tooth Extractions | Desktop | Mobile | All changes saved | Preview | View | Save changes"
+ },
+ {
+  "check": "right panel tabs: Content | SEO | Sections | Settings",
+  "ok": true,
+  "detail": "Content, SEO, Sections, Settings"
+ },
+ {
+  "check": "help card wording exactly as the spec",
+  "ok": true,
+  "detail": "Click any text on the page to edit it in place. Click any photo to replace it. Click a button or link, then Change link, to change where it goes. Press Save changes when you are done, then Publish website."
+ },
+ {
+  "check": "PHOTOS ON THIS PAGE (N)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "typing marks the page \"Unsaved changes\"",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "the selected wording shows in the panel",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "leaving with unsaved edits asks first (sidebar)",
+  "ok": true,
+  "detail": "You have unsaved changes. Leave without saving?"
+ },
+ {
+  "check": "leaving with unsaved edits asks first (Pages button)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "still in the editor after Cancel",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "edit text saved, accent word kept",
+  "ok": true,
+  "detail": "Tooth <em>extractions today</em>"
+ },
+ {
+  "check": "a link shows the \"Change link\" chip",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "change a link: saved",
+  "ok": true,
+  "detail": "s1|f1 -> /contact/"
+ },
+ {
+  "check": "a click on the hero (under its shade) opens Choose a photo",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "the new photo shows on the page at once",
+  "ok": true,
+  "detail": "/api/media/file/test-photo.webp"
+ },
+ {
+  "check": "replace a photo: saved with its Media Library id, new address and description",
+  "ok": true,
+  "detail": "{\"src\": \"/api/media/file/test-photo.webp\", \"alt\": \"A family smiling together at the practice (test)\", \"media\": 1}"
+ },
+ {
+  "check": "\"Put back the original photo\" is offered",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "original photo back on the page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Mobile shows a 390 px page",
+  "ok": true,
+  "detail": "390px"
+ },
+ {
+  "check": "Sections tab lists every section by name",
+  "ok": true,
+  "detail": "8 sections"
+ },
+ {
+  "check": "Desktop shows a 1280 px page",
+  "ok": true,
+  "detail": "1280px"
+ },
+ {
+  "check": "the eye switch hides a section",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "a card can be copied (added)",
+  "ok": true,
+  "detail": "5 -> 6"
+ },
+ {
+  "check": "a card can be removed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "drag to reorder sections",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Sections changes saved (hidden section, new order)",
+  "ok": true,
+  "detail": "['s1', 's3', 's2', 's4', 's5', 's6', 's7', 's8']"
+ },
+ {
+  "check": "SEO tab: counts, verdict and Google preview",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "SEO tab: canonical is shown to GYA",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Settings tab: earlier versions kept",
+  "ok": true,
+  "detail": "3 versions"
+ },
+ {
+  "check": "restore an earlier version of a page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "a practice detail is a shaded chip that says it is changed in Site Settings",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "clicking the menu says where it is changed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Preview opens the page as it will look",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Tag Manager never loads in the preview",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "View opens the live page",
+  "ok": true,
+  "detail": "http://localhost:3000/"
+ },
+ {
+  "check": "footer words edited from a page are saved for every page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Header, menu and footer editor shows the footer change, sections not editable",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Site Settings flow everywhere (chips, tel links, schema)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "GYA-only settings shown to GYA",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "media upload",
+  "ok": true,
+  "detail": "2 photos"
+ },
+ {
+  "check": "uploads are saved as WebP, at most 2400 px",
+  "ok": true,
+  "detail": "image/webp 1200x800"
+ },
+ {
+  "check": "Replace everywhere swaps the file behind the same library photo",
+  "ok": true,
+  "detail": "http://localhost:3000/api/media/file/test-photo-2.webp -> http://localhost:3000/api/media/file/test-photo-1.webp"
+ },
+ {
+  "check": "AHPRA reminder at the top of the blog editor",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "blog post created and published",
+  "ok": true,
+  "detail": "looking-after-your-teeth-over-the-holidays-test"
+ },
+ {
+  "check": "post preview renders with the site design",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Blog Posts list: All, Published, Drafts and search",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "unpublish",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "publish again from the list",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "an enquiry is emailed through SMTP2GO",
+  "ok": true,
+  "detail": "status 200, to ['admin@lynehamdentalcare.com.au', 'rowayne@gyaclients.com']"
+ },
+ {
+  "check": "the email keeps the Reply-To header",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "an enquiry is logged with its form name",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "a bad submission gets the same 400 as v1.8.0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "the honeypot quietly ignores bots",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Not followed up list",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Download for Excel (CSV)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "SEO screen: every page and post with verdicts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "SEO Edit pop-up",
+  "ok": true,
+  "detail": "19 worth a look"
+ },
+ {
+  "check": "Publish website fires the deploy hook",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "after publishing: up to date, with when and by whom",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "add a user with a temporary password",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Redirects: add (GYA only)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "a temporary password must be changed at the next sign in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: no Redirects or Users in the sidebar",
+  "ok": true,
+  "detail": "Dashboard, Pages, Blog Posts, Media Library, Team, Enquiries, SEO, Site Settings"
+ },
+ {
+  "check": "editor: no import tools",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: /admin/users refused",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: /admin/redirects refused",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: /cms refused",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: import API refused",
+  "ok": true,
+  "detail": "403"
+ },
+ {
+  "check": "editor: GYA-only settings hidden",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: GYA-only settings cannot be changed through the API",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "editor: canonical is GYA only",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "console errors on dashboard pages (fonts blocked in the test sandbox ignored)",
+  "ok": true,
+  "detail": ""
+ }
+]

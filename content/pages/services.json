@@ -1,0 +1,343 @@
+{
+  "key": "services",
+  "route": "/services/",
+  "file": "services/index.html",
+  "title": "Our Dental Services",
+  "group": "Main pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Our Dental Services | Lyneham Dental Care, Canberra",
+    "metaDescription": "Comprehensive dental care in Lyneham, Canberra: preventative, general, cosmetic and restorative dentistry, delivered with a gentle, considered approach.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Services"
+        },
+        "f4": {
+          "value": "Our Services"
+        },
+        "f5": {
+          "value": "Considered care for every <em>smile</em>"
+        },
+        "f6": {
+          "value": "From routine examinations to more involved treatment, we provide the full range of everyday dental care, always explained clearly, and always tailored to you. To make things easy to navigate, our services are arranged into four simple groups."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/welcome-xray.webp",
+          "alt": "A clinician positioning the digital X-ray unit at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Services"
+        },
+        "f2": {
+          "value": "Explore our <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/preventative/"
+        },
+        "f4": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f5": {
+          "value": "Category"
+        },
+        "f6": {
+          "value": "Preventative"
+        },
+        "f7": {
+          "value": "Examinations and professional cleans, children’s dentistry, fissure sealants and custom mouthguards."
+        },
+        "f8": {
+          "href": "/services/general/"
+        },
+        "f9": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f10": {
+          "value": "Category"
+        },
+        "f11": {
+          "value": "General"
+        },
+        "f12": {
+          "value": "Tooth-coloured fillings, extractions, emergency care, and treatment for grinding, clenching and snoring."
+        },
+        "f13": {
+          "href": "/services/cosmetic/"
+        },
+        "f14": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f15": {
+          "value": "Category"
+        },
+        "f16": {
+          "value": "Cosmetic"
+        },
+        "f17": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners."
+        },
+        "f18": {
+          "href": "/services/restorative/"
+        },
+        "f19": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f20": {
+          "value": "Category"
+        },
+        "f21": {
+          "value": "Restorative"
+        },
+        "f22": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f23": {
+          "href": "/services/preventative/"
+        },
+        "f24": {
+          "value": "Preventative"
+        },
+        "f25": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f26": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f27": {
+          "href": "/services/preventative/childrens-dentistry/"
+        },
+        "f28": {
+          "value": "Children's Dentistry"
+        },
+        "f29": {
+          "href": "/services/preventative/fissure-sealants/"
+        },
+        "f30": {
+          "value": "Fissure Sealants"
+        },
+        "f31": {
+          "href": "/services/preventative/mouthguards/"
+        },
+        "f32": {
+          "value": "Custom Mouthguards"
+        },
+        "f33": {
+          "href": "/services/general/"
+        },
+        "f34": {
+          "value": "General"
+        },
+        "f35": {
+          "href": "/services/general/fillings/"
+        },
+        "f36": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f37": {
+          "href": "/services/general/extractions/"
+        },
+        "f38": {
+          "value": "Tooth Extractions"
+        },
+        "f39": {
+          "href": "/services/general/dental-emergencies/"
+        },
+        "f40": {
+          "value": "Dental Emergencies"
+        },
+        "f41": {
+          "href": "/services/general/grinding-clenching-tmj/"
+        },
+        "f42": {
+          "value": "Grinding &amp; Clenching (Bruxism)/TMJ"
+        },
+        "f43": {
+          "href": "/services/general/snoring-mandibular-advancement-splint/"
+        },
+        "f44": {
+          "value": "Snoring &amp; Mandibular Advancement Splints"
+        },
+        "f45": {
+          "href": "/services/cosmetic/"
+        },
+        "f46": {
+          "value": "Cosmetic"
+        },
+        "f47": {
+          "href": "/services/cosmetic/teeth-whitening/"
+        },
+        "f48": {
+          "value": "Teeth Whitening"
+        },
+        "f49": {
+          "href": "/services/cosmetic/veneers/"
+        },
+        "f50": {
+          "value": "Veneers"
+        },
+        "f51": {
+          "href": "/services/cosmetic/clear-aligners/"
+        },
+        "f52": {
+          "value": "Clear Aligners"
+        },
+        "f53": {
+          "href": "/services/restorative/"
+        },
+        "f54": {
+          "value": "Restorative"
+        },
+        "f55": {
+          "href": "/services/restorative/cerec-one-visit-crowns/"
+        },
+        "f56": {
+          "value": "CEREC One-Visit Crowns"
+        },
+        "f57": {
+          "href": "/services/restorative/crowns-and-bridges/"
+        },
+        "f58": {
+          "value": "Crowns &amp; Bridges"
+        },
+        "f59": {
+          "href": "/services/restorative/implant-restorations/"
+        },
+        "f60": {
+          "value": "Implant Restorations"
+        },
+        "f61": {
+          "href": "/services/restorative/inlays-and-onlays/"
+        },
+        "f62": {
+          "value": "Inlays &amp; Onlays"
+        },
+        "f63": {
+          "href": "/services/restorative/root-canal-treatment/"
+        },
+        "f64": {
+          "value": "Root Canal Treatment"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/our-approach.webp",
+          "alt": "A dentist at the dental microscope at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Our Approach"
+        },
+        "f3": {
+          "value": "Our <em>approach</em>"
+        },
+        "f4": {
+          "value": "Every mouth is different, so we never work to a script. We begin with a thorough examination and an honest discussion of your options, and recommend only what genuinely suits you. Results naturally vary from person to person, and your dentist will explain anything you should be aware of before you decide."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

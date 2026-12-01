@@ -1,0 +1,268 @@
+{
+  "key": "services--preventative--childrens-dentistry",
+  "route": "/services/preventative/childrens-dentistry/",
+  "file": "services/preventative/childrens-dentistry/index.html",
+  "title": "Children's Dentistry",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/preventative/childrens-dentistry/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Children's Dentistry | Lyneham Dental Care, Canberra",
+    "metaDescription": "Gentle, reassuring dental care for children in Canberra, including bulk-billed treatment for eligible children under the CDBS. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--preventative--childrens-dentistry/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/preventative/"
+        },
+        "f6": {
+          "value": "Preventative"
+        },
+        "f7": {
+          "value": "Caring for younger smiles"
+        },
+        "f8": {
+          "value": "Preventative"
+        },
+        "f9": {
+          "value": "Caring for younger <em>smiles</em>"
+        },
+        "f10": {
+          "value": "A child's early experiences at the dentist shape their attitude to oral health for the rest of their life. That is why we take such care to make those first visits calm, friendly and positive, helping children feel at ease, and helping good habits take root early. A child who learns that the dentist is nothing to fear is far more likely to look after their smile as they grow."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-childrens.webp",
+          "alt": "A smiling child in the dental chair holding a teeth model while a dentist explains"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--preventative--childrens-dentistry/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Children's Dentistry"
+        },
+        "f2": {
+          "value": "Starting at the right age"
+        },
+        "f3": {
+          "value": "We generally recommend beginning regular visits around toddler age, once the first teeth have come through. Many families find it helps to bring their child along to a parent's appointment first, so the sights and sounds of the practice become familiar and unintimidating before any treatment is needed. There is no pressure and no rush: early visits are often as much about saying hello as anything else."
+        },
+        "f4": {
+          "value": "Fissure sealants for growing teeth"
+        },
+        "f5": {
+          "value": "The biting surfaces of the back teeth contain natural grooves, and on some children these are deep and difficult to clean thoroughly. A fissure sealant is a thin protective coating applied over them to help guard against decay. The treatment is quick and comfortable, with no drilling involved, and applied early it can spare a child the need for fillings later on."
+        },
+        "f6": {
+          "value": "Mouthguards for sport"
+        },
+        "f7": {
+          "value": "For children involved in sport, a custom-fitted mouthguard offers important protection for developing teeth, gums and jaws, and is compulsory in many sporting codes. A guard made to fit your child's mouth precisely is more comfortable and more secure than an off-the-shelf version, which means it is far more likely to be worn. We can make one in a choice of colours to suit your child."
+        },
+        "f8": {
+          "value": "The Child Dental Benefits Schedule"
+        },
+        "f9": {
+          "value": "The Child Dental Benefits Schedule (CDBS) is a government scheme providing eligible children with dental benefits, and we currently bulk bill for children who qualify. Children aged {{site:cdbsAges}}  may be eligible  if your family receives Family Tax Benefit Part A or certain government payments. We recommend confirming your child's eligibility with Medicare, and please mention it when booking so we can make the necessary arrangements."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--preventative--childrens-dentistry/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Children's Dentistry"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "When should my child first see a dentist?"
+        },
+        "f4": {
+          "value": "Around toddler age is a good time to begin, once the first teeth appear. Early, relaxed visits help your child grow comfortable with the dentist before any treatment is ever needed."
+        },
+        "f5": {
+          "value": "How can I prepare my child for their first visit?"
+        },
+        "f6": {
+          "value": "Keep it positive and low-key, and avoid words that might worry them. Bringing them along to your own appointment first can help, as can letting them know the dentist is simply going to count and check their teeth."
+        },
+        "f7": {
+          "value": "Are sealants and fillings painful for children?"
+        },
+        "f8": {
+          "value": "Sealants involve no drilling and are very comfortable. If a filling is ever needed, we use gentle techniques and take great care to keep your child relaxed and at ease throughout."
+        },
+        "f9": {
+          "value": "How do I know if my child is eligible for the CDBS?"
+        },
+        "f10": {
+          "value": "Children aged {{site:cdbsAges}}  may be eligible  if your family receives Family Tax Benefit Part A or certain government payments. The simplest way to confirm is to check with Medicare, and we are happy to help where we can."
+        },
+        "f11": {
+          "value": "How can I help prevent cavities in my child's teeth?"
+        },
+        "f12": {
+          "value": "Regular brushing with the right amount of fluoride toothpaste, limiting sugary snacks and drinks, and routine dental visits all make a real difference. We are glad to offer tailored advice for your child at their appointment."
+        },
+        "f13": {
+          "value": "My child is anxious about the dentist: can you help?"
+        },
+        "f14": {
+          "value": "Absolutely. We see anxious children often and adjust our pace and approach to suit each child. Our aim is always to build trust gently, so that visits become easier over time."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--preventative--childrens-dentistry/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--preventative--childrens-dentistry/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More preventative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/preventative/"
+        },
+        "f4": {
+          "value": "All preventative care"
+        },
+        "f5": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f6": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Preventative"
+        },
+        "f8": {
+          "value": "Check-up &amp; Clean"
+        },
+        "f9": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        },
+        "f10": {
+          "href": "/services/preventative/fissure-sealants/"
+        },
+        "f11": {
+          "src": "/images/svc-fissure-sealants.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Preventative"
+        },
+        "f13": {
+          "value": "Fissure Sealants"
+        },
+        "f14": {
+          "value": "The back teeth carry natural grooves, known as fissures, that help with chewing."
+        },
+        "f15": {
+          "href": "/services/preventative/mouthguards/"
+        },
+        "f16": {
+          "src": "/images/svc-mouthguards.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Preventative"
+        },
+        "f18": {
+          "value": "Custom Mouthguards"
+        },
+        "f19": {
+          "value": "For anyone who plays sport, a well-made mouthguard is one of the simplest and most worthwhile ways to protect a smile."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--preventative--childrens-dentistry/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

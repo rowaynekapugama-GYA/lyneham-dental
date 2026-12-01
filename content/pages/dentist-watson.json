@@ -1,0 +1,304 @@
+{
+  "key": "dentist-watson",
+  "route": "/dentist-watson/",
+  "file": "dentist-watson/index.html",
+  "title": "Dentist Near Watson",
+  "group": "Suburb pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dentist Near Watson | Lyneham Dental Care, Canberra",
+    "metaDescription": "A trusted dentist a short drive from Watson. Lyneham Dental Care welcomes new patients, with complimentary parking and on-the-spot HICAPS claims. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "dentist-watson/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Trusted dental care near Watson"
+        },
+        "f4": {
+          "value": "Dentist near Watson"
+        },
+        "f5": {
+          "value": "Trusted dental care near <em>Watson</em>"
+        },
+        "f6": {
+          "value": "A short distance to the south-west of Watson, at the Lyneham Shops, you will find Lyneham Dental Care: an independent, family-owned practice that has cared for the inner north with a steady hand and a gentle approach for more than thirty years."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/svc-preventative.webp",
+          "alt": "A woman smiling while brushing her teeth"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "dentist-watson/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f3": {
+          "value": "We believe good dentistry begins with listening. Our dentists take the time to understand what you need, explain things clearly, and let you decide on your care without pressure, in a calm, welcoming environment built around your comfort."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "dentist-watson/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We offer the full range of everyday dental care for all ages:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/preventative/"
+        },
+        "f7": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Preventative"
+        },
+        "f10": {
+          "value": "Examinations, professional cleans and children’s dentistry."
+        },
+        "f11": {
+          "href": "/services/general/"
+        },
+        "f12": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "General"
+        },
+        "f15": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding and snoring."
+        },
+        "f16": {
+          "href": "/services/cosmetic/"
+        },
+        "f17": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "Cosmetic"
+        },
+        "f20": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "dentist-watson/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Watson"
+        },
+        "f2": {
+          "value": "Convenient for <em>Watson</em>"
+        },
+        "f3": {
+          "value": "A short drive from Watson, with complimentary parking on arrival."
+        },
+        "f4": {
+          "value": "Welcoming care for young professionals, students and growing families alike."
+        },
+        "f5": {
+          "value": "On-the-spot health fund claims through HICAPS, simply settle the gap."
+        },
+        "f6": {
+          "value": "A gentle, unhurried approach at every visit."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "dentist-watson/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Finding us from <em>Watson</em>"
+        },
+        "f3": {
+          "value": "You will find us at {{site:street}}, at the Lyneham Shops, a short drive south-west of Watson via Phillip Avenue. There is complimentary parking directly outside, and several light rail stops sit along Lyneham’s eastern edge should you prefer to travel by tram."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Opening hours"
+        },
+        "f6": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "value": "Get directions"
+        },
+        "f10": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "dentist-watson/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Watson"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How do I reach you from Watson?"
+        },
+        "f4": {
+          "value": "It is a short drive to the south-west, typically via Phillip Avenue, to the Lyneham Shops. Light rail and bus options are also close by."
+        },
+        "f5": {
+          "value": "Is there parking at the practice?"
+        },
+        "f6": {
+          "value": "Yes, there is complimentary parking directly outside at the Lyneham Shops."
+        },
+        "f7": {
+          "value": "Do you welcome new patients from Watson?"
+        },
+        "f8": {
+          "value": "We do: new patients and Department of Veterans’ Affairs (DVA) patients are always welcome."
+        },
+        "f9": {
+          "value": "Do you treat children?"
+        },
+        "f10": {
+          "value": "Yes, we care for patients of all ages, and bulk bill for eligible children under the Child Dental Benefits Schedule."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "dentist-watson/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome to Watson <em>patients</em>"
+        },
+        "f4": {
+          "value": "Wherever you are in Watson, we would be delighted to look after your smile."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

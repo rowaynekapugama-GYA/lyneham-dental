@@ -1,0 +1,156 @@
+{
+  "key": "fees-and-payment-options",
+  "route": "/fees-and-payment-options/",
+  "file": "fees-and-payment-options/index.html",
+  "title": "Fees & Payment Options",
+  "group": "Legal and practice information",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"nav-link\" href=\"/fees-and-payment-options/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Fees & Payment Options | Lyneham Dental Care, Canberra",
+    "metaDescription": "Clear, upfront information on fees and payment at Lyneham Dental Care, Canberra: HICAPS claims, CDBS bulk billing for eligible children, and DVA. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "fees-and-payment-options/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Fees and payment options"
+        },
+        "f4": {
+          "value": "Fees &amp; Payments"
+        },
+        "f5": {
+          "value": "Fees and payment <em>options</em>"
+        },
+        "f6": {
+          "value": "We believe the cost of your care should be clear and free of surprises. Here is a straightforward summary of how payment works at Lyneham Dental Care."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/fees-hero.webp",
+          "alt": "Members of the Lyneham Dental Care team at the practice"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "fees-and-payment-options/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Settling your account"
+        },
+        "f2": {
+          "value": "Payment is due at the conclusion of your appointment. We accept EFTPOS, Visa, Mastercard, cash and cheque."
+        },
+        "f3": {
+          "value": "Health fund claims with HICAPS"
+        },
+        "f4": {
+          "value": "If you hold private health cover with dental, you can claim on the spot through HICAPS. Your fund’s benefit is applied immediately, so that you pay only the gap, with no claim forms and no waiting for a refund. Please remember to bring your card. The benefit you receive depends on your individual level of cover."
+        },
+        "f5": {
+          "value": "The Child Dental Benefits Schedule"
+        },
+        "f6": {
+          "value": "Through the government’s Child Dental Benefits Schedule, eligible children can access dental benefits, and we bulk bill for those who qualify. Children aged {{site:cdbsAges}}  may be eligible  if your family receives Family Tax Benefit Part A or certain government payments. We recommend confirming eligibility with Medicare, and please mention it when booking. Further detail is on our Children’s Dentistry page."
+        },
+        "f7": {
+          "value": "Department of Veterans’ Affairs (DVA)"
+        },
+        "f8": {
+          "value": "We warmly welcome patients with Department of Veterans’ Affairs entitlements. Please bring your card and mention it when you book."
+        },
+        "f9": {
+          "value": "Questions about cost"
+        },
+        "f10": {
+          "value": "We are always glad to discuss the likely cost of your care before proceeding, so that you can make your decision with everything clearly understood. Please do not hesitate to ask."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "fees-and-payment-options/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "fees-and-payment-options/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

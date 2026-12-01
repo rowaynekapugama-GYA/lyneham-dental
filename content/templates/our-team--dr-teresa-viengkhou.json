@@ -1,0 +1,224 @@
+{
+  "our-team--dr-teresa-viengkhou/s1": {
+    "label": "Dentist profile",
+    "block": "profile",
+    "html": "<section class=\"blk-inner-hero on-dark bio-hero\" data-block=\"profile\">\n  <div class=\"container inner-hero-grid\">\n    <div class=\"inner-hero-copy rv\">\n      <nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li><a href=\"{{f1.href}}\">{{f2}}</a></li><li><a href=\"{{f3.href}}\">{{f4}}</a></li><li aria-current=\"page\">{{f5}}</li></ol></nav>\n      <p class=\"eyebrow\">{{f6}}</p>\n      <h1>{{f7}}</h1>\n      <p class=\"cred-line\"><em>{{f8}}</em> <span>{{f9}}</span></p>\n      <div class=\"lead\"><p>{{f10}}</p><p>{{f11}}</p><p>{{f12}}</p></div>\n      \n      <div class=\"book-pair\"><a class=\"btn btn-light\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f13}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f14}}</a></div>\n    </div>\n    <div class=\"page-hero-media framed portrait rv d1\"><img src=\"{{f15.src}}\" alt=\"{{f15.alt}}\" width=\"1080\" height=\"1350\" loading=\"eager\" decoding=\"async\" data-slot=\"team-dr-teresa-viengkhou\"></div>\n  </div></section>",
+    "fields": {
+      "f1": {
+        "type": "href",
+        "label": "Link: Home",
+        "group": "1"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "1"
+      },
+      "f3": {
+        "type": "href",
+        "label": "Link: Our Team",
+        "group": "2"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "2"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Page name in the breadcrumb"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f7": {
+        "type": "rich",
+        "label": "Main heading"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Text"
+      },
+      "f9": {
+        "type": "text",
+        "label": "Text"
+      },
+      "f10": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f11": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f14": {
+        "type": "text",
+        "label": "Link wording"
+      },
+      "f15": {
+        "type": "image",
+        "label": "Photo"
+      }
+    }
+  },
+  "our-team--dr-teresa-viengkhou/s2": {
+    "label": "Other dentists: Meet the rest of the team",
+    "block": "relatedTeam",
+    "html": "<section class=\"blk\" data-block=\"relatedTeam\"><div class=\"container\"><div class=\"section-head-row\"><div class=\"section-head rv\"><p class=\"eyebrow\">{{f1}}</p><h2>{{f2}}</h2></div><a class=\"btn btn-ghost rv\" href=\"{{f3.href}}\">{{f4}} <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></a></div><div class=\"team-grid three\">{{#L1}}</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f2": {
+        "type": "rich",
+        "label": "Heading"
+      },
+      "f3": {
+        "type": "href",
+        "label": "Button: Back to Our Team"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f5": {
+        "type": "href",
+        "label": "Link: Dr Patrick Huang BSc (SFU), BDent (SYD) Principal Dentist Vi"
+      },
+      "f6": {
+        "type": "image",
+        "label": "Photo",
+        "group": "1"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Bold text",
+        "group": "1"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Text",
+        "group": "1"
+      },
+      "f9": {
+        "type": "text",
+        "label": "Text",
+        "group": "1"
+      },
+      "f10": {
+        "type": "text",
+        "label": "Text",
+        "group": "1"
+      },
+      "f11": {
+        "type": "href",
+        "label": "Link: Dr Kaitlyn Beers BDS (Adel) Associate Dentist View profile"
+      },
+      "f12": {
+        "type": "image",
+        "label": "Photo",
+        "group": "2"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Bold text",
+        "group": "2"
+      },
+      "f14": {
+        "type": "text",
+        "label": "Text",
+        "group": "2"
+      },
+      "f15": {
+        "type": "text",
+        "label": "Text",
+        "group": "2"
+      },
+      "f16": {
+        "type": "text",
+        "label": "Text",
+        "group": "2"
+      },
+      "f17": {
+        "type": "href",
+        "label": "Link: Dr Hung-Ting Lin BPharm (USYD), DMD (USYD) Associate Dentist"
+      },
+      "f18": {
+        "type": "image",
+        "label": "Photo",
+        "group": "3"
+      },
+      "f19": {
+        "type": "text",
+        "label": "Bold text",
+        "group": "3"
+      },
+      "f20": {
+        "type": "text",
+        "label": "Text",
+        "group": "3"
+      },
+      "f21": {
+        "type": "text",
+        "label": "Text",
+        "group": "3"
+      },
+      "f22": {
+        "type": "text",
+        "label": "Text",
+        "group": "3"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Card",
+        "items": {
+          "1": "<a class=\"team-card rv\" href=\"{{f5.href}}\"><span class=\"team-photo\"><img src=\"{{f6.src}}\" alt=\"{{f6.alt}}\" width=\"1080\" height=\"1350\" loading=\"lazy\" decoding=\"async\" data-slot=\"team-dr-patrick-huang\"></span><span class=\"team-body\"><strong>{{f7}}</strong><span class=\"quals\">{{f8}}</span><span class=\"role\">{{f9}}</span><span class=\"text-link\">{{f10}} <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></span></span></a>",
+          "2": "<a class=\"team-card rv\" href=\"{{f11.href}}\"><span class=\"team-photo\"><img src=\"{{f12.src}}\" alt=\"{{f12.alt}}\" width=\"1080\" height=\"1350\" loading=\"lazy\" decoding=\"async\" data-slot=\"team-dr-kaitlyn-beers\"></span><span class=\"team-body\"><strong>{{f13}}</strong><span class=\"quals\">{{f14}}</span><span class=\"role\">{{f15}}</span><span class=\"text-link\">{{f16}} <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></span></span></a>",
+          "3": "<a class=\"team-card rv\" href=\"{{f17.href}}\"><span class=\"team-photo\"><img src=\"{{f18.src}}\" alt=\"{{f18.alt}}\" width=\"1080\" height=\"1350\" loading=\"lazy\" decoding=\"async\" data-slot=\"team-dr-hung-ting-lin\"></span><span class=\"team-body\"><strong>{{f19}}</strong><span class=\"quals\">{{f20}}</span><span class=\"role\">{{f21}}</span><span class=\"text-link\">{{f22}} <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></span></span></a>"
+        },
+        "seps": [
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  "our-team--dr-teresa-viengkhou/s3": {
+    "label": "Practice feature band",
+    "block": "practiceFeature",
+    "html": "<section class=\"blk blk-feature tint-1\" data-block=\"practiceFeature\"><div class=\"container\"><div class=\"feature-wrap\">\n  <div class=\"feature-media rv\"><img style=\"object-position:45% 45%\" src=\"{{f1.src}}\" alt=\"{{f1.alt}}\" width=\"2000\" height=\"1508\" loading=\"lazy\" decoding=\"async\" data-slot=\"practice-waiting-room\"></div>\n  <div class=\"feature-panel rv d2\"><p class=\"eyebrow\">{{f2}}</p><p class=\"panel-lead\">{{f3}}</p><div class=\"book-pair \"><a class=\"btn btn-primary\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f4}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f5}}</a></div></div>\n</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "image",
+        "label": "Photo"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f3": {
+        "type": "rich",
+        "label": "Paragraph"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Link wording"
+      }
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "key": "dentist-braddon",
+  "route": "/dentist-braddon/",
+  "file": "dentist-braddon/index.html",
+  "title": "Dentist Near Braddon",
+  "group": "Suburb pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dentist Near Braddon | Lyneham Dental Care, Canberra",
+    "metaDescription": "A considered dentist a short distance from Braddon. Lyneham Dental Care offers whitening, veneers and everyday care, with complimentary parking. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "dentist-braddon/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Considered dental care near Braddon"
+        },
+        "f4": {
+          "value": "Dentist near Braddon"
+        },
+        "f5": {
+          "value": "Considered dental care near <em>Braddon</em>"
+        },
+        "f6": {
+          "value": "A short distance to the north of Braddon, at the Lyneham Shops, Lyneham Dental Care offers a calm and considered approach to dental care. We are an independent, family-owned practice that has cared for the inner north for more than thirty years, built on the time to listen and advice you can trust."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/svc-whitening.webp",
+          "alt": "A smiling woman framing her smile with her hands"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "dentist-braddon/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f3": {
+          "value": "Amid the pace of inner-city living, we offer something a little different: unhurried, attentive care from a team that takes the time to listen. Our dentists explain your options clearly and let you decide without pressure, in a setting designed around your comfort."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "dentist-braddon/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We offer the full range of everyday dental care, including the cosmetic treatments many of our patients ask about:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/cosmetic/"
+        },
+        "f7": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Cosmetic"
+        },
+        "f10": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners, to refine the appearance of your smile."
+        },
+        "f11": {
+          "href": "/services/preventative/"
+        },
+        "f12": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "Preventative"
+        },
+        "f15": {
+          "value": "Examinations and professional cleans to keep your smile healthy."
+        },
+        "f16": {
+          "href": "/services/general/"
+        },
+        "f17": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "General"
+        },
+        "f20": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding and snoring."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "dentist-braddon/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Braddon"
+        },
+        "f2": {
+          "value": "Convenient for <em>Braddon</em>"
+        },
+        "f3": {
+          "value": "A short distance north of Lonsdale Street and the Braddon precinct."
+        },
+        "f4": {
+          "value": "Complimentary parking directly outside, with public transport close by."
+        },
+        "f5": {
+          "value": "An independent and family-owned practice."
+        },
+        "f6": {
+          "value": "Modern options such as single-visit crowns and take-home whitening."
+        },
+        "f7": {
+          "value": "On-the-spot health fund claims through HICAPS."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "dentist-braddon/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Finding us from <em>Braddon</em>"
+        },
+        "f3": {
+          "value": "We are at {{site:street}}, at the Lyneham Shops, a short distance north of Braddon. Light rail runs nearby along the Northbourne corridor, and there is complimentary parking directly outside when you arrive."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Opening hours"
+        },
+        "f6": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "value": "Get directions"
+        },
+        "f10": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "dentist-braddon/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Braddon"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How far are you from Braddon?"
+        },
+        "f4": {
+          "value": "A short distance north: a few minutes by car, bike or tram, to the Lyneham Shops."
+        },
+        "f5": {
+          "value": "Do you offer teeth whitening and cosmetic treatment?"
+        },
+        "f6": {
+          "value": "Yes, we offer professional in-chair and take-home whitening, porcelain veneers and clear aligners, always beginning with a consultation to confirm what suits you."
+        },
+        "f7": {
+          "value": "Is there parking at the practice?"
+        },
+        "f8": {
+          "value": "Yes, there is complimentary parking directly outside, with public transport close by."
+        },
+        "f9": {
+          "value": "Are you taking new patients?"
+        },
+        "f10": {
+          "value": "We are, and new patients and Department of Veterans’ Affairs (DVA) patients are always welcome."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "dentist-braddon/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome to Braddon <em>patients</em>"
+        },
+        "f4": {
+          "value": "Whether it is a routine examination or refining the appearance of your smile, we would be glad to look after you."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

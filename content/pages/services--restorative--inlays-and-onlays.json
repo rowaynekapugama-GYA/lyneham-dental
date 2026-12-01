@@ -1,0 +1,277 @@
+{
+  "key": "services--restorative--inlays-and-onlays",
+  "route": "/services/restorative/inlays-and-onlays/",
+  "file": "services/restorative/inlays-and-onlays/index.html",
+  "title": "Inlays & Onlays",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/restorative/inlays-and-onlays/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Inlays & Onlays | Lyneham Dental Care, Canberra",
+    "metaDescription": "Custom ceramic inlays and onlays at Lyneham Dental Care, Canberra: strong, natural restorations for teeth that need more than a filling. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--restorative--inlays-and-onlays/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/restorative/"
+        },
+        "f6": {
+          "value": "Restorative"
+        },
+        "f7": {
+          "value": "Inlays and onlays"
+        },
+        "f8": {
+          "value": "Restorative"
+        },
+        "f9": {
+          "value": "Inlays and <em>onlays</em>"
+        },
+        "f10": {
+          "value": "Inlays and onlays occupy the middle ground between a filling and a crown. When a tooth is too damaged for a simple filling yet does not require a full crown, these custom-made restorations rebuild it beautifully, restoring strength and function while preserving as much of your natural tooth as possible. They are a considered, conservative way to give a tooth the support it needs."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-inlays-onlays.webp",
+          "alt": "A smiling man during a dental examination with a mirror"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--restorative--inlays-and-onlays/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Inlays &amp; Onlays"
+        },
+        "f2": {
+          "value": "The difference between an inlay and an onlay"
+        },
+        "f3": {
+          "value": "The two are closely related. An inlay sits within the central part of a tooth, filling the area between its raised edges, while an onlay extends further to restore one or more of those raised points, or cusps. In both cases, the restoration is crafted to fit your tooth precisely, then bonded securely in place. Your dentist will advise which is appropriate based on the extent and position of the damage."
+        },
+        "f4": {
+          "value": "Why choose an inlay or onlay"
+        },
+        "f5": {
+          "value": "Where a tooth has more damage than a filling can comfortably address, an inlay or onlay restores it without the need to reduce the tooth as much as a crown would require. This conservative approach helps preserve more of your natural tooth structure, while providing a strong, durable and natural-looking result. For many teeth, it offers the best of both worlds."
+        },
+        "f6": {
+          "value": "Crafted with modern technology"
+        },
+        "f7": {
+          "value": "We craft inlays and onlays in ceramic using our CEREC technology, which allows us to design and create a precise, custom restoration and bond it securely to your tooth. The result looks and feels entirely natural, matched in shade to your surrounding teeth. Your dentist will assess your tooth and advise honestly whether an inlay or onlay is the right choice for you."
+        },
+        "f8": {
+          "value": "Caring for your restoration"
+        },
+        "f9": {
+          "value": "An inlay or onlay is cared for just like a natural tooth: regular brushing, daily flossing and routine check-ups will help it last. With sensible care, these restorations are strong and long-lasting, and we will keep an eye on yours at each visit to make sure it continues to serve you well."
+        },
+        "f10": {
+          "value": "If you have been told that a tooth needs more than a filling, an inlay or onlay may well be worth discussing. We are always happy to explain why we are recommending a particular approach, and to answer any questions you have, so that you can make an informed decision about your care with complete confidence."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--restorative--inlays-and-onlays/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Inlays &amp; Onlays"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "What is the difference between an inlay and an onlay?"
+        },
+        "f4": {
+          "value": "An inlay fits within the central part of a tooth, while an onlay extends to restore one or more of its raised points, or cusps. Both are custom-made and bonded securely in place."
+        },
+        "f5": {
+          "value": "When would I need an inlay or onlay instead of a filling?"
+        },
+        "f6": {
+          "value": "When a tooth has more damage than a simple filling can comfortably restore, but does not require a full crown, an inlay or onlay is often the ideal middle-ground option."
+        },
+        "f7": {
+          "value": "Are inlays and onlays strong?"
+        },
+        "f8": {
+          "value": "Yes, crafted in ceramic and bonded securely to the tooth, they are strong, durable and designed to withstand normal chewing. With good care they can last many years."
+        },
+        "f9": {
+          "value": "Do inlays and onlays look natural?"
+        },
+        "f10": {
+          "value": "They do: we match them in shade to your surrounding teeth, so the restoration blends naturally with your smile."
+        },
+        "f11": {
+          "value": "Does the treatment hurt?"
+        },
+        "f12": {
+          "value": "We make sure the tooth is comfortably numb during treatment, so it should not hurt. Some mild sensitivity afterwards is normal and usually settles."
+        },
+        "f13": {
+          "value": "How do I care for an inlay or onlay?"
+        },
+        "f14": {
+          "value": "Care for it as you would a natural tooth, with regular brushing, daily flossing and routine check-ups. We will monitor it at your visits to ensure it stays in good condition."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--restorative--inlays-and-onlays/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--restorative--inlays-and-onlays/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More restorative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/restorative/"
+        },
+        "f4": {
+          "value": "All restorative care"
+        },
+        "f5": {
+          "href": "/services/restorative/cerec-one-visit-crowns/"
+        },
+        "f6": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Restorative"
+        },
+        "f8": {
+          "value": "CEREC One-Visit Crowns"
+        },
+        "f9": {
+          "value": "A crown is a tailored cap that fits over a damaged or weakened tooth, restoring its strength and appearance and protecting what remains."
+        },
+        "f10": {
+          "href": "/services/restorative/crowns-and-bridges/"
+        },
+        "f11": {
+          "src": "/images/svc-crowns-bridges.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Restorative"
+        },
+        "f13": {
+          "value": "Crowns &amp; Bridges"
+        },
+        "f14": {
+          "value": "When a tooth needs more support than a filling can offer, or a gap has been left by a missing tooth, crowns and bridges are two well-established ways to restore your smile to full strength."
+        },
+        "f15": {
+          "href": "/services/restorative/root-canal-treatment/"
+        },
+        "f16": {
+          "src": "/images/svc-root-canal.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Restorative"
+        },
+        "f18": {
+          "value": "Root Canal Treatment"
+        },
+        "f19": {
+          "value": "Root canal treatment treats inflamed or infected pulp inside a tooth, so that the tooth can be kept rather than removed."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--restorative--inlays-and-onlays/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

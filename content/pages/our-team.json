@@ -1,0 +1,211 @@
+{
+  "key": "our-team",
+  "route": "/our-team/",
+  "file": "our-team/index.html",
+  "title": "Our Team",
+  "group": "Team",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Our Team | The Dentists of Lyneham Dental Care, Canberra",
+    "metaDescription": "Meet the experienced, caring dentists of Lyneham Dental Care in Canberra: a team known for putting patients at ease and explaining things with clarity.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "our-team/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Our Team"
+        },
+        "f4": {
+          "value": "Our Team"
+        },
+        "f5": {
+          "value": "The people behind your <em>care</em>"
+        },
+        "f6": {
+          "value": "A practice is only ever as good as its people. Ours are experienced, genuinely caring, and known for the way they put patients at ease, taking the time to explain things clearly and listen properly. We would be delighted to introduce them."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/hero-b.webp",
+          "alt": "The Lyneham Dental Care team at the practice reception"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "our-team/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Dentists"
+        },
+        "f2": {
+          "value": "Our <em>dentists</em>"
+        },
+        "f3": {
+          "value": "Select a name to read more."
+        },
+        "f4": {
+          "href": "/our-team/dr-patrick-huang/"
+        },
+        "f5": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang"
+        },
+        "f6": {
+          "value": "Dr Patrick Huang"
+        },
+        "f7": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f8": {
+          "value": "Principal Dentist"
+        },
+        "f9": {
+          "value": "View profile"
+        },
+        "f10": {
+          "href": "/our-team/dr-kaitlyn-beers/"
+        },
+        "f11": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers"
+        },
+        "f12": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f13": {
+          "value": "BDS (Adel)"
+        },
+        "f14": {
+          "value": "Associate Dentist"
+        },
+        "f15": {
+          "value": "View profile"
+        },
+        "f16": {
+          "href": "/our-team/dr-hung-ting-lin/"
+        },
+        "f17": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin"
+        },
+        "f18": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f19": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f20": {
+          "value": "Associate Dentist"
+        },
+        "f21": {
+          "value": "View profile"
+        },
+        "f22": {
+          "href": "/our-team/dr-teresa-viengkhou/"
+        },
+        "f23": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou"
+        },
+        "f24": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f25": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f26": {
+          "value": "Associate Dentist"
+        },
+        "f27": {
+          "value": "View profile"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "our-team/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "our-team/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

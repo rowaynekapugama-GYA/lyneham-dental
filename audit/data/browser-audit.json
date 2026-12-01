@@ -1,0 +1,527 @@
+{
+ "overflow": [],
+ "clipped": [],
+ "menu": [
+  {
+   "page": "/",
+   "size": "320x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "320x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "320x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "320x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "375x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "375x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "375x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "375x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "390x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "390x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "390x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "390x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "414x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "414x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "414x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "414x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "768x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "768x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "768x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "768x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "1024x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "1024x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "1024x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "1024x900",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "1280x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "1280x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "1280x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "1280x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "1440x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "1440x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "1440x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "1440x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "1920x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "1920x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "1920x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "1920x900",
+   "kind": "desktop menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/",
+   "size": "844x390",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/contact/",
+   "size": "844x390",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/our-team/dr-patrick-huang/",
+   "size": "844x390",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  },
+  {
+   "page": "/services/general/extractions/",
+   "size": "844x390",
+   "kind": "mobile menu",
+   "opens": true,
+   "esc_closes": true
+  }
+ ],
+ "console": [
+  {
+   "page": "/not-a-page/",
+   "width": 320,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 375,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 390,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 414,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 768,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 1024,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 1280,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 1440,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 1920,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "page": "/not-a-page/",
+   "width": 844,
+   "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  }
+ ],
+ "csp": [],
+ "buttons": {
+  "1440": {
+   "clicked": 83,
+   "problems": [
+    {
+     "page": "/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/about-us/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/about-us/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/blog/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/blog/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/book-online/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/book-online/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/contact/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/contact/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-ainslie/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-ainslie/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-braddon/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-braddon/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-dickson/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-dickson/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-downer/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-downer/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-oconnor/",
+     "button": "Services",
+     "error": "aria-expanded did not change"
+    },
+    {
+     "page": "/dentist-oconnor/",
+     "button": "Our Team",
+     "error": "aria-expanded did not change"
+    }
+   ]
+  },
+  "390": {
+   "clicked": 42,
+   "problems": []
+  }
+ },
+ "keyboard": {
+  "desktop": {
+   "first_tab": "skip Skip to content",
+   "focus_visible": true,
+   "next_25": [
+    "Lyneham Dental Care home",
+    "Home",
+    "About Us",
+    "Services",
+    "Our Team",
+    "Patient Info",
+    "Fees & Payments",
+    "Blog",
+    "Contact",
+    "Call 02 6249 1785, open Monday",
+    "Book an appointment",
+    "Book an appointment",
+    "Call 02 6249 1785",
+    "View all services",
+    "ServicesPreventativeExaminatio",
+    "ServicesGeneralFillings, extra",
+    "ServicesCosmeticTeeth whitenin",
+    "ServicesRestorativeSingle-visi",
+    "About us",
+    "Dr Patrick HuangBSc (SFU), BDe",
+    "Dr Kaitlyn BeersBDS (Adel)Asso",
+    "Dr Hung-Ting LinBPharm (USYD),",
+    "Dr Teresa ViengkhouBSc (MON), ",
+    "Meet the team",
+    "Book an appointment"
+   ]
+  },
+  "mobile_menu": {
+   "enter_opens": true,
+   "esc_closes": true
+  }
+ },
+ "axe": {
+  "/contact/": [
+   {
+    "id": "link-in-text-block",
+    "impact": "serious",
+    "nodes": 1,
+    "sample": "span > a[href$=\"privacy-policy/\"]"
+   }
+  ],
+  "/not-a-page/": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "sample": ".big"
+   }
+  ]
+ },
+ "form": {
+  "success_message": "Thank you. We have received your enquiry and will be in touch soon.",
+  "empty_submit_blocked": true
+ },
+ "pixels": {
+  "/ @1280": "identical",
+  "/services/general/extractions/ @1280": "differs in (64, 3754, 339, 4093)",
+  "/contact/ @1280": "identical",
+  "/book-online/ @1280": "identical",
+  "/dentist-dickson/ @1280": "identical",
+  "/our-team/dr-patrick-huang/ @1280": "identical",
+  "/ @390": "differs in (18, 1455, 372, 1774)",
+  "/services/general/extractions/ @390": "identical",
+  "/contact/ @390": "identical",
+  "/book-online/ @390": "identical",
+  "/dentist-dickson/ @390": "identical",
+  "/our-team/dr-patrick-huang/ @390": "identical"
+ },
+ "zavy": {
+  "390": 1400,
+  "1440": 1400
+ }
+}

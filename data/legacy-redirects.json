@@ -1,0 +1,210 @@
+{
+  "note": "Old Drupal addresses (v1.8.0). Each goes to its new page in one 301, with or without a trailing slash. next.config.mjs reads this file.",
+  "redirects": [
+    {
+      "from": "/service/preventative-care",
+      "to": "/services/preventative/check-up-and-clean/",
+      "pattern": false
+    },
+    {
+      "from": "/service/childrens-dentistry",
+      "to": "/services/preventative/childrens-dentistry/",
+      "pattern": false
+    },
+    {
+      "from": "/service/cosmetic-enhancements",
+      "to": "/services/cosmetic/",
+      "pattern": false
+    },
+    {
+      "from": "/service/tooth-reconstruction-cerec-one-visit-dentistry",
+      "to": "/services/restorative/cerec-one-visit-crowns/",
+      "pattern": false
+    },
+    {
+      "from": "/service/root-canal-treatment",
+      "to": "/services/restorative/root-canal-treatment/",
+      "pattern": false
+    },
+    {
+      "from": "/service/grinding-and-temporomandibular-joint-dysfunction",
+      "to": "/services/general/grinding-clenching-tmj/",
+      "pattern": false
+    },
+    {
+      "from": "/service/extractions",
+      "to": "/services/general/extractions/",
+      "pattern": false
+    },
+    {
+      "from": "/service/emergency-dentist-our-canberra-patients",
+      "to": "/services/general/dental-emergencies/",
+      "pattern": false
+    },
+    {
+      "from": "/our-team-dr-patrick-huang",
+      "to": "/our-team/dr-patrick-huang/",
+      "pattern": false
+    },
+    {
+      "from": "/our-team-dr-hung-ting-lin",
+      "to": "/our-team/dr-hung-ting-lin/",
+      "pattern": false
+    },
+    {
+      "from": "/our-team-dr-kaitlyn-beers",
+      "to": "/our-team/dr-kaitlyn-beers/",
+      "pattern": false
+    },
+    {
+      "from": "/our-team-dr-teresa-viengkhou",
+      "to": "/our-team/dr-teresa-viengkhou/",
+      "pattern": false
+    },
+    {
+      "from": "/implant-restorations",
+      "to": "/services/restorative/implant-restorations/",
+      "pattern": false
+    },
+    {
+      "from": "/clear-aligners",
+      "to": "/services/cosmetic/clear-aligners/",
+      "pattern": false
+    },
+    {
+      "from": "/node/64",
+      "to": "/services/preventative/check-up-and-clean/",
+      "pattern": false
+    },
+    {
+      "from": "/node/68",
+      "to": "/services/preventative/childrens-dentistry/",
+      "pattern": false
+    },
+    {
+      "from": "/node/65",
+      "to": "/services/cosmetic/",
+      "pattern": false
+    },
+    {
+      "from": "/node/19",
+      "to": "/services/restorative/cerec-one-visit-crowns/",
+      "pattern": false
+    },
+    {
+      "from": "/node/66",
+      "to": "/services/restorative/root-canal-treatment/",
+      "pattern": false
+    },
+    {
+      "from": "/node/70",
+      "to": "/services/general/grinding-clenching-tmj/",
+      "pattern": false
+    },
+    {
+      "from": "/node/67",
+      "to": "/services/general/extractions/",
+      "pattern": false
+    },
+    {
+      "from": "/node/71",
+      "to": "/services/general/dental-emergencies/",
+      "pattern": false
+    },
+    {
+      "from": "/portfolio",
+      "to": "/services/",
+      "pattern": false
+    },
+    {
+      "from": "/smile-gallery",
+      "to": "/",
+      "pattern": false
+    },
+    {
+      "from": "/news/history-lyneham-dental-care",
+      "to": "/about-us/",
+      "pattern": false
+    },
+    {
+      "from": "/news/retired-team-members",
+      "to": "/our-team/",
+      "pattern": false
+    },
+    {
+      "from": "/news/your-safety-our-first-priority",
+      "to": "/about-us/",
+      "pattern": false
+    },
+    {
+      "from": "/news/important-information-lyneham-dental-care",
+      "to": "/patient-information/",
+      "pattern": false
+    },
+    {
+      "from": "/news",
+      "to": "/blog/",
+      "pattern": false
+    },
+    {
+      "from": "/news/:path(.*)",
+      "to": "/blog/",
+      "pattern": true
+    },
+    {
+      "from": "/rss.xml",
+      "to": "/blog/",
+      "pattern": false
+    },
+    {
+      "from": "/node",
+      "to": "/",
+      "pattern": false
+    },
+    {
+      "from": "/node/:path(.*)",
+      "to": "/",
+      "pattern": true
+    },
+    {
+      "from": "/tags/:path(.*)",
+      "to": "/",
+      "pattern": true
+    },
+    {
+      "from": "/taxonomy/:path(.*)",
+      "to": "/",
+      "pattern": true
+    },
+    {
+      "from": "/user",
+      "to": "/",
+      "pattern": false
+    },
+    {
+      "from": "/user/:path(.*)",
+      "to": "/",
+      "pattern": true
+    },
+    {
+      "from": "/comment/:path(.*)",
+      "to": "/",
+      "pattern": true
+    },
+    {
+      "from": "/search",
+      "to": "/",
+      "pattern": false
+    },
+    {
+      "from": "/search/:path(.*)",
+      "to": "/",
+      "pattern": true
+    },
+    {
+      "from": "/sites/default/files/:path(.*)",
+      "to": "/",
+      "pattern": true
+    }
+  ]
+}

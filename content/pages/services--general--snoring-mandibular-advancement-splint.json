@@ -1,0 +1,290 @@
+{
+  "key": "services--general--snoring-mandibular-advancement-splint",
+  "route": "/services/general/snoring-mandibular-advancement-splint/",
+  "file": "services/general/snoring-mandibular-advancement-splint/index.html",
+  "title": "Snoring Appliances (MAS)",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/general/snoring-mandibular-advancement-splint/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Snoring Appliances (MAS) | Lyneham Dental Care, Canberra",
+    "metaDescription": "Snoring appliances (mandibular advancement splints) at Lyneham Dental Care, Canberra. Snoring can be a sign of sleep apnoea, so a sleep study comes first.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-12-01",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--general--snoring-mandibular-advancement-splint/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/general/"
+        },
+        "f6": {
+          "value": "General"
+        },
+        "f7": {
+          "value": "Snoring and mandibular advancement splints"
+        },
+        "f8": {
+          "value": "General"
+        },
+        "f9": {
+          "value": "Snoring and mandibular advancement <em>splints</em>"
+        },
+        "f10": {
+          "value": "Snoring is common, and often treated as little more than a household joke, until it begins to affect everyone's sleep. It can have several causes, and one of them is obstructive sleep apnoea (OSA), where the airway repeatedly narrows or closes during sleep. A custom-made mandibular advancement splint (MAS), often simply called a snoring appliance, is worn at night and gently eases the lower jaw forward to help keep the airway open. It is one way of treating OSA once it has been diagnosed through a sleep study."
+        },
+        "f11": {
+          "value": "Book a consultation"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-snoring.webp",
+          "alt": "A woman lying awake beside her partner, who is snoring"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--general--snoring-mandibular-advancement-splint/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Snoring &amp; Mandibular Advancement Splints"
+        },
+        "f2": {
+          "value": "How a snoring appliance works"
+        },
+        "f3": {
+          "value": "During sleep, the muscles of the throat relax, and in some people this narrows the airway and produces the vibration we recognise as snoring. By holding the lower jaw a little forward, a mandibular advancement splint helps maintain a more open airway, which can reduce snoring for some people. Because it is custom-made to fit your mouth, it is designed to be as comfortable and unobtrusive as possible."
+        },
+        "f4": {
+          "value": "Is it right for you?"
+        },
+        "f5": {
+          "value": "<a href=\"/our-team/dr-teresa-viengkhou/\">Dr Teresa Viengkhou</a> and <a href=\"/our-team/dr-hung-ting-lin/\">Dr Hung-Ting Lin</a> both provide consultations for snoring and mandibular advancement splints at our practice, and will discuss whether a splint may be suitable for you. Snoring varies a great deal from person to person, and an appliance is not the right answer for everyone, so a proper conversation about your situation is always the starting point."
+        },
+        "f6": {
+          "value": "Sleep apnoea and a sleep study"
+        },
+        "f7": {
+          "value": "Snoring can be a sign of obstructive sleep apnoea (OSA). A dentist cannot diagnose OSA: a diagnosis comes from a sleep study. A mandibular advancement splint is prescribed when OSA has been diagnosed, preferably with a recommendation from a sleep physician that a splint is a suitable treatment option for you."
+        },
+        "f8": {
+          "value": "A splint is one option for treating OSA, not the only one, and whether it suits you depends on your diagnosis. If you have not had a sleep study, we can talk you through the steps to arrange one through your GP or a sleep physician."
+        },
+        "f9": {
+          "value": "Taking the first step"
+        },
+        "f10": {
+          "value": "If snoring is affecting your rest or your household, we would be glad to talk it through. A consultation is a relaxed, no-pressure way to understand your options and decide whether an appliance might help."
+        },
+        "f11": {
+          "value": "It is also worth bearing in mind that an appliance is one of several approaches to snoring, and that lifestyle factors can play a part too. During your consultation, we are glad to discuss the bigger picture and what might help in your particular case. Our aim is always to offer honest, practical guidance rather than a one-size-fits-all answer, so that you can make a decision that feels right for you and your household."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--general--snoring-mandibular-advancement-splint/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Snoring &amp; Mandibular Advancement Splints"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How does a snoring appliance reduce snoring?"
+        },
+        "f4": {
+          "value": "It gently holds the lower jaw slightly forward during sleep, which helps keep the airway more open. This can reduce snoring for some people, though results vary from person to person."
+        },
+        "f5": {
+          "value": "Is a snoring appliance comfortable to wear?"
+        },
+        "f6": {
+          "value": "Because it is custom-made to fit your mouth, it is designed to be as comfortable and unobtrusive as possible. As with anything new, it can take a little time to get used to."
+        },
+        "f7": {
+          "value": "Will an appliance treat sleep apnoea?"
+        },
+        "f8": {
+          "value": "A mandibular advancement splint is one option for treating obstructive sleep apnoea (OSA), but it is not the only one. OSA first needs to be diagnosed through a sleep study, as a dentist cannot diagnose it. A splint is prescribed once OSA has been diagnosed, preferably with a sleep physician's recommendation that it is a suitable option for you."
+        },
+        "f9": {
+          "value": "How do I know if a snoring appliance is right for me?"
+        },
+        "f10": {
+          "value": "The best starting point is a consultation with <a href=\"/our-team/dr-teresa-viengkhou/\">Dr Teresa Viengkhou</a> or <a href=\"/our-team/dr-hung-ting-lin/\">Dr Hung-Ting Lin</a>, who will discuss your situation and whether an appliance may suit you. It is not the right answer for everyone."
+        },
+        "f11": {
+          "value": "How do I look after a snoring appliance?"
+        },
+        "f12": {
+          "value": "We will give you simple cleaning and storage advice when you receive it. Keeping it clean and bringing it to your check-ups helps it stay effective and comfortable."
+        },
+        "f13": {
+          "value": "Should I see my doctor about my snoring too?"
+        },
+        "f14": {
+          "value": "Often, yes. A sleep study is needed first to find out whether sleep apnoea is involved, and we can talk you through the steps to arrange one through your GP or a sleep physician."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--general--snoring-mandibular-advancement-splint/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book a consultation"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--general--snoring-mandibular-advancement-splint/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More general <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/general/"
+        },
+        "f4": {
+          "value": "All general care"
+        },
+        "f5": {
+          "href": "/services/general/fillings/"
+        },
+        "f6": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "General"
+        },
+        "f8": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f9": {
+          "value": "A filling is often the simplest and most effective way to restore a tooth affected by decay or minor damage."
+        },
+        "f10": {
+          "href": "/services/general/extractions/"
+        },
+        "f11": {
+          "src": "/images/svc-extractions.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "General"
+        },
+        "f13": {
+          "value": "Tooth Extractions"
+        },
+        "f14": {
+          "value": "Wherever it is possible, our preference is always to save a natural tooth rather than remove it."
+        },
+        "f15": {
+          "href": "/services/general/dental-emergencies/"
+        },
+        "f16": {
+          "src": "/images/svc-emergencies.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "General"
+        },
+        "f18": {
+          "value": "Dental Emergencies"
+        },
+        "f19": {
+          "value": "Dental pain and injuries rarely arrive at a convenient moment, and they can be both distressing and difficult to ignore."
+        },
+        "f20": {
+          "href": "/services/general/grinding-clenching-tmj/"
+        },
+        "f21": {
+          "src": "/images/svc-bruxism.webp",
+          "alt": ""
+        },
+        "f22": {
+          "value": "General"
+        },
+        "f23": {
+          "value": "Grinding &amp; Clenching (Bruxism)/TMJ"
+        },
+        "f24": {
+          "value": "Do you wake with a tense or aching jaw, or experience headaches you cannot quite explain?"
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--general--snoring-mandibular-advancement-splint/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

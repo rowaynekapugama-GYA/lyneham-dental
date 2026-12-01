@@ -151,9 +151,9 @@ Inbound links to these posts can't be measured from here; check Search Console's
 ## AHPRA rules for new content
 
 - No testimonials or reviews about clinical care, on the site or in schema.
-- No "best", "expert", "specialist" (unless it is a registered specialist title), "leading", "#1", "pain-free", "painless", "guaranteed", "state of the art", "among the few". Plain usage such as "the best starting point is a consultation" is fine; claims about the practice are not.
+- No "best", "expert", "specialist" (unless it is a registered specialist title), "leading", "#1", "pain-free", "painless", "guaranteed", "state of the art", "among the few". Plain usage such as "the best starting point is a consultation" is fine; claims about the practice are not. <!-- qa:allow: quotes the rules -->
 - Every surgical or invasive page keeps the risks callout: "Risks and a second opinion. Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner." (Extractions, Implant Restorations, Root Canal, Crowns and Bridges, CEREC, Inlays and Onlays, Veneers.)
-- Offers state the exact price, what is included and the offer period. No urgency ("limited time", "book now before...").
+- Offers state the exact price, what is included and the offer period. No urgency ("limited time", "book now before..."). <!-- qa:allow: quotes the rules -->
 - "Free" or "complimentary" for treatment only if the practice approves it. ("Complimentary parking" is a fact about parking and is fine.)
 - Before and after photos only with patient consent, the same lighting and angle, no retouching, and a "results vary" line.
 - Practitioner names, qualifications and roster only as the practice supplies them. Team order everywhere: Dr Patrick Huang, Dr Kaitlyn Beers, Dr Hung-Ting Lin, Dr Teresa Viengkhou.

@@ -1,0 +1,202 @@
+{
+  "key": "services--preventative",
+  "route": "/services/preventative/",
+  "file": "services/preventative/index.html",
+  "title": "Preventative Dentistry",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"mega-head\" href=\"/services/preventative/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Preventative Dentistry | Lyneham Dental Care, Canberra",
+    "metaDescription": "Preventative dental care in Canberra: examinations, professional cleans, children's dentistry, fissure sealants and custom mouthguards. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--preventative/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "value": "Preventative"
+        },
+        "f6": {
+          "value": "Services"
+        },
+        "f7": {
+          "value": "Preventative <em>care</em>"
+        },
+        "f8": {
+          "value": "The most straightforward problem to treat is the one caught early. Regular, attentive care allows us to identify small concerns before they become larger ones, protecting both your oral health and your time. This is the quiet, steady work that keeps a smile well."
+        },
+        "f9": {
+          "value": "Book an appointment"
+        },
+        "f10": {
+          "value": "Call {{site:phone}}"
+        },
+        "f11": {
+          "src": "/images/hero-a.webp",
+          "alt": "Two smiling adults and a young girl relaxing together at home"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--preventative/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Preventative"
+        },
+        "f2": {
+          "value": "In this <em>category</em>"
+        },
+        "f3": {
+          "href": "/services/preventative/check-up-and-clean/"
+        },
+        "f4": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f5": {
+          "value": "Preventative"
+        },
+        "f6": {
+          "value": "Examinations and Professional Cleaning"
+        },
+        "f7": {
+          "value": "A regular dental examination is the cornerstone of good oral health."
+        },
+        "f8": {
+          "href": "/services/preventative/childrens-dentistry/"
+        },
+        "f9": {
+          "src": "/images/svc-childrens.webp",
+          "alt": ""
+        },
+        "f10": {
+          "value": "Preventative"
+        },
+        "f11": {
+          "value": "Children's Dentistry"
+        },
+        "f12": {
+          "value": "A child's early experiences at the dentist shape their attitude to oral health for the rest of their life."
+        },
+        "f13": {
+          "href": "/services/preventative/fissure-sealants/"
+        },
+        "f14": {
+          "src": "/images/svc-fissure-sealants.webp",
+          "alt": ""
+        },
+        "f15": {
+          "value": "Preventative"
+        },
+        "f16": {
+          "value": "Fissure Sealants"
+        },
+        "f17": {
+          "value": "The back teeth carry natural grooves, known as fissures, that help with chewing."
+        },
+        "f18": {
+          "href": "/services/preventative/mouthguards/"
+        },
+        "f19": {
+          "src": "/images/svc-mouthguards.webp",
+          "alt": ""
+        },
+        "f20": {
+          "value": "Preventative"
+        },
+        "f21": {
+          "value": "Custom Mouthguards"
+        },
+        "f22": {
+          "value": "For anyone who plays sport, a well-made mouthguard is one of the simplest and most worthwhile ways to protect a smile."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--preventative/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A thorough examination and clean is an ideal place to begin. We would be glad to arrange one for you."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--preventative/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    }
+  ]
+}

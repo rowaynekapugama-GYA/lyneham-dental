@@ -1,0 +1,184 @@
+{
+  "key": "our-team--dr-hung-ting-lin",
+  "route": "/our-team/dr-hung-ting-lin/",
+  "file": "our-team/dr-hung-ting-lin/index.html",
+  "title": "Dr Hung-Ting Lin",
+  "group": "Team",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/our-team/dr-hung-ting-lin/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dr Hung-Ting Lin | Dentist | Lyneham Dental Care, Canberra",
+    "metaDescription": "Meet Dr Hung-Ting Lin at Lyneham Dental Care in Canberra: an attentive dentist with a particular interest in root canal and restorative treatment.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "our-team--dr-hung-ting-lin/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Our Team"
+        },
+        "f5": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f6": {
+          "value": "Associate Dentist"
+        },
+        "f7": {
+          "value": "Dr Hung-Ting <em>Lin</em>"
+        },
+        "f8": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f9": {
+          "value": "Associate Dentist"
+        },
+        "f10": {
+          "value": "Dr Hung-Ting Lin first qualified as a pharmacist before completing his Doctor of Dental Medicine at the University of Sydney. He practised in Hobart for several years before relocating to Canberra with his wife."
+        },
+        "f11": {
+          "value": "Hung-Ting enjoys the full breadth of general dentistry, with a particular interest in root canal (endodontic) and restorative treatment. He places great value on clear communication, taking the time to talk patients through each step so that nothing comes as a surprise, and he continues to advance his skills through ongoing education."
+        },
+        "f12": {
+          "value": "Away from the practice, he is a keen reader and an enthusiastic explorer of Canberra’s dining scene. He also enjoys hiking, and hopes one day to summit Tasmania’s Cradle Mountain."
+        },
+        "f13": {
+          "value": "Book with our team"
+        },
+        "f14": {
+          "value": "Call {{site:phone}}"
+        },
+        "f15": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin, Associate Dentist at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "our-team--dr-hung-ting-lin/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Team"
+        },
+        "f2": {
+          "value": "Meet the rest of the <em>team</em>"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Back to Our Team"
+        },
+        "f5": {
+          "href": "/our-team/dr-patrick-huang/"
+        },
+        "f6": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang"
+        },
+        "f7": {
+          "value": "Dr Patrick Huang"
+        },
+        "f8": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f9": {
+          "value": "Principal Dentist"
+        },
+        "f10": {
+          "value": "View profile"
+        },
+        "f11": {
+          "href": "/our-team/dr-kaitlyn-beers/"
+        },
+        "f12": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers"
+        },
+        "f13": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f14": {
+          "value": "BDS (Adel)"
+        },
+        "f15": {
+          "value": "Associate Dentist"
+        },
+        "f16": {
+          "value": "View profile"
+        },
+        "f17": {
+          "href": "/our-team/dr-teresa-viengkhou/"
+        },
+        "f18": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou"
+        },
+        "f19": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f20": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f21": {
+          "value": "Associate Dentist"
+        },
+        "f22": {
+          "value": "View profile"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "our-team--dr-hung-ting-lin/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book with our team"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

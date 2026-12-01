@@ -1,0 +1,423 @@
+{
+  "services--restorative--root-canal-treatment/s1": {
+    "label": "Page header",
+    "block": "pageHero",
+    "html": "<section class=\"blk-inner-hero on-dark\" data-block=\"pageHero\">\n  <div class=\"container inner-hero-grid\">\n    <div class=\"inner-hero-copy rv\">\n      <nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li><a href=\"{{f1.href}}\">{{f2}}</a></li><li><a href=\"{{f3.href}}\">{{f4}}</a></li><li><a href=\"{{f5.href}}\">{{f6}}</a></li><li aria-current=\"page\">{{f7}}</li></ol></nav>\n      <p class=\"eyebrow\">{{f8}}</p>\n      <h1>{{f9}}</h1>\n      <div class=\"lead\"><p>{{f10}}</p></div>\n      <div class=\"book-pair\"><a class=\"btn btn-light\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f11}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f12}}</a></div>\n    </div><div class=\"page-hero-media framed rv d1\"><img style=\"object-position:50% 35%\" src=\"{{f13.src}}\" srcset=\"{{f13.srcset}}\" sizes=\"(max-width: 900px) 92vw, 46vw\" alt=\"{{f13.alt}}\" width=\"1600\" height=\"900\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" data-slot=\"svc-root-canal\"></div>\n  </div>\n</section>",
+    "fields": {
+      "f1": {
+        "type": "href",
+        "label": "Link: Home",
+        "group": "1"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "1"
+      },
+      "f3": {
+        "type": "href",
+        "label": "Link: Services",
+        "group": "2"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "2"
+      },
+      "f5": {
+        "type": "href",
+        "label": "Link: Restorative",
+        "group": "3"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Link wording",
+        "group": "3"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Page name in the breadcrumb"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f9": {
+        "type": "rich",
+        "label": "Main heading"
+      },
+      "f10": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f11": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Link wording"
+      },
+      "f13": {
+        "type": "image",
+        "label": "Photo"
+      }
+    }
+  },
+  "services--restorative--root-canal-treatment/s2": {
+    "label": "Information: What the treatment is for",
+    "block": "cards",
+    "html": "<section class=\"blk tint-1\" data-block=\"cards\"><div class=\"container\"><div class=\"section-head rv\"><p class=\"eyebrow\">{{f1}}</p></div><div class=\"card-grid c2 sec-cards\">{{#L1}}</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Heading",
+        "group": "1"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Heading",
+        "group": "2"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f6": {
+        "type": "text",
+        "label": "List item",
+        "group": "2"
+      },
+      "f7": {
+        "type": "text",
+        "label": "List item",
+        "group": "2"
+      },
+      "f8": {
+        "type": "text",
+        "label": "List item",
+        "group": "2"
+      },
+      "f9": {
+        "type": "text",
+        "label": "List item",
+        "group": "2"
+      },
+      "f10": {
+        "type": "text",
+        "label": "List item",
+        "group": "2"
+      },
+      "f11": {
+        "type": "text",
+        "label": "List item",
+        "group": "2"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Heading",
+        "group": "3"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f14": {
+        "type": "image",
+        "label": "Photo",
+        "group": "3"
+      },
+      "f15": {
+        "type": "text",
+        "label": "Heading",
+        "group": "4"
+      },
+      "f16": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "4"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Card",
+        "items": {
+          "1": "<article class=\"f-card sec-card rv\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 3.5c-2.6 0-4 2-4 4.6 0 2.4 1 4 1.6 6.2.6 2.3.9 6.2 2.7 6.2 1.5 0 1.6-2.4 2.1-4.3.3-1 .8-1.4 1.6-1.4s1.3.4 1.6 1.4c.5 1.9.6 4.3 2.1 4.3 1.8 0 2.1-3.9 2.7-6.2.6-2.2 1.6-3.8 1.6-6.2 0-2.6-1.4-4.6-4-4.6-1.6 0-2.6.8-4 .8s-2.4-.8-4-.8z\"/></svg><h2>{{f2}}</h2><div class=\"prose\"><p>{{f3}}</p></div></article>",
+          "2": "<article class=\"f-card sec-card rv d1\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5V12l3 2\"/></svg><h2>{{f4}}</h2><div class=\"prose\"><p>{{f5}}</p><ul><li>{{f6}}</li><li>{{f7}}</li><li>{{f8}}</li><li>{{f9}}</li><li>{{f10}}</li><li>{{f11}}</li></ul></div></article>",
+          "3": "<article class=\"f-card sec-card rv d2\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 6h11M9 12h11M9 18h11\"/><circle cx=\"4.5\" cy=\"6\" r=\"1\"/><circle cx=\"4.5\" cy=\"12\" r=\"1\"/><circle cx=\"4.5\" cy=\"18\" r=\"1\"/></svg><h2>{{f12}}</h2><div class=\"prose\"><p>{{f13}}</p><figure class=\"card-photo\"><img src=\"{{f14.src}}\" alt=\"{{f14.alt}}\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"></figure></div></article>",
+          "4": "<article class=\"f-card sec-card rv\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20s-7.5-4.6-9.3-9C1.4 7.8 3.4 4.5 6.7 4.5c2 0 3.6 1.1 5.3 3 1.7-1.9 3.3-3 5.3-3 3.3 0 5.3 3.3 4 6.5-1.8 4.4-9.3 9-9.3 9z\"/></svg><h2>{{f15}}</h2><div class=\"prose\"><p>{{f16}}</p></div></article>"
+        },
+        "seps": [
+          "",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  "services--restorative--root-canal-treatment/s3": {
+    "label": "Questions and answers: Frequently asked questions",
+    "block": "faq",
+    "html": "<section class=\"blk \" data-block=\"faq\"><div class=\"container\"><div class=\"section-head center rv\"><p class=\"eyebrow\">{{f1}}</p><h2>{{f2}}</h2></div><div class=\"faq-list rv\">{{#L1}}</div><p class=\"faq-more\">{{f15}}</p></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f2": {
+        "type": "rich",
+        "label": "Heading"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Question",
+        "group": "1"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Question",
+        "group": "2"
+      },
+      "f6": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Question",
+        "group": "3"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      },
+      "f9": {
+        "type": "text",
+        "label": "Question",
+        "group": "4"
+      },
+      "f10": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "4"
+      },
+      "f11": {
+        "type": "text",
+        "label": "Question",
+        "group": "5"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "5"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Question",
+        "group": "6"
+      },
+      "f14": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "6"
+      },
+      "f15": {
+        "type": "rich",
+        "label": "Paragraph"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Question",
+        "items": {
+          "1": "<details class=\"faq-item\"><summary>{{f3}}<span class=\"chev\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9.5l6 6 6-6\"/></svg></span></summary><div class=\"faq-a\"><p>{{f4}}</p></div></details>",
+          "2": "<details class=\"faq-item\"><summary>{{f5}}<span class=\"chev\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9.5l6 6 6-6\"/></svg></span></summary><div class=\"faq-a\"><p>{{f6}}</p></div></details>",
+          "3": "<details class=\"faq-item\"><summary>{{f7}}<span class=\"chev\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9.5l6 6 6-6\"/></svg></span></summary><div class=\"faq-a\"><p>{{f8}}</p></div></details>",
+          "4": "<details class=\"faq-item\"><summary>{{f9}}<span class=\"chev\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9.5l6 6 6-6\"/></svg></span></summary><div class=\"faq-a\"><p>{{f10}}</p></div></details>",
+          "5": "<details class=\"faq-item\"><summary>{{f11}}<span class=\"chev\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9.5l6 6 6-6\"/></svg></span></summary><div class=\"faq-a\"><p>{{f12}}</p></div></details>",
+          "6": "<details class=\"faq-item\"><summary>{{f13}}<span class=\"chev\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9.5l6 6 6-6\"/></svg></span></summary><div class=\"faq-a\"><p>{{f14}}</p></div></details>"
+        },
+        "seps": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  "services--restorative--root-canal-treatment/s4": {
+    "label": "Practice feature band",
+    "block": "practiceFeature",
+    "html": "<section class=\"blk blk-feature tint-1\" data-block=\"practiceFeature\"><div class=\"container\"><div class=\"feature-wrap\">\n  <div class=\"feature-media rv\"><img style=\"object-position:45% 45%\" src=\"{{f1.src}}\" alt=\"{{f1.alt}}\" width=\"2000\" height=\"1508\" loading=\"lazy\" decoding=\"async\" data-slot=\"practice-waiting-room\"></div>\n  <div class=\"feature-panel rv d2\"><p class=\"eyebrow\">{{f2}}</p><p class=\"panel-lead\">{{f3}}</p><div class=\"book-pair \"><a class=\"btn btn-primary\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>{{f4}}</a><a class=\"phone-link\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>{{f5}}</a></div></div>\n</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "image",
+        "label": "Photo"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f3": {
+        "type": "rich",
+        "label": "Paragraph"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f5": {
+        "type": "text",
+        "label": "Link wording"
+      }
+    }
+  },
+  "services--restorative--root-canal-treatment/s5": {
+    "label": "Related treatments: More restorative care",
+    "block": "serviceTiles",
+    "html": "<section class=\"blk \" data-block=\"serviceTiles\"><div class=\"container\"><div class=\"section-head-row\"><div class=\"section-head rv\"><p class=\"eyebrow\">{{f1}}</p><h2>{{f2}}</h2></div><a class=\"btn btn-ghost rv\" href=\"{{f3.href}}\">{{f4}} <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></a></div><div class=\"svc-grid rv\">{{#L1}}</div></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Small heading above"
+      },
+      "f2": {
+        "type": "rich",
+        "label": "Heading"
+      },
+      "f3": {
+        "type": "href",
+        "label": "Button: All restorative care"
+      },
+      "f4": {
+        "type": "text",
+        "label": "Button wording"
+      },
+      "f5": {
+        "type": "href",
+        "label": "Link: CEREC One-Visit Crowns"
+      },
+      "f6": {
+        "type": "image",
+        "label": "Photo",
+        "group": "1"
+      },
+      "f7": {
+        "type": "text",
+        "label": "Text",
+        "group": "1"
+      },
+      "f8": {
+        "type": "text",
+        "label": "Subheading",
+        "group": "1"
+      },
+      "f9": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "1"
+      },
+      "f10": {
+        "type": "href",
+        "label": "Link: Crowns & Bridges"
+      },
+      "f11": {
+        "type": "image",
+        "label": "Photo",
+        "group": "2"
+      },
+      "f12": {
+        "type": "text",
+        "label": "Text",
+        "group": "2"
+      },
+      "f13": {
+        "type": "text",
+        "label": "Subheading",
+        "group": "2"
+      },
+      "f14": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "2"
+      },
+      "f15": {
+        "type": "href",
+        "label": "Link: Inlays & Onlays"
+      },
+      "f16": {
+        "type": "image",
+        "label": "Photo",
+        "group": "3"
+      },
+      "f17": {
+        "type": "text",
+        "label": "Text",
+        "group": "3"
+      },
+      "f18": {
+        "type": "text",
+        "label": "Subheading",
+        "group": "3"
+      },
+      "f19": {
+        "type": "text",
+        "label": "Paragraph",
+        "group": "3"
+      }
+    },
+    "lists": {
+      "L1": {
+        "label": "Card",
+        "items": {
+          "1": "<a class=\"svc-card\" href=\"{{f5.href}}\" data-cats=\"\"><img style=\"object-position:50% 26%\" src=\"{{f6.src}}\" alt=\"{{f6.alt}}\" width=\"300\" height=\"370\" loading=\"lazy\" decoding=\"async\" data-slot=\"svc-cerec\"><span class=\"svc-chip\">{{f7}}</span><span class=\"svc-panel\"><h3>{{f8}}<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></h3><p>{{f9}}</p></span></a>",
+          "2": "<a class=\"svc-card\" href=\"{{f10.href}}\" data-cats=\"\"><img style=\"object-position:50% 45%\" src=\"{{f11.src}}\" alt=\"{{f11.alt}}\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\" data-slot=\"svc-crowns-bridges\"><span class=\"svc-chip\">{{f12}}</span><span class=\"svc-panel\"><h3>{{f13}}<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></h3><p>{{f14}}</p></span></a>",
+          "3": "<a class=\"svc-card\" href=\"{{f15.href}}\" data-cats=\"\"><img style=\"object-position:55% 45%\" src=\"{{f16.src}}\" alt=\"{{f16.alt}}\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\" data-slot=\"svc-inlays-onlays\"><span class=\"svc-chip\">{{f17}}</span><span class=\"svc-panel\"><h3>{{f18}}<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 17L17 7M9 7h8v8\"/></svg></h3><p>{{f19}}</p></span></a>"
+        },
+        "seps": [
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  "services--restorative--root-canal-treatment/s6": {
+    "label": "Disclaimer: Risks and a second opinion",
+    "block": "disclaimer",
+    "html": "<section class=\"blk tight\" data-block=\"disclaimer\"><div class=\"container\"><div class=\"callout risk\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v6M12 7.5v.5\"/></svg><div><h3>{{f1}}</h3><p>{{f2}}</p></div></div><p class=\"disclaimer\" style=\"margin-top:16px\">{{f3}}</p></div></section>",
+    "fields": {
+      "f1": {
+        "type": "text",
+        "label": "Subheading"
+      },
+      "f2": {
+        "type": "text",
+        "label": "Paragraph"
+      },
+      "f3": {
+        "type": "text",
+        "label": "Disclaimer wording"
+      }
+    }
+  }
+}

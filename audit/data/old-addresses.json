@@ -1,0 +1,592 @@
+[
+ {
+  "old": "/",
+  "tested": "/",
+  "status": 200,
+  "to": "/",
+  "final_status": 200,
+  "hops": 0,
+  "with_slash": null,
+  "kind": "same",
+  "source": "Old homepage"
+ },
+ {
+  "old": "/about-us",
+  "tested": "/about-us",
+  "status": 308,
+  "to": "/about-us/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   200,
+   ""
+  ],
+  "kind": "same",
+  "source": "Old menu"
+ },
+ {
+  "old": "/services",
+  "tested": "/services",
+  "status": 308,
+  "to": "/services/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   200,
+   ""
+  ],
+  "kind": "same",
+  "source": "Old menu"
+ },
+ {
+  "old": "/patient-information",
+  "tested": "/patient-information",
+  "status": 308,
+  "to": "/patient-information/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   200,
+   ""
+  ],
+  "kind": "same",
+  "source": "Old menu"
+ },
+ {
+  "old": "/contact",
+  "tested": "/contact",
+  "status": 308,
+  "to": "/contact/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   200,
+   ""
+  ],
+  "kind": "same",
+  "source": "Old menu"
+ },
+ {
+  "old": "/service/preventative-care",
+  "tested": "/service/preventative-care",
+  "status": 301,
+  "to": "/services/preventative/check-up-and-clean/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/preventative/check-up-and-clean/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/childrens-dentistry",
+  "tested": "/service/childrens-dentistry",
+  "status": 301,
+  "to": "/services/preventative/childrens-dentistry/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/preventative/childrens-dentistry/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/cosmetic-enhancements",
+  "tested": "/service/cosmetic-enhancements",
+  "status": 301,
+  "to": "/services/cosmetic/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/cosmetic/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/tooth-reconstruction-cerec-one-visit-dentistry",
+  "tested": "/service/tooth-reconstruction-cerec-one-visit-dentistry",
+  "status": 301,
+  "to": "/services/restorative/cerec-one-visit-crowns/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/restorative/cerec-one-visit-crowns/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/root-canal-treatment",
+  "tested": "/service/root-canal-treatment",
+  "status": 301,
+  "to": "/services/restorative/root-canal-treatment/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/restorative/root-canal-treatment/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/grinding-and-temporomandibular-joint-dysfunction",
+  "tested": "/service/grinding-and-temporomandibular-joint-dysfunction",
+  "status": 301,
+  "to": "/services/general/grinding-clenching-tmj/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/general/grinding-clenching-tmj/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/extractions",
+  "tested": "/service/extractions",
+  "status": 301,
+  "to": "/services/general/extractions/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/general/extractions/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/service/emergency-dentist-our-canberra-patients",
+  "tested": "/service/emergency-dentist-our-canberra-patients",
+  "status": 301,
+  "to": "/services/general/dental-emergencies/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/general/dental-emergencies/"
+  ],
+  "kind": "before",
+  "source": "Old services menu"
+ },
+ {
+  "old": "/node/64",
+  "tested": "/node/64",
+  "status": 301,
+  "to": "/services/preventative/check-up-and-clean/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/preventative/check-up-and-clean/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/68",
+  "tested": "/node/68",
+  "status": 301,
+  "to": "/services/preventative/childrens-dentistry/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/preventative/childrens-dentistry/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/65",
+  "tested": "/node/65",
+  "status": 301,
+  "to": "/services/cosmetic/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/cosmetic/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/19",
+  "tested": "/node/19",
+  "status": 301,
+  "to": "/services/restorative/cerec-one-visit-crowns/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/restorative/cerec-one-visit-crowns/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/66",
+  "tested": "/node/66",
+  "status": 301,
+  "to": "/services/restorative/root-canal-treatment/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/restorative/root-canal-treatment/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/70",
+  "tested": "/node/70",
+  "status": 301,
+  "to": "/services/general/grinding-clenching-tmj/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/general/grinding-clenching-tmj/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/67",
+  "tested": "/node/67",
+  "status": 301,
+  "to": "/services/general/extractions/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/general/extractions/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/71",
+  "tested": "/node/71",
+  "status": 301,
+  "to": "/services/general/dental-emergencies/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/general/dental-emergencies/"
+  ],
+  "kind": "before",
+  "source": "Old homepage Read more links"
+ },
+ {
+  "old": "/node/(any other number)",
+  "tested": "/node/1234",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "before",
+  "source": "Drupal node addresses"
+ },
+ {
+  "old": "/our-team-dr-patrick-huang",
+  "tested": "/our-team-dr-patrick-huang",
+  "status": 301,
+  "to": "/our-team/dr-patrick-huang/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/our-team/dr-patrick-huang/"
+  ],
+  "kind": "before",
+  "source": "Old team links"
+ },
+ {
+  "old": "/our-team-dr-hung-ting-lin",
+  "tested": "/our-team-dr-hung-ting-lin",
+  "status": 301,
+  "to": "/our-team/dr-hung-ting-lin/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/our-team/dr-hung-ting-lin/"
+  ],
+  "kind": "before",
+  "source": "Old team links"
+ },
+ {
+  "old": "/our-team-dr-kaitlyn-beers",
+  "tested": "/our-team-dr-kaitlyn-beers",
+  "status": 301,
+  "to": "/our-team/dr-kaitlyn-beers/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/our-team/dr-kaitlyn-beers/"
+  ],
+  "kind": "before",
+  "source": "Old team links"
+ },
+ {
+  "old": "/our-team-dr-teresa-viengkhou",
+  "tested": "/our-team-dr-teresa-viengkhou",
+  "status": 301,
+  "to": "/our-team/dr-teresa-viengkhou/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/our-team/dr-teresa-viengkhou/"
+  ],
+  "kind": "before",
+  "source": "Old team links"
+ },
+ {
+  "old": "/news",
+  "tested": "/news",
+  "status": 301,
+  "to": "/blog/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/blog/"
+  ],
+  "kind": "before",
+  "source": "Old menu"
+ },
+ {
+  "old": "/rss.xml",
+  "tested": "/rss.xml",
+  "status": 301,
+  "to": "/blog/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": null,
+  "kind": "before",
+  "source": "Drupal feed"
+ },
+ {
+  "old": "/portfolio",
+  "tested": "/portfolio",
+  "status": 301,
+  "to": "/services/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/services/"
+  ],
+  "kind": "before",
+  "source": "Client document"
+ },
+ {
+  "old": "/smile-gallery",
+  "tested": "/smile-gallery",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "before",
+  "source": "Client document"
+ },
+ {
+  "old": "/news/history-lyneham-dental-care",
+  "tested": "/news/history-lyneham-dental-care",
+  "status": 301,
+  "to": "/about-us/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/about-us/"
+  ],
+  "kind": "added",
+  "source": "Old blog post (10 Feb 2014)"
+ },
+ {
+  "old": "/news/retired-team-members",
+  "tested": "/news/retired-team-members",
+  "status": 301,
+  "to": "/our-team/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/our-team/"
+  ],
+  "kind": "added",
+  "source": "Old blog post (28 Apr 2023)"
+ },
+ {
+  "old": "/news/your-safety-our-first-priority",
+  "tested": "/news/your-safety-our-first-priority",
+  "status": 301,
+  "to": "/about-us/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/about-us/"
+  ],
+  "kind": "added",
+  "source": "Old blog post (17 Mar 2020)"
+ },
+ {
+  "old": "/news/important-information-lyneham-dental-care",
+  "tested": "/news/important-information-lyneham-dental-care",
+  "status": 301,
+  "to": "/patient-information/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/patient-information/"
+  ],
+  "kind": "added",
+  "source": "Old blog post (2020, undated)"
+ },
+ {
+  "old": "/news/(any other post)",
+  "tested": "/news/some-post",
+  "status": 301,
+  "to": "/blog/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/blog/"
+  ],
+  "kind": "before",
+  "source": "Old blog"
+ },
+ {
+  "old": "/node",
+  "tested": "/node",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "added",
+  "source": "Drupal"
+ },
+ {
+  "old": "/tags/dentist-lyneham-canberra",
+  "tested": "/tags/dentist-lyneham-canberra",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "added",
+  "source": "Old blog tag page"
+ },
+ {
+  "old": "/taxonomy/term/(any)",
+  "tested": "/taxonomy/term/9",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "added",
+  "source": "Drupal taxonomy pages"
+ },
+ {
+  "old": "/user, /user/(any)",
+  "tested": "/user",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "added",
+  "source": "Drupal login"
+ },
+ {
+  "old": "/comment/(any)",
+  "tested": "/comment/5",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "added",
+  "source": "Drupal comments"
+ },
+ {
+  "old": "/search, /search/(any)",
+  "tested": "/search",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": [
+   301,
+   "/"
+  ],
+  "kind": "added",
+  "source": "Drupal search"
+ },
+ {
+  "old": "/sites/default/files/images/max.jpg",
+  "tested": "/sites/default/files/images/max.jpg",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": null,
+  "kind": "added",
+  "source": "Old blog image"
+ },
+ {
+  "old": "/sites/default/files/(any file)",
+  "tested": "/sites/default/files/a/b.pdf",
+  "status": 301,
+  "to": "/",
+  "final_status": 200,
+  "hops": 1,
+  "with_slash": null,
+  "kind": "added",
+  "source": "Old images and files"
+ }
+]

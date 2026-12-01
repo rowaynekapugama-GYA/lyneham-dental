@@ -1,0 +1,174 @@
+{
+  "key": "patient-information",
+  "route": "/patient-information/",
+  "file": "patient-information/index.html",
+  "title": "Patient Information",
+  "group": "Legal and practice information",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"nav-link\" href=\"/patient-information/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Patient Information | Lyneham Dental Care, Canberra",
+    "metaDescription": "Information for new and returning patients at Lyneham Dental Care, Canberra, booking, your first visit, fees and HICAPS health fund claims. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "patient-information/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Information for our patients"
+        },
+        "f4": {
+          "value": "Patient Information"
+        },
+        "f5": {
+          "value": "Information for our <em>patients</em>"
+        },
+        "f6": {
+          "value": "Whether you are visiting for the first time or returning, here is everything you need for a smooth and comfortable experience. And if you would prefer to speak with someone, our team is always happy to help on {{site:phone}}."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/welcome-xray.webp",
+          "alt": "A clinician positioning the digital X-ray unit at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "patient-information/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our commitment to you"
+        },
+        "f2": {
+          "value": "Our aim is a lasting relationship built on trust and respect, and care provided in a safe and comfortable environment. We want you to feel genuinely looked after: the kind of practice you are glad to return to."
+        },
+        "f3": {
+          "value": "Making an appointment"
+        },
+        "f4": {
+          "value": "Simply call us on {{site:phone}}, and our team will discuss your needs and find a time that suits you."
+        },
+        "f5": {
+          "value": "Your first visit"
+        },
+        "f6": {
+          "value": "Your first appointment is as much an opportunity for us to get to know you as it is to attend to your dental care. We kindly ask that you arrive about ten minutes early to complete a brief medical history form, which provides details that may affect your treatment. Anything you share with us is held in the strictest confidence."
+        },
+        "f7": {
+          "value": "Changes and cancellations"
+        },
+        "f8": {
+          "value": "Should you need to change an appointment, we kindly ask for at least 24 hours’ notice, so that we may offer the time to another patient. Appointments cancelled at short notice, or missed without notice, may incur a fee, though a brief phone call is all it takes to avoid this."
+        },
+        "f9": {
+          "value": "Emergency care"
+        },
+        "f10": {
+          "value": "In the event of a dental emergency, please contact us as soon as possible. We will prioritise urgent cases and see you as promptly as we can."
+        },
+        "f11": {
+          "value": "Fees and payment"
+        },
+        "f12": {
+          "value": "Consultation fees are payable in full at the conclusion of your appointment. We accept EFTPOS, Visa, Mastercard, cash and cheque. Further detail is available on our Fees &amp; Payment Options page."
+        },
+        "f13": {
+          "value": "Health fund claims with HICAPS"
+        },
+        "f14": {
+          "value": "We offer instant health fund claims through HICAPS. Your fund’s benefit is applied on the spot, so that you settle only the gap, with no claim forms and no waiting for a refund. Please bring your health fund card to your appointment."
+        },
+        "f15": {
+          "value": "Finding us"
+        },
+        "f16": {
+          "value": "You will find us at the Lyneham Shops on Hall Street, with complimentary parking outside and public transport close by. Our Contact page includes a map and directions."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "patient-information/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "patient-information/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

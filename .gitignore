@@ -4,3 +4,15 @@
 .vercel
 .DS_Store
 node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+# dashboard uploads when there is no Blob store (local testing only)
+/media/
+# written by the build (scripts/render-site.ts) from content/: never edit or commit
+/public/**/index.html
+/public/404.html
+/public/sitemap.xml
+/public/robots.txt
+/public/main.js
+/src/generated/

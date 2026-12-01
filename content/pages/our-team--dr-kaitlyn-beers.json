@@ -1,0 +1,184 @@
+{
+  "key": "our-team--dr-kaitlyn-beers",
+  "route": "/our-team/dr-kaitlyn-beers/",
+  "file": "our-team/dr-kaitlyn-beers/index.html",
+  "title": "Dr Kaitlyn Beers",
+  "group": "Team",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/our-team/dr-kaitlyn-beers/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dr Kaitlyn Beers | Dentist | Lyneham Dental Care, Canberra",
+    "metaDescription": "Meet Dr Kaitlyn Beers at Lyneham Dental Care in Canberra: a gentle, family-focused dentist experienced across general, restorative and cosmetic care.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "our-team--dr-kaitlyn-beers/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Our Team"
+        },
+        "f5": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f6": {
+          "value": "Associate Dentist"
+        },
+        "f7": {
+          "value": "Dr Kaitlyn <em>Beers</em>"
+        },
+        "f8": {
+          "value": "BDS (Adel)"
+        },
+        "f9": {
+          "value": "Associate Dentist"
+        },
+        "f10": {
+          "value": "A Canberran by birth, Dr Kaitlyn Beers grew up in Weston Creek before studying in Adelaide, where she earned her Bachelor of Dental Surgery in 2011. She practised with families in Adelaide and later in Vancouver, Canada, before returning home to join Lyneham Dental Care in early 2017."
+        },
+        "f11": {
+          "value": "Kaitlyn has extensive experience caring for families and individuals, from restorative to cosmetic treatment. She is a strong believer in patient education and shared decision-making, and is known for a gentle, reassuring manner that puts children and nervous patients particularly at ease. Ongoing professional development keeps her care current."
+        },
+        "f12": {
+          "value": "Beyond the practice, Kaitlyn enjoys the outdoors with her husband, daughters and their dog, hiking, camping and cycling, as well as cooking and, more recently, knitting."
+        },
+        "f13": {
+          "value": "Book with our team"
+        },
+        "f14": {
+          "value": "Call {{site:phone}}"
+        },
+        "f15": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers, Associate Dentist at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "our-team--dr-kaitlyn-beers/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Team"
+        },
+        "f2": {
+          "value": "Meet the rest of the <em>team</em>"
+        },
+        "f3": {
+          "href": "/our-team/"
+        },
+        "f4": {
+          "value": "Back to Our Team"
+        },
+        "f5": {
+          "href": "/our-team/dr-patrick-huang/"
+        },
+        "f6": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang"
+        },
+        "f7": {
+          "value": "Dr Patrick Huang"
+        },
+        "f8": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f9": {
+          "value": "Principal Dentist"
+        },
+        "f10": {
+          "value": "View profile"
+        },
+        "f11": {
+          "href": "/our-team/dr-hung-ting-lin/"
+        },
+        "f12": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin"
+        },
+        "f13": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f14": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f15": {
+          "value": "Associate Dentist"
+        },
+        "f16": {
+          "value": "View profile"
+        },
+        "f17": {
+          "href": "/our-team/dr-teresa-viengkhou/"
+        },
+        "f18": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou"
+        },
+        "f19": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f20": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f21": {
+          "value": "Associate Dentist"
+        },
+        "f22": {
+          "value": "View profile"
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "our-team--dr-kaitlyn-beers/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book with our team"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

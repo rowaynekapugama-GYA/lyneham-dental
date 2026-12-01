@@ -1,0 +1,298 @@
+{
+  "key": "services--general--dental-emergencies",
+  "route": "/services/general/dental-emergencies/",
+  "file": "services/general/dental-emergencies/index.html",
+  "title": "Emergency Dentist",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/general/dental-emergencies/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Emergency Dentist | Lyneham Dental Care, Canberra",
+    "metaDescription": "Experiencing dental pain or an injury in Canberra? We prioritise emergency care at Lyneham Dental Care. Please call {{site:phone}} as soon as possible.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--general--dental-emergencies/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/general/"
+        },
+        "f6": {
+          "value": "General"
+        },
+        "f7": {
+          "value": "Emergency dental care"
+        },
+        "f8": {
+          "value": "General"
+        },
+        "f9": {
+          "value": "Emergency dental <em>care</em>"
+        },
+        "f10": {
+          "value": "Dental pain and injuries rarely arrive at a convenient moment, and they can be both distressing and difficult to ignore. Whether you are dealing with sudden pain, a broken or knocked-out tooth, a lost filling or swelling, the sooner we see you, the sooner we can help. We would always encourage you not to wait and hope it settles, getting in touch early often makes for a simpler, more comfortable outcome."
+        },
+        "f11": {
+          "value": "Call us now: {{site:phone}}"
+        },
+        "f12": {
+          "src": "/images/svc-emergencies.webp",
+          "alt": "A dentist treating a young patient in the dental chair"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--general--dental-emergencies/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "When to go to hospital"
+        },
+        "f2": {
+          "value": "If you have facial swelling that is affecting your breathing or swallowing, a serious injury to your face or jaw, or bleeding that will not stop, call 000 or go to your nearest hospital emergency department."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--general--dental-emergencies/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Dental Emergencies"
+        },
+        "f2": {
+          "value": "What counts as a dental emergency"
+        },
+        "f3": {
+          "value": "A dental emergency is any situation causing significant pain, bleeding, swelling or trauma to the teeth or mouth. Common examples include a severe or persistent toothache, a cracked or broken tooth, a tooth that has been knocked out, a lost or dislodged filling or crown, or swelling around a tooth or in the gum. If you are unsure whether your situation is urgent, please call us: we are glad to advise."
+        },
+        "f4": {
+          "value": "How we help"
+        },
+        "f5": {
+          "value": "When you come in, your dentist will assess your symptoms and the affected area, and may take a digital radiograph to understand what is happening beneath the surface. Our first priority is to relieve your pain and make you comfortable, before discussing the most appropriate way forward. Sometimes a single visit settles things; in other cases we will outline a plan for any further treatment needed."
+        },
+        "f6": {
+          "value": "In the meantime"
+        },
+        "f7": {
+          "value": "While you arrange to see us, simple measures can help. For pain, over-the-counter relief used as directed may ease your discomfort. If a tooth has been knocked out, handle it by the crown rather than the root and keep it moist in milk or the person's own saliva, not water. For swelling, a cold compress against the cheek can offer some relief. Above all, contact us as soon as you can so we can see you promptly."
+        },
+        "f8": {
+          "value": "Getting in touch"
+        },
+        "f9": {
+          "value": "If you are in pain or have experienced a dental emergency, please call us as soon as possible on {{site:phone}}. We will do everything we can to see you quickly and put you at ease."
+        },
+        "f10": {
+          "value": "If your emergency occurs outside our opening hours, please leave a message with your contact details and a brief description of the problem, and we will respond as soon as we are able. Knowing what has happened helps us prepare to see you as quickly as possible when we reopen."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--general--dental-emergencies/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Dental Emergencies"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "What should I do if I am in severe tooth pain?"
+        },
+        "f4": {
+          "value": "Call us as soon as you can so we can arrange to see you. In the meantime, over-the-counter pain relief used as directed may help ease your discomfort until your appointment."
+        },
+        "f5": {
+          "value": "My tooth has been knocked out: what should I do?"
+        },
+        "f6": {
+          "value": "Handle the tooth by the crown, not the root, and keep it moist in milk or the person's own saliva, not water. Contact us immediately, as acting quickly gives the best chance of a good outcome."
+        },
+        "f7": {
+          "value": "I have lost a filling or crown: is that an emergency?"
+        },
+        "f8": {
+          "value": "It is worth contacting us promptly, especially if there is pain or a sharp edge. We can advise on the best course and arrange to see you."
+        },
+        "f9": {
+          "value": "How quickly can I be seen for a dental emergency?"
+        },
+        "f10": {
+          "value": "We prioritise urgent cases and will do our best to see you as soon as possible. Please call early in the day where you can, so we can find you a time."
+        },
+        "f11": {
+          "value": "Should I go to hospital or to a dentist for a dental emergency?"
+        },
+        "f12": {
+          "value": "For significant facial swelling, difficulty breathing or swallowing, or a serious injury, seek urgent medical care. For most dental concerns, a dentist is the right place: call us and we will advise."
+        },
+        "f13": {
+          "value": "How can I help prevent dental emergencies?"
+        },
+        "f14": {
+          "value": "Regular check-ups help catch problems early, and a custom mouthguard protects against sporting knocks. Good daily habits also reduce the risk of decay-related emergencies."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--general--dental-emergencies/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--general--dental-emergencies/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More general <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/general/"
+        },
+        "f4": {
+          "value": "All general care"
+        },
+        "f5": {
+          "href": "/services/general/fillings/"
+        },
+        "f6": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "General"
+        },
+        "f8": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f9": {
+          "value": "A filling is often the simplest and most effective way to restore a tooth affected by decay or minor damage."
+        },
+        "f10": {
+          "href": "/services/general/extractions/"
+        },
+        "f11": {
+          "src": "/images/svc-extractions.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "General"
+        },
+        "f13": {
+          "value": "Tooth Extractions"
+        },
+        "f14": {
+          "value": "Wherever it is possible, our preference is always to save a natural tooth rather than remove it."
+        },
+        "f15": {
+          "href": "/services/general/grinding-clenching-tmj/"
+        },
+        "f16": {
+          "src": "/images/svc-bruxism.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "General"
+        },
+        "f18": {
+          "value": "Grinding &amp; Clenching (Bruxism)/TMJ"
+        },
+        "f19": {
+          "value": "Do you wake with a tense or aching jaw, or experience headaches you cannot quite explain?"
+        },
+        "f20": {
+          "href": "/services/general/snoring-mandibular-advancement-splint/"
+        },
+        "f21": {
+          "src": "/images/svc-snoring.webp",
+          "alt": ""
+        },
+        "f22": {
+          "value": "General"
+        },
+        "f23": {
+          "value": "Snoring &amp; Mandibular Advancement Splints"
+        },
+        "f24": {
+          "value": "Snoring can be a sign of sleep apnoea. A custom splint is one treatment option once it has been diagnosed through a sleep study."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "services--general--dental-emergencies/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

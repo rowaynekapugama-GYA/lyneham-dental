@@ -1,0 +1,278 @@
+{
+  "key": "services--restorative--crowns-and-bridges",
+  "route": "/services/restorative/crowns-and-bridges/",
+  "file": "services/restorative/crowns-and-bridges/index.html",
+  "title": "Dental Crowns & Bridges",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"drop-item\" href=\"/services/restorative/crowns-and-bridges/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dental Crowns & Bridges | Lyneham Dental Care, Canberra",
+    "metaDescription": "Crowns and bridges at Lyneham Dental Care, Canberra, to restore damaged or missing teeth and return your smile to full strength. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--restorative--crowns-and-bridges/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "href": "/services/restorative/"
+        },
+        "f6": {
+          "value": "Restorative"
+        },
+        "f7": {
+          "value": "Crowns and bridges"
+        },
+        "f8": {
+          "value": "Restorative"
+        },
+        "f9": {
+          "value": "Crowns and <em>bridges</em>"
+        },
+        "f10": {
+          "value": "When a tooth needs more support than a filling can offer, or a gap has been left by a missing tooth, crowns and bridges are two well-established ways to restore your smile to full strength. Both are designed to look natural and to bring back comfort and function, so that you can eat and speak with confidence again."
+        },
+        "f11": {
+          "value": "Book an appointment"
+        },
+        "f12": {
+          "value": "Call {{site:phone}}"
+        },
+        "f13": {
+          "src": "/images/svc-crowns-bridges.webp",
+          "alt": "Close-up of a smile with ceramic dental restorations",
+          "srcset": "/images/svc-crowns-bridges-800.webp 800w, /images/svc-crowns-bridges-1200.webp 1200w, /images/svc-crowns-bridges.webp 1600w"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--restorative--crowns-and-bridges/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Crowns &amp; Bridges"
+        },
+        "f2": {
+          "value": "Crowns"
+        },
+        "f3": {
+          "value": "A crown is a tooth-shaped cap that covers a damaged or weakened tooth entirely, restoring its strength and refining its appearance. Crowns are often recommended for teeth that are heavily filled, cracked, or have had root canal treatment. We are frequently able to make yours in a single visit using our CEREC system, or work with skilled local technicians where that is the better approach. You can read more on our Single-Visit Crowns page."
+        },
+        "f4": {
+          "value": "Bridges"
+        },
+        "f5": {
+          "value": "A bridge can replace a missing tooth by securing a natural-looking replacement to the teeth on either side of the gap. By filling the space, a bridge helps restore your bite, supports the surrounding teeth, and returns the appearance of your smile. There are different types of bridge, and the right one depends on your individual circumstances."
+        },
+        "f6": {
+          "value": "Which option is right for you?"
+        },
+        "f7": {
+          "value": "Whether a crown, a bridge or another approach is most suitable depends on the condition of the tooth or teeth involved, the health of those around them, and your own preferences. Your dentist will examine your teeth, take any imaging needed, and set out your options clearly, so that you can make an informed decision with confidence. We will only ever recommend what we believe genuinely suits you."
+        },
+        "f8": {
+          "value": "Caring for crowns and bridges"
+        },
+        "f9": {
+          "value": "Crowns and bridges are cared for much like natural teeth, though a bridge requires a little extra attention to clean beneath and around it: we will show you how. Regular brushing, daily flossing and routine check-ups all help your restoration last, and we will keep an eye on it at each visit."
+        },
+        "f10": {
+          "value": "If you are considering treatment, the best starting point is a consultation, during which we can examine your teeth, answer your questions, and explain what each option would involve for you. We are also glad to discuss the likely cost and timeframe, so that you can plan with confidence. Whatever you decide, our aim is to help you reach a choice you feel genuinely comfortable with."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--restorative--crowns-and-bridges/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Crowns &amp; Bridges"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "What is the difference between a crown and a bridge?"
+        },
+        "f4": {
+          "value": "A crown covers and restores a single damaged tooth, while a bridge replaces a missing tooth by anchoring a replacement to the teeth on either side. Your dentist will advise which suits your situation."
+        },
+        "f5": {
+          "value": "How long do crowns and bridges last?"
+        },
+        "f6": {
+          "value": "With good care, both can last many years. Their lifespan depends on factors such as your oral health and habits, and we will monitor them at your regular check-ups."
+        },
+        "f7": {
+          "value": "Is getting a crown or bridge uncomfortable?"
+        },
+        "f8": {
+          "value": "We make sure the area is comfortably numb during treatment. Some mild sensitivity afterwards is normal and usually settles quickly."
+        },
+        "f9": {
+          "value": "How do I clean under a bridge?"
+        },
+        "f10": {
+          "value": "A bridge needs a little extra care to keep the area beneath it clean. We will show you simple techniques and tools to make this easy as part of your daily routine."
+        },
+        "f11": {
+          "value": "Will my crown or bridge look natural?"
+        },
+        "f12": {
+          "value": "Yes, both are designed to match the shade and shape of your surrounding teeth, so the result blends naturally with your smile."
+        },
+        "f13": {
+          "value": "Are there other ways to replace a missing tooth?"
+        },
+        "f14": {
+          "value": "There are several ways to restore a gap, and a bridge is one of them. Your dentist will discuss the options suited to your situation and help you choose."
+        },
+        "f15": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--restorative--crowns-and-bridges/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "To arrange an appointment or ask a question, please call us on {{site:phone}} or visit our <a href=\"/contact/\">Contact page</a>."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "services--restorative--crowns-and-bridges/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Related services"
+        },
+        "f2": {
+          "value": "More restorative <em>care</em>"
+        },
+        "f3": {
+          "href": "/services/restorative/"
+        },
+        "f4": {
+          "value": "All restorative care"
+        },
+        "f5": {
+          "href": "/services/restorative/cerec-one-visit-crowns/"
+        },
+        "f6": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f7": {
+          "value": "Restorative"
+        },
+        "f8": {
+          "value": "CEREC One-Visit Crowns"
+        },
+        "f9": {
+          "value": "A crown is a tailored cap that fits over a damaged or weakened tooth, restoring its strength and appearance and protecting what remains."
+        },
+        "f10": {
+          "href": "/services/restorative/inlays-and-onlays/"
+        },
+        "f11": {
+          "src": "/images/svc-inlays-onlays.webp",
+          "alt": ""
+        },
+        "f12": {
+          "value": "Restorative"
+        },
+        "f13": {
+          "value": "Inlays &amp; Onlays"
+        },
+        "f14": {
+          "value": "Inlays and onlays occupy the middle ground between a filling and a crown."
+        },
+        "f15": {
+          "href": "/services/restorative/implant-restorations/"
+        },
+        "f16": {
+          "src": "/images/svc-implant-restorations.webp",
+          "alt": ""
+        },
+        "f17": {
+          "value": "Restorative"
+        },
+        "f18": {
+          "value": "Implant Restorations"
+        },
+        "f19": {
+          "value": "We restore dental implants with crowns and bridges made to match your smile, so that you can eat and speak with confidence again."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "services--restorative--crowns-and-bridges/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Risks and a second opinion"
+        },
+        "f2": {
+          "value": "Any surgical or invasive procedure carries risks. Before proceeding, you should seek a second opinion from an appropriately qualified health practitioner."
+        },
+        "f3": {
+          "value": "The information on this page is general in nature and is not a substitute for personalised advice from a registered dental practitioner."
+        }
+      }
+    }
+  ]
+}

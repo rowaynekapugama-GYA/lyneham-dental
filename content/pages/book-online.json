@@ -1,0 +1,71 @@
+{
+  "key": "book-online",
+  "route": "/book-online/",
+  "file": "book-online/index.html",
+  "title": "Book Online",
+  "group": "Main pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "<link rel=\"preconnect\" href=\"https://bookings.zavy360.com\">\n",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Book Online | Lyneham Dental Care, Lyneham, Canberra",
+    "metaDescription": "Book your next appointment at Lyneham Dental Care online, any time. Prefer to talk to us? Call {{site:phone}}, {{site:hoursSummary}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {
+    "lead": "</main></main>\n"
+  },
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "book-online/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Book Online"
+        },
+        "f4": {
+          "value": "Book Online"
+        },
+        "f5": {
+          "value": "Book your <em>appointment</em>"
+        },
+        "f6": {
+          "value": "Choose a reason for your visit and a time that suits you. If you would rather speak with our team, call us on {{site:phone}}, {{site:hoursSummary}}."
+        },
+        "f7": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "book-online/s2",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Having trouble? <a href=\"{{site:bookingUrl}}\" target=\"_blank\" rel=\"noopener\" data-zavy-link>Open the booking page <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5\"/></svg></a>"
+        }
+      }
+    }
+  ]
+}

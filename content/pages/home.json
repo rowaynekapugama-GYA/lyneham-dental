@@ -1,0 +1,439 @@
+{
+  "key": "home",
+  "route": "/",
+  "file": "index.html",
+  "title": "Home",
+  "group": "Main pages",
+  "bodyTag": "<body data-hero=\"a\" class=\"page-home\">",
+  "navCurrent": "<a class=\"nav-link\" href=\"/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": false,
+    "breadcrumb": false
+  },
+  "seo": {
+    "metaTitle": "Lyneham Dental Care | Trusted Dentists in Lyneham, Canberra",
+    "metaDescription": "Considered, gentle dental care in the heart of Lyneham. An independent, family-owned practice caring for Canberra for over thirty years. New patients welcome.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {
+    "mid": "\n<div class=\"mobile-bar\" aria-label=\"Quick actions\"><a class=\"btn btn-ghost\" href=\"tel:{{site:phoneTel}}\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z\"/></svg>Call</a><a class=\"btn btn-primary\" data-book href=\"/book-online/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 3v4M16 3v4M3.5 10.5h17\"/></svg>Book</a></div>\n"
+  },
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "home/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/hero-a.webp",
+          "alt": "Two smiling adults and a young girl relaxing together on a couch at home"
+        },
+        "f2": {
+          "value": "Dentist Lyneham, Canberra"
+        },
+        "f3": {
+          "value": "Everyday dentistry, done really <em>well</em>"
+        },
+        "f4": {
+          "value": "For more than thirty years, Lyneham Dental Care has cared for Canberra patients with a steady hand and a gentle approach. We are an independent, family-owned practice built on something simple but increasingly rare: the time to listen, and advice you can trust."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "home/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We offer the full range of everyday dental care, considered and tailored to you:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/preventative/"
+        },
+        "f7": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Preventative"
+        },
+        "f10": {
+          "value": "Examinations, professional cleans, and care for children, to keep your smile healthy for the long term."
+        },
+        "f11": {
+          "href": "/services/general/"
+        },
+        "f12": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "General"
+        },
+        "f15": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding, clenching and related concerns."
+        },
+        "f16": {
+          "href": "/services/cosmetic/"
+        },
+        "f17": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "Cosmetic"
+        },
+        "f20": {
+          "value": "Teeth whitening, veneers and clear aligners, to refine the appearance of your smile."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "home/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/welcome-xray.webp",
+          "alt": "A clinician positioning the digital X-ray unit for a patient at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Precision"
+        },
+        "f3": {
+          "value": "Dental microscopes"
+        },
+        "f4": {
+          "value": "Imaging"
+        },
+        "f5": {
+          "value": "Low-dose digital radiography"
+        },
+        "f6": {
+          "value": "Technology"
+        },
+        "f7": {
+          "value": "Single-visit ceramic and zirconia restorations"
+        },
+        "f8": {
+          "value": "Payments"
+        },
+        "f9": {
+          "value": "HICAPS on-the-spot claims"
+        },
+        "f10": {
+          "value": "Convenience"
+        },
+        "f11": {
+          "value": "Free parking at the Lyneham Shops"
+        },
+        "f12": {
+          "value": "Welcome"
+        },
+        "f13": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f14": {
+          "value": "There is a difference between being treated and being cared for. It is a difference our patients notice from their first visit, in the way we take the time to understand your concerns, explain your options clearly, and let you decide on your care without pressure."
+        },
+        "f15": {
+          "value": "Since 1993, this practice has remained proudly independent and family owned. That means you are known here, not processed. It means continuity of care, familiar faces, and a team that takes genuine pride in looking after the people who walk through our door."
+        },
+        "f16": {
+          "value": "We pair that personal attention with thoughtful dentistry using modern technology, including dental microscopes for precision, a Gemini diode soft tissue laser, and single-visit ceramic and zirconia restorations, so that excellent care never comes at the expense of comfort."
+        },
+        "f17": {
+          "href": "/about-us/"
+        },
+        "f18": {
+          "value": "About us"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "home/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Approach"
+        },
+        "f2": {
+          "value": "Why patients choose <em>us</em>"
+        },
+        "f3": {
+          "value": "Independent and family owned, with care that stays consistent over the years."
+        },
+        "f4": {
+          "value": "Experienced dentists committed to ongoing education."
+        },
+        "f5": {
+          "value": "Modern technology, applied with a gentle and unhurried approach."
+        },
+        "f6": {
+          "value": "On-the-spot health fund claims through HICAPS, simply settle the gap."
+        },
+        "f7": {
+          "value": "Complimentary parking at the Lyneham Shops, with public transport close by."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "home/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "home/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Dentists"
+        },
+        "f2": {
+          "value": "Meet our <em>team</em>"
+        },
+        "f3": {
+          "value": "Behind every appointment is a team that cares for this community as its own. Our dentists, Dr Patrick Huang, Dr Kaitlyn Beers, Dr Hung-Ting Lin and Dr Teresa Viengkhou, would be glad to welcome you."
+        },
+        "f4": {
+          "href": "/our-team/dr-patrick-huang/"
+        },
+        "f5": {
+          "src": "/images/team-dr-patrick-huang.webp",
+          "alt": "Dr Patrick Huang"
+        },
+        "f6": {
+          "value": "Dr Patrick Huang"
+        },
+        "f7": {
+          "value": "BSc (SFU), BDent (SYD)"
+        },
+        "f8": {
+          "value": "Principal Dentist"
+        },
+        "f9": {
+          "value": "View profile"
+        },
+        "f10": {
+          "href": "/our-team/dr-kaitlyn-beers/"
+        },
+        "f11": {
+          "src": "/images/team-dr-kaitlyn-beers.webp",
+          "alt": "Dr Kaitlyn Beers"
+        },
+        "f12": {
+          "value": "Dr Kaitlyn Beers"
+        },
+        "f13": {
+          "value": "BDS (Adel)"
+        },
+        "f14": {
+          "value": "Associate Dentist"
+        },
+        "f15": {
+          "value": "View profile"
+        },
+        "f16": {
+          "href": "/our-team/dr-hung-ting-lin/"
+        },
+        "f17": {
+          "src": "/images/team-dr-hung-ting-lin.webp",
+          "alt": "Dr Hung-Ting Lin"
+        },
+        "f18": {
+          "value": "Dr Hung-Ting Lin"
+        },
+        "f19": {
+          "value": "BPharm (USYD), DMD (USYD)"
+        },
+        "f20": {
+          "value": "Associate Dentist"
+        },
+        "f21": {
+          "value": "View profile"
+        },
+        "f22": {
+          "href": "/our-team/dr-teresa-viengkhou/"
+        },
+        "f23": {
+          "src": "/images/team-dr-teresa-viengkhou.webp",
+          "alt": "Dr Teresa Viengkhou"
+        },
+        "f24": {
+          "value": "Dr Teresa Viengkhou"
+        },
+        "f25": {
+          "value": "BSc (MON), DMD (USYD)"
+        },
+        "f26": {
+          "value": "Associate Dentist"
+        },
+        "f27": {
+          "value": "View profile"
+        },
+        "f28": {
+          "href": "/our-team/"
+        },
+        "f29": {
+          "value": "Meet the team"
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "home/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "New Patients"
+        },
+        "f3": {
+          "value": "A warm welcome <em>awaits</em>"
+        },
+        "f4": {
+          "value": "New patients and Veterans’ Affairs patients are always welcome at Lyneham Dental Care. We would be delighted to care for your smile."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s8",
+      "template": "home/s8",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Visit Lyneham Dental Care"
+        },
+        "f3": {
+          "value": "Ample free parking at the Lyneham Shops car park."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Phone"
+        },
+        "f6": {
+          "value": "Opening hours"
+        },
+        "f7": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f8": {
+          "value": "Email"
+        },
+        "f9": {
+          "value": "Book an appointment"
+        },
+        "f10": {
+          "value": "Call {{site:phone}}"
+        },
+        "f11": {
+          "value": "Get directions"
+        },
+        "f12": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    }
+  ]
+}

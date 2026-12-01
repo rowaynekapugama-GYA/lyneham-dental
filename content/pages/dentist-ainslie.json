@@ -1,0 +1,307 @@
+{
+  "key": "dentist-ainslie",
+  "route": "/dentist-ainslie/",
+  "file": "dentist-ainslie/index.html",
+  "title": "Dentist Near Ainslie",
+  "group": "Suburb pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dentist Near Ainslie | Lyneham Dental Care, Canberra",
+    "metaDescription": "A gentle family dentist a short drive from Ainslie. Lyneham Dental Care welcomes new patients, with complimentary parking and HICAPS claims. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "dentist-ainslie/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Gentle dental care for Ainslie"
+        },
+        "f4": {
+          "value": "Dentist near Ainslie"
+        },
+        "f5": {
+          "value": "Gentle dental care for <em>Ainslie</em>"
+        },
+        "f6": {
+          "value": "A short distance to the west of Ainslie, at the Lyneham Shops, Lyneham Dental Care has cared for inner-north families, across generations, in some cases, with a steady hand and a gentle approach for more than thirty years. We are an independent, family-owned practice, built on the time to listen and advice you can trust."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/hero-a.webp",
+          "alt": "Two smiling adults and a young girl relaxing together at home"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "dentist-ainslie/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f3": {
+          "value": "We are the kind of practice you are glad to return to: independent, family owned, and genuinely attentive. Our dentists take the time to listen, explain your options clearly, and put even nervous and younger patients at ease."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "dentist-ainslie/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We provide the full range of everyday dental care for the whole family:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/preventative/"
+        },
+        "f7": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Preventative"
+        },
+        "f10": {
+          "value": "Examinations, professional cleans, children’s dentistry, sealants and mouthguards."
+        },
+        "f11": {
+          "href": "/services/general/"
+        },
+        "f12": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "General"
+        },
+        "f15": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding and snoring."
+        },
+        "f16": {
+          "href": "/services/cosmetic/"
+        },
+        "f17": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "Cosmetic"
+        },
+        "f20": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "dentist-ainslie/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Ainslie"
+        },
+        "f2": {
+          "value": "Convenient for <em>Ainslie</em>"
+        },
+        "f3": {
+          "value": "A short drive west from Ainslie’s leafy streets."
+        },
+        "f4": {
+          "value": "Caring, gentle treatment for children and the whole family."
+        },
+        "f5": {
+          "value": "Bulk billing for eligible children under the Child Dental Benefits Schedule."
+        },
+        "f6": {
+          "value": "Complimentary parking directly outside, with public transport close by."
+        },
+        "f7": {
+          "value": "An independent and family-owned practice."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "dentist-ainslie/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Finding us from <em>Ainslie</em>"
+        },
+        "f3": {
+          "value": "We are at {{site:street}}, at the Lyneham Shops, a short drive west of Ainslie through the inner north. There is complimentary parking directly outside, which makes family visits with children that much easier."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Opening hours"
+        },
+        "f6": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "value": "Get directions"
+        },
+        "f10": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "dentist-ainslie/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Ainslie"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How far is the practice from Ainslie?"
+        },
+        "f4": {
+          "value": "A short drive to the west, to the Lyneham Shops: an easy trip with children in tow."
+        },
+        "f5": {
+          "value": "Do you treat children, and do you bulk bill?"
+        },
+        "f6": {
+          "value": "Yes, we care for patients of all ages, and bulk bill for eligible children under the Child Dental Benefits Schedule."
+        },
+        "f7": {
+          "value": "Is parking easy when visiting with family?"
+        },
+        "f8": {
+          "value": "Yes, there is complimentary parking directly outside, which makes family visits straightforward."
+        },
+        "f9": {
+          "value": "Are you accepting new patients from Ainslie?"
+        },
+        "f10": {
+          "value": "We are, and new patients and Department of Veterans’ Affairs (DVA) patients are always welcome."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "dentist-ainslie/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome to Ainslie <em>families</em>"
+        },
+        "f4": {
+          "value": "From a child’s first visit to care for the whole household, we would be delighted to look after your family."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}

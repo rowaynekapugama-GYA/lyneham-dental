@@ -1,0 +1,218 @@
+{
+  "key": "services--general",
+  "route": "/services/general/",
+  "file": "services/general/index.html",
+  "title": "General Dentistry",
+  "group": "Treatments and services",
+  "bodyTag": "<body>",
+  "navCurrent": "<a class=\"mega-head\" href=\"/services/general/\"",
+  "headExtra": "",
+  "schema": {
+    "dentist": false,
+    "faq": false,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "General Dentistry | Lyneham Dental Care, Canberra",
+    "metaDescription": "Everyday general dentistry in Lyneham, Canberra: fillings, extractions, emergency care, and treatment for grinding, clenching and snoring. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "services--general/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "href": "/services/"
+        },
+        "f4": {
+          "value": "Services"
+        },
+        "f5": {
+          "value": "General"
+        },
+        "f6": {
+          "value": "Services"
+        },
+        "f7": {
+          "value": "General <em>dentistry</em>"
+        },
+        "f8": {
+          "value": "General dentistry is the everyday care that keeps your mouth healthy and comfortable, and addresses concerns as they arise. Whenever possible, our aim is always to preserve and restore your natural teeth."
+        },
+        "f9": {
+          "value": "Book an appointment"
+        },
+        "f10": {
+          "value": "Call {{site:phone}}"
+        },
+        "f11": {
+          "src": "/images/welcome-xray.webp",
+          "alt": "A clinician positioning the digital X-ray unit at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "services--general/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "General"
+        },
+        "f2": {
+          "value": "In this <em>category</em>"
+        },
+        "f3": {
+          "href": "/services/general/fillings/"
+        },
+        "f4": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f5": {
+          "value": "General"
+        },
+        "f6": {
+          "value": "Tooth-Coloured Fillings"
+        },
+        "f7": {
+          "value": "A filling is often the simplest and most effective way to restore a tooth affected by decay or minor damage."
+        },
+        "f8": {
+          "href": "/services/general/extractions/"
+        },
+        "f9": {
+          "src": "/images/svc-extractions.webp",
+          "alt": ""
+        },
+        "f10": {
+          "value": "General"
+        },
+        "f11": {
+          "value": "Tooth Extractions"
+        },
+        "f12": {
+          "value": "Wherever it is possible, our preference is always to save a natural tooth rather than remove it."
+        },
+        "f13": {
+          "href": "/services/general/dental-emergencies/"
+        },
+        "f14": {
+          "src": "/images/svc-emergencies.webp",
+          "alt": ""
+        },
+        "f15": {
+          "value": "General"
+        },
+        "f16": {
+          "value": "Emergency Dental Care"
+        },
+        "f17": {
+          "value": "Dental pain and injuries rarely arrive at a convenient moment, and they can be both distressing and difficult to ignore."
+        },
+        "f18": {
+          "href": "/services/general/grinding-clenching-tmj/"
+        },
+        "f19": {
+          "src": "/images/svc-bruxism.webp",
+          "alt": ""
+        },
+        "f20": {
+          "value": "General"
+        },
+        "f21": {
+          "value": "Teeth Grinding, Clenching and Jaw Concerns"
+        },
+        "f22": {
+          "value": "Do you wake with a tense or aching jaw, or experience headaches you cannot quite explain?"
+        },
+        "f23": {
+          "href": "/services/general/snoring-mandibular-advancement-splint/"
+        },
+        "f24": {
+          "src": "/images/svc-snoring.webp",
+          "alt": ""
+        },
+        "f25": {
+          "value": "General"
+        },
+        "f26": {
+          "value": "Snoring and Mandibular Advancement Splints"
+        },
+        "f27": {
+          "value": "Snoring can be a sign of sleep apnoea. A custom splint is one treatment option once it has been diagnosed through a sleep study."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "services--general/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "If something is troubling you, we would encourage you not to wait. Please get in touch."
+        },
+        "f4": {
+          "value": "Book an appointment"
+        },
+        "f5": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "services--general/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Considered, gentle dental care in the heart of Lyneham, trusted by Canberra for over thirty years."
+        },
+        "f2": {
+          "value": "30+"
+        },
+        "f3": {
+          "value": "Years caring for the Canberra community"
+        },
+        "f4": {
+          "value": "4"
+        },
+        "f5": {
+          "value": "Dentists on our team"
+        },
+        "f6": {
+          "value": "5"
+        },
+        "f7": {
+          "value": "Days a week, {{site:hoursTimes}}"
+        }
+      }
+    }
+  ]
+}

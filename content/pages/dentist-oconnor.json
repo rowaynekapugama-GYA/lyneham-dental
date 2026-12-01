@@ -1,0 +1,307 @@
+{
+  "key": "dentist-oconnor",
+  "route": "/dentist-oconnor/",
+  "file": "dentist-oconnor/index.html",
+  "title": "Dentist Near O’Connor",
+  "group": "Suburb pages",
+  "bodyTag": "<body>",
+  "navCurrent": "",
+  "headExtra": "",
+  "schema": {
+    "dentist": true,
+    "faq": true,
+    "breadcrumb": true
+  },
+  "seo": {
+    "metaTitle": "Dentist Near O’Connor | Lyneham Dental Care, Canberra",
+    "metaDescription": "A trusted dentist beside O’Connor. Lyneham Dental Care offers gentle dental care with complimentary parking. New patients welcome. Call {{site:phone}}.",
+    "ogImage": "",
+    "canonical": "",
+    "robots": "",
+    "noindex": false
+  },
+  "lastmod": "2026-11-24",
+  "mainTail": "\n",
+  "postOverrides": {},
+  "tail": "",
+  "sections": [
+    {
+      "sectionId": "s1",
+      "template": "dentist-oconnor/s1",
+      "before": "\n",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "href": "/"
+        },
+        "f2": {
+          "value": "Home"
+        },
+        "f3": {
+          "value": "Trusted dental care for O’Connor"
+        },
+        "f4": {
+          "value": "Dentist near O'Connor"
+        },
+        "f5": {
+          "value": "Trusted dental care for <em>O’Connor</em>"
+        },
+        "f6": {
+          "value": "Lyneham Dental Care sits just to the east of O’Connor, at the Lyneham Shops, where we have cared for Canberra families with a steady hand and a gentle approach for more than thirty years. We are an independent, family-owned practice, built on the time to listen and advice you can trust."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "src": "/images/cerec-unit.webp",
+          "alt": "A dentist designing a restoration at the CEREC unit at Lyneham Dental Care"
+        }
+      }
+    },
+    {
+      "sectionId": "s2",
+      "template": "dentist-oconnor/s2",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Care that feels <em>personal</em>"
+        },
+        "f3": {
+          "value": "As an independent, family-owned practice, we offer the kind of attentive, unhurried care that is increasingly rare. Here, you are known, not processed. Our dentists listen first, explain your options clearly, and help you make confident decisions at your own pace."
+        }
+      }
+    },
+    {
+      "sectionId": "s3",
+      "template": "dentist-oconnor/s3",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Our Services"
+        },
+        "f2": {
+          "value": "Our dental <em>services</em>"
+        },
+        "f3": {
+          "value": "We provide the full range of everyday dental care, considered and tailored to you:"
+        },
+        "f4": {
+          "href": "/services/"
+        },
+        "f5": {
+          "value": "View all services"
+        },
+        "f6": {
+          "href": "/services/preventative/"
+        },
+        "f7": {
+          "src": "/images/svc-preventative.webp",
+          "alt": ""
+        },
+        "f8": {
+          "value": "Services"
+        },
+        "f9": {
+          "value": "Preventative"
+        },
+        "f10": {
+          "value": "Examinations, professional cleans and children’s dentistry."
+        },
+        "f11": {
+          "href": "/services/general/"
+        },
+        "f12": {
+          "src": "/images/svc-fillings.webp",
+          "alt": ""
+        },
+        "f13": {
+          "value": "Services"
+        },
+        "f14": {
+          "value": "General"
+        },
+        "f15": {
+          "value": "Fillings, extractions, emergency care, and treatment for grinding and snoring."
+        },
+        "f16": {
+          "href": "/services/cosmetic/"
+        },
+        "f17": {
+          "src": "/images/svc-cosmetic.webp",
+          "alt": ""
+        },
+        "f18": {
+          "value": "Services"
+        },
+        "f19": {
+          "value": "Cosmetic"
+        },
+        "f20": {
+          "value": "Teeth whitening, porcelain veneers and clear aligners."
+        },
+        "f21": {
+          "href": "/services/restorative/"
+        },
+        "f22": {
+          "src": "/images/svc-cerec.webp",
+          "alt": ""
+        },
+        "f23": {
+          "value": "Services"
+        },
+        "f24": {
+          "value": "Restorative"
+        },
+        "f25": {
+          "value": "Single-visit crowns, crowns and bridges, implant restorations, inlays and onlays, and root canal treatment."
+        },
+        "f26": {
+          "value": "Every recommendation begins with a proper examination and an honest conversation about what genuinely suits you."
+        }
+      }
+    },
+    {
+      "sectionId": "s4",
+      "template": "dentist-oconnor/s4",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "O'Connor"
+        },
+        "f2": {
+          "value": "Convenient for <em>O’Connor</em>"
+        },
+        "f3": {
+          "value": "A short distance from O’Connor’s streets, shops and the ANU."
+        },
+        "f4": {
+          "value": "Complimentary parking directly outside, with public transport close by."
+        },
+        "f5": {
+          "value": "An independent and family-owned practice."
+        },
+        "f6": {
+          "value": "Thoughtful, modern dentistry, applied with a gentle and unhurried approach."
+        },
+        "f7": {
+          "value": "On-the-spot health fund claims through HICAPS."
+        }
+      }
+    },
+    {
+      "sectionId": "s5",
+      "template": "dentist-oconnor/s5",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "Find Us"
+        },
+        "f2": {
+          "value": "Finding us from <em>O’Connor</em>"
+        },
+        "f3": {
+          "value": "We are at {{site:street}}, at the Lyneham Shops, a short distance east of O’Connor. The Sullivans Creek path and quiet local streets connect the two suburbs, and there is complimentary parking directly outside when you arrive."
+        },
+        "f4": {
+          "value": "Address"
+        },
+        "f5": {
+          "value": "Opening hours"
+        },
+        "f6": {
+          "value": "{{site:hoursSummary}}. Closed public holidays."
+        },
+        "f7": {
+          "value": "Book an appointment"
+        },
+        "f8": {
+          "value": "Call {{site:phone}}"
+        },
+        "f9": {
+          "value": "Get directions"
+        },
+        "f10": {
+          "value": "Map of {{site:street}}, Lyneham loads here when online."
+        }
+      }
+    },
+    {
+      "sectionId": "s6",
+      "template": "dentist-oconnor/s6",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "value": "O'Connor"
+        },
+        "f2": {
+          "value": "Frequently asked <em>questions</em>"
+        },
+        "f3": {
+          "value": "How close are you to O’Connor?"
+        },
+        "f4": {
+          "value": "Very close: we are just to the east, at the Lyneham Shops, a short trip by car, bus or bike."
+        },
+        "f5": {
+          "value": "Do you see children and families?"
+        },
+        "f6": {
+          "value": "We do: we care for patients of every age, and bulk bill for eligible children under the Child Dental Benefits Schedule."
+        },
+        "f7": {
+          "value": "Is parking easy at the practice?"
+        },
+        "f8": {
+          "value": "Yes, there is complimentary parking directly outside at the Lyneham Shops."
+        },
+        "f9": {
+          "value": "Are you taking on new patients?"
+        },
+        "f10": {
+          "value": "We are, and new patients and Department of Veterans’ Affairs (DVA) patients are always welcome."
+        },
+        "f11": {
+          "value": "Still have a question? Call our team on <a href=\"tel:{{site:phoneTel}}\">{{site:phone}}</a>."
+        }
+      }
+    },
+    {
+      "sectionId": "s7",
+      "template": "dentist-oconnor/s7",
+      "before": "",
+      "hidden": false,
+      "fields": {
+        "f1": {
+          "src": "/images/practice-waiting-room.webp",
+          "alt": "The waiting room at Lyneham Dental Care"
+        },
+        "f2": {
+          "value": "Book a visit"
+        },
+        "f3": {
+          "value": "A warm welcome to O’Connor <em>patients</em>"
+        },
+        "f4": {
+          "value": "We would be glad to welcome you and your family, whether you are visiting for the first time or seeking a new local practice."
+        },
+        "f5": {
+          "value": "Book an appointment"
+        },
+        "f6": {
+          "value": "Call {{site:phone}}"
+        }
+      }
+    }
+  ]
+}
