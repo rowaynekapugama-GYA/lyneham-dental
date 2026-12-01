@@ -1,5 +1,50 @@
 # Changelog
 
+## v1.8.0 (1 December 2026): launch readiness
+
+Built from main at ccd07bc (v1.7.3).
+
+Commit message: "launch: SEO, redirects, schema, sitemap, headers and go-live runbook"
+
+### Launch blocker fixed
+- **Old Drupal redirects.** Vercel applies `trailingSlash: true` before the redirects in `vercel.json`, and matches redirect sources strictly. So `/service/extractions` went to `/service/extractions/` with a 308 and then hit a 404, and the same for every old address except `/rss.xml`. Checked against Vercel's own route compiler (`@vercel/routing-utils` 6.6.1). Now `trailingSlash` is removed, every old-site redirect matches with or without a slash (`{/}?`) and lands in one 301, and a last rule adds the trailing slash to any other page address in one 308. `/api/` and `/.well-known/` are left alone.
+- **Redirects added for old addresses:** the four old news posts (to `/about-us/`, `/our-team/`, `/about-us/`, `/patient-information/`), `/node`, `/tags/...`, `/taxonomy/...`, `/user` and `/user/...`, `/comment/...`, `/search` and `/search/...`, and `/sites/default/files/...` (old images). Map and counts in `docs/SEO-HANDOVER.md`.
+
+### SEO
+- Titles (and `og:title`):
+  - About: "About Us | Lyneham Dental Care, Canberra" (40) to "About Lyneham Dental Care | Family-Owned Practice, Canberra" (59)
+  - Privacy: "Privacy Policy | Lyneham Dental Care" (36) to "Privacy Policy and Health Records | Lyneham Dental Care" (55)
+  - Teeth Grinding: "Teeth Grinding, Clenching & Jaw Pain | Lyneham Dental Care, Canberra" (68) to "Teeth Grinding, Clenching & Jaw Pain | Lyneham Dental Care" (58)
+  - Snoring: "Snoring Appliances (Mandibular Advancement Splints) | Lyneham Dental Care" (73) to "Snoring Appliances (MAS) | Lyneham Dental Care, Canberra" (56)
+- Meta descriptions (and `og:description`):
+  - Dickson (169 to 162): "offers gentle dental care a short distance away" to "offers gentle care a short distance away"
+  - Veneers (175 to 163): "A considered, consultation-led approach." to "A consultation-led approach."
+- Every page: Open Graph image is now `images/og-lyneham-dental-care.jpg` (1200 x 630 JPEG cut from the homepage hero photo, with width and height tags) instead of the 1420 x 880 WebP, and `twitter:card` `summary_large_image` is added.
+- BreadcrumbList schema on all 40 inner pages, built from the visible breadcrumbs.
+- Suburb pages (six): the FAQ schema said "Veterans' Affairs (DVA)" where the page says "Department of Veterans' Affairs (DVA)". The schema now matches the page word for word.
+- `/blog/` has no articles: it is now `noindex, follow` and out of the sitemap. The menu and footer links stay.
+- `sitemap.xml`: 40 addresses, `lastmod` from each page's real last change (24 November 2026 for most, 1 December 2026 for the seven pages whose title, description or wording changed).
+- `robots.txt`: `Disallow: /api/` added.
+- Heading order: the info-card titles above the first section heading on 17 treatment pages, Fees and Patient Information (and the "When to go to hospital" box on Dental Emergencies) are now `h2` instead of `h3`, so no page jumps from H1 to H3. They look exactly as before.
+
+### Compliance
+- Extractions (page and FAQ schema): "Referring you in these cases ensures you receive the most appropriate, expert care." to "Referring you in these cases ensures you receive the most appropriate care." ("expert" is not allowed.)
+
+### Accessibility
+- Footer text contrast: the footer text, links and copyright line go from 50 to 72 per cent white to 80 per cent white on the blue, which passes 4.5:1. Hover stays white.
+- The "Still have a question? Call our team on 02 6249 1785" link under each FAQ is underlined, so it stands out from the sentence.
+
+### Security and tracking
+- Headers: `Strict-Transport-Security` (two years, no `includeSubDomains`) and a `Content-Security-Policy` that allows Google Fonts, the Maps embed, Zavy, GTM and GA4, the Meta Pixel and Vercel's preview toolbar. Every page tested with it: no violations.
+- `main.js`: `GTM_ID` slot in the `SITE` settings. Empty means off. The out-of-date Zavy comment there is replaced.
+
+### Docs
+- `docs/GO-LIVE.md` rewritten as the launch runbook, `docs/check-golive.sh` gains `pre` and `live` modes (every old address checked for one hop), new `docs/SEO-HANDOVER.md`, README updated (configuration, facts check, client dashboard).
+
+### Not changed
+- Team order, hours, phone, address, fees, the accreditation removal, the thirty years wording, the Zavy booking and the privacy policy wording (no typos found).
+- Pixel check against v1.7.3 at 390 and 1440 px on all 42 pages: the only visual changes are the footer text (every page) and the underlined FAQ phone link (23 pages).
+
 ## v1.7.3 (24 November 2026): CCTV line in the privacy policy
 
 Built from main at d359010 (v1.7.2).

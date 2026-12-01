@@ -5,10 +5,11 @@
    dashboard; here they are one object so every page reads the same values.
    --------------------------------------------------------------------------- */
 var SITE = {
-  // Zavy online booking goes live in about 3 weeks. Until then every
-  // "Book an appointment" button points to the contact page booking slot.
-  // Replace with the Zavy link Rowayne supplies. Do not guess it.
+  // Every "Book an appointment" button goes to /book-online/, which embeds Zavy.
   BOOKING_URL: '/book-online/',
+  // Google Tag Manager container ID, for example 'GTM-ABC1234'. Empty means off:
+  // no tag loads. Fill it in, push, and GTM loads on every page.
+  GTM_ID: '',
   PHONE: '02 6249 1785',
   TEL: 'tel:0262491785',
   // Smile Gallery is designed but switched off until there are consented cases.
@@ -20,6 +21,16 @@ var SITE = {
   var doc = document.documentElement;
   doc.classList.remove('no-js');
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Google Tag Manager: loads only when SITE.GTM_ID holds a container ID */
+  if (/^GTM-[A-Z0-9]+$/.test(SITE.GTM_ID)) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var gtm = document.createElement('script');
+    gtm.async = true;
+    gtm.src = 'https://www.googletagmanager.com/gtm.js?id=' + SITE.GTM_ID;
+    document.head.appendChild(gtm);
+  }
 
   /* Booking links: one setting feeds every button */
   document.querySelectorAll('[data-book]').forEach(function (a) { a.setAttribute('href', SITE.BOOKING_URL); });

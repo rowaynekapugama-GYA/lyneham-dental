@@ -1,119 +1,153 @@
 {
-  "trailingSlash": true,
   "redirects": [
     {
-      "source": "/service/preventative-care",
+      "source": "/service/preventative-care{/}?",
       "destination": "/services/preventative/check-up-and-clean/",
       "statusCode": 301
     },
     {
-      "source": "/service/childrens-dentistry",
+      "source": "/service/childrens-dentistry{/}?",
       "destination": "/services/preventative/childrens-dentistry/",
       "statusCode": 301
     },
     {
-      "source": "/service/cosmetic-enhancements",
+      "source": "/service/cosmetic-enhancements{/}?",
       "destination": "/services/cosmetic/",
       "statusCode": 301
     },
     {
-      "source": "/service/tooth-reconstruction-cerec-one-visit-dentistry",
+      "source": "/service/tooth-reconstruction-cerec-one-visit-dentistry{/}?",
       "destination": "/services/restorative/cerec-one-visit-crowns/",
       "statusCode": 301
     },
     {
-      "source": "/service/root-canal-treatment",
+      "source": "/service/root-canal-treatment{/}?",
       "destination": "/services/restorative/root-canal-treatment/",
       "statusCode": 301
     },
     {
-      "source": "/service/grinding-and-temporomandibular-joint-dysfunction",
+      "source": "/service/grinding-and-temporomandibular-joint-dysfunction{/}?",
       "destination": "/services/general/grinding-clenching-tmj/",
       "statusCode": 301
     },
     {
-      "source": "/service/extractions",
+      "source": "/service/extractions{/}?",
       "destination": "/services/general/extractions/",
       "statusCode": 301
     },
     {
-      "source": "/service/emergency-dentist-our-canberra-patients",
+      "source": "/service/emergency-dentist-our-canberra-patients{/}?",
       "destination": "/services/general/dental-emergencies/",
       "statusCode": 301
     },
     {
-      "source": "/our-team-dr-patrick-huang",
+      "source": "/our-team-dr-patrick-huang{/}?",
       "destination": "/our-team/dr-patrick-huang/",
       "statusCode": 301
     },
     {
-      "source": "/our-team-dr-hung-ting-lin",
+      "source": "/our-team-dr-hung-ting-lin{/}?",
       "destination": "/our-team/dr-hung-ting-lin/",
       "statusCode": 301
     },
     {
-      "source": "/our-team-dr-kaitlyn-beers",
+      "source": "/our-team-dr-kaitlyn-beers{/}?",
       "destination": "/our-team/dr-kaitlyn-beers/",
       "statusCode": 301
     },
     {
-      "source": "/our-team-dr-teresa-viengkhou",
+      "source": "/our-team-dr-teresa-viengkhou{/}?",
       "destination": "/our-team/dr-teresa-viengkhou/",
       "statusCode": 301
     },
     {
-      "source": "/implant-restorations",
+      "source": "/implant-restorations{/}?",
       "destination": "/services/restorative/implant-restorations/",
       "statusCode": 301
     },
     {
-      "source": "/clear-aligners",
+      "source": "/clear-aligners{/}?",
       "destination": "/services/cosmetic/clear-aligners/",
       "statusCode": 301
     },
     {
-      "source": "/node/64",
+      "source": "/node/64{/}?",
       "destination": "/services/preventative/check-up-and-clean/",
       "statusCode": 301
     },
     {
-      "source": "/node/68",
+      "source": "/node/68{/}?",
       "destination": "/services/preventative/childrens-dentistry/",
       "statusCode": 301
     },
     {
-      "source": "/node/65",
+      "source": "/node/65{/}?",
       "destination": "/services/cosmetic/",
       "statusCode": 301
     },
     {
-      "source": "/node/19",
+      "source": "/node/19{/}?",
       "destination": "/services/restorative/cerec-one-visit-crowns/",
       "statusCode": 301
     },
     {
-      "source": "/node/66",
+      "source": "/node/66{/}?",
       "destination": "/services/restorative/root-canal-treatment/",
       "statusCode": 301
     },
     {
-      "source": "/node/70",
+      "source": "/node/70{/}?",
       "destination": "/services/general/grinding-clenching-tmj/",
       "statusCode": 301
     },
     {
-      "source": "/node/67",
+      "source": "/node/67{/}?",
       "destination": "/services/general/extractions/",
       "statusCode": 301
     },
     {
-      "source": "/node/71",
+      "source": "/node/71{/}?",
       "destination": "/services/general/dental-emergencies/",
       "statusCode": 301
     },
     {
-      "source": "/node/:path*",
+      "source": "/portfolio{/}?",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/smile-gallery{/}?",
       "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/history-lyneham-dental-care{/}?",
+      "destination": "/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/retired-team-members{/}?",
+      "destination": "/our-team/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/your-safety-our-first-priority{/}?",
+      "destination": "/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/important-information-lyneham-dental-care{/}?",
+      "destination": "/patient-information/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news{/}?",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/:path(.*)",
+      "destination": "/blog/",
       "statusCode": 301
     },
     {
@@ -122,24 +156,59 @@
       "statusCode": 301
     },
     {
-      "source": "/portfolio",
-      "destination": "/services/",
-      "statusCode": 301
-    },
-    {
-      "source": "/news",
-      "destination": "/blog/",
-      "statusCode": 301
-    },
-    {
-      "source": "/news/:path*",
-      "destination": "/blog/",
-      "statusCode": 301
-    },
-    {
-      "source": "/smile-gallery",
+      "source": "/node{/}?",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/node/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tags/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/taxonomy/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/user{/}?",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/user/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comment/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/search{/}?",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/search/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sites/default/files/:path(.*)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!api/|\\.well-known/)(?:[^/]+/)*[^/.]+)",
+      "destination": "/:path/",
+      "statusCode": 308
     }
   ],
   "headers": [
@@ -161,6 +230,14 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com https://tagmanager.google.com https://*.google-analytics.com https://connect.facebook.net https://vercel.live; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://www.facebook.com https://connect.facebook.net https://vercel.live wss://ws-us3.pusher.com; frame-src https://bookings.zavy360.com https://www.google.com https://maps.google.com https://www.googletagmanager.com https://td.doubleclick.net https://www.facebook.com https://vercel.live; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
         }
       ]
     },
