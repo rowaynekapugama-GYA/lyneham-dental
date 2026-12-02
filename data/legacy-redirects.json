@@ -205,6 +205,11 @@
       "from": "/sites/default/files/:path(.*)",
       "to": "/",
       "pattern": true
+    },
+    {
+      "from": "/about",
+      "to": "/about-us/",
+      "pattern": false
     }
   ]
 }

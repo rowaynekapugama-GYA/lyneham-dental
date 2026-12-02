@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.1 (2 December 2026): /about redirect
+
+Same repo, an update. Built from main at d309781 (v2.0.0), the day the site went live on lynehamdentalcare.com.au.
+
+- `/about` and `/about/` now go straight to `/about-us/` in one 301 (new entry in `data/legacy-redirects.json`). Before, `/about` went to `/about/`, which was a 404.
+- No other changes. The other 41 old-address rules were checked and each lands on a real page.
+
 ## v2.0.0 (1 December 2026): the client dashboard
 
 Built from main at b6463ad (v1.8.0). Same repo (`rowaynekapugama-GYA/lyneham-dental`), an update, not a new one.

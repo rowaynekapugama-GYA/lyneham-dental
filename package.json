@@ -1,6 +1,6 @@
 {
   "name": "lyneham-dental",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Lyneham Dental Care website (static pages) with the GYA client dashboard at /admin.",
   "private": true,
   "type": "module",
