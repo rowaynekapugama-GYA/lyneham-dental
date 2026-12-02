@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0.2 (2 December 2026): enquiry copies (CC)
+
+Same repo, an update. Built from main at c61ae81 (v2.0.1).
+
+- Enquiry emails now go **To** admin@lynehamdentalcare.com.au with a **CC** to rowayne@gyaclients.com. The contact form relay (`src/app/api/enquiry/route.ts`) sends SMTP2GO a `cc` list alongside To, the sender, subject, both bodies and the Reply-To header.
+- To and CC are each worked out in the same order (`src/lib/recipients.ts`): Site Settings (GYA only), then the variables `ENQUIRY_TO` / `ENQUIRY_CC` (new), then the defaults. The default To is now admin@lynehamdentalcare.com.au only; the default CC is rowayne@gyaclients.com.
+- Invalid addresses are skipped, duplicates dropped, and anyone already in To is taken out of CC. With the current `ENQUIRY_TO` (admin@ and rowayne@) nothing changes until that variable is set to admin@ only.
+- A 200 from SMTP2GO that reports nothing sent is still treated as a failure (the form's error, the enquiry saved as "failed"); a partial failure is logged by count. No names, details or addresses in the logs.
+- Site Settings, GYA only: new field **Enquiry copies (CC)** next to Enquiry recipients, checked when saved. Database migration `20261202_060956_enquiry_cc` adds the column with `IF NOT EXISTS` (it runs by itself in the next build).
+- Tested against a mock SMTP2GO: `tools/qa/enquiry_recipients_test.py`, 16 of 16.
+- No other changes.
+
 ## v2.0.1 (2 December 2026): /about redirect
 
 Same repo, an update. Built from main at d309781 (v2.0.0), the day the site went live on lynehamdentalcare.com.au.

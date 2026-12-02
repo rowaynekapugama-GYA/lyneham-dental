@@ -63,7 +63,16 @@ Plus the site's existing SMTP2GO variables, unchanged:
 |---|---|
 | `SMTP2GO_API_KEY` | The practice's own SMTP2GO API key (contact form) |
 | `SENDER_EMAIL` | `Lyneham Dental Care <website@lynehamdentalcare.com.au>`, on a domain verified in SMTP2GO |
-| `ENQUIRY_TO` | Comma-separated recipients, for example `admin@lynehamdentalcare.com.au,<SmileOx intake address>,rowayne@gyaclients.com`. If empty, enquiries go to admin@lynehamdentalcare.com.au and rowayne@gyaclients.com. Site Settings, Enquiry recipients (GYA only) takes priority when filled in. |
+| `ENQUIRY_TO` | Who the enquiry emails go to (To), comma separated. From 2.0.2 this should be `admin@lynehamdentalcare.com.au` only. If empty, To is admin@lynehamdentalcare.com.au. |
+| `ENQUIRY_CC` | Who gets a copy (CC), comma separated, new in 2.0.2. Optional: if empty, CC is rowayne@gyaclients.com. |
+
+Who gets each enquiry email (since v2.0.2, `src/lib/recipients.ts`). To and CC are each taken from the first of these that has at least one valid address:
+
+1. Site Settings (GYA only): **Enquiry recipients** for To, **Enquiry copies (CC)** for CC;
+2. the variables `ENQUIRY_TO` and `ENQUIRY_CC`;
+3. the built-in defaults: To `admin@lynehamdentalcare.com.au`, CC `rowayne@gyaclients.com`.
+
+Invalid addresses are skipped (the log says how many, never which), duplicates are dropped, and anyone already in To is taken out of CC, so nobody gets two copies. With the old `ENQUIRY_TO` (admin@ and rowayne@) both stay on To and the CC is empty; change `ENQUIRY_TO` to admin@ only to move rowayne@ to CC. If SMTP2GO answers but reports that nothing was sent, the form shows its error and the enquiry is saved in the dashboard as "failed"; if only some addresses failed, the email counts as sent and the log notes how many failed.
 
 Notes:
 - The Neon store is created from Vercel (Storage, Create, Neon, region **Sydney, ap-southeast-2**) and connected to the project; it adds `DATABASE_URL` (and `POSTGRES_URL`, also accepted).

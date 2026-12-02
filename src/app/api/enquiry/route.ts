@@ -4,17 +4,19 @@
  *
  *   SMTP2GO_API_KEY  required
  *   SENDER_EMAIL     a from-address on an SMTP2GO-verified domain, e.g. "Lyneham Dental Care <website@lynehamdentalcare.com.au>"
- *   ENQUIRY_TO       comma-separated recipients; falls back to the list below
+ *   ENQUIRY_TO       comma-separated recipients (To)
+ *   ENQUIRY_CC       comma-separated copies (CC), new in 2.0.2
  *
- * New in 2.0.0: every submission is also saved to the dashboard's Enquiries with its form name, and the
- * recipients can be set in Site Settings (GYA only). Order: Site Settings, then ENQUIRY_TO, then the list below.
- * Nothing that was submitted is ever written to the logs.
+ * New in 2.0.0: every submission is also saved to the dashboard's Enquiries with its form name.
+ * New in 2.0.2: To and CC each come from Site Settings (GYA only), then the variable, then the default
+ * (To admin@lynehamdentalcare.com.au, CC rowayne@gyaclients.com); invalid addresses are skipped and anyone
+ * already in To is taken out of CC (src/lib/recipients.ts).
+ * Nothing that was submitted, and no address, is ever written to the logs.
  */
 import { logEnquiry, savedRecipients } from '@/lib/enquiries'
+import { resolveRecipients } from '@/lib/recipients'
 
 export const dynamic = 'force-dynamic'
-
-const FALLBACK_TO = ['admin@lynehamdentalcare.com.au', 'rowayne@gyaclients.com']
 
 const clean = (v: unknown, max: number) => String(v == null ? '' : v).replace(/[\r\n]+/g, ' ').trim().slice(0, max)
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] as string)
@@ -59,8 +61,11 @@ export async function POST(req: Request) {
     await logEnquiry({ ...record, emailStatus: 'not-configured' })
     return json(500, { ok: false, error: 'Email is not configured.' })
   }
-  const fromSettings = await savedRecipients()
-  const to = (fromSettings.length ? fromSettings : process.env.ENQUIRY_TO ? process.env.ENQUIRY_TO.split(',') : FALLBACK_TO).map((s) => s.trim()).filter(Boolean)
+  const saved = await savedRecipients()
+  const { to, cc, toFrom, ccFrom, skipped } = resolveRecipients({
+    settingsTo: saved.to, settingsCc: saved.cc, envTo: process.env.ENQUIRY_TO, envCc: process.env.ENQUIRY_CC,
+  })
+  if (skipped) console.error(`Enquiry recipients: ${skipped} invalid address(es) skipped (check Site Settings, ENQUIRY_TO and ENQUIRY_CC)`)
   const sender = process.env.SENDER_EMAIL || 'Lyneham Dental Care <website@lynehamdentalcare.com.au>'
 
   const rows: [string, string][] = [['Name', name], ['Phone', phone], ['Email', email], ['Preferred contact', method], ['Message', message || '(none)'], ['Sent from', page || '/contact/']]
@@ -73,15 +78,19 @@ export async function POST(req: Request) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        api_key: key, to, sender,
+        api_key: key, to, ...(cc.length ? { cc } : {}), sender,
         subject: `Website enquiry from ${name}`,
         text_body: text, html_body: html,
         custom_headers: [{ header: 'Reply-To', value: email }],
       }),
     })
-    const j = (await r.json().catch(() => ({}))) as { data?: { succeeded?: number } }
-    const ok = r.ok && !!j?.data && (j.data.succeeded ?? 0) > 0
-    if (!ok) console.error(`Enquiry email not accepted by SMTP2GO (status ${r.status})`)
+    // SMTP2GO can answer 200 and still report that nothing (or not everyone) was sent: check the counts
+    const j = (await r.json().catch(() => ({}))) as { data?: { succeeded?: number; failed?: number } }
+    const succeeded = Number(j?.data?.succeeded ?? 0)
+    const failed = Number(j?.data?.failed ?? 0)
+    const ok = r.ok && succeeded > 0
+    if (!ok) console.error(`Enquiry email not accepted by SMTP2GO (status ${r.status}, ${succeeded} sent, ${failed} failed; To from ${toFrom}, CC from ${ccFrom})`)
+    else if (failed > 0) console.error(`Enquiry email: SMTP2GO sent ${succeeded} and could not send ${failed} (To from ${toFrom}, CC from ${ccFrom})`)
     await logEnquiry({ ...record, emailStatus: ok ? 'sent' : 'failed' })
     return json(ok ? 200 : 502, { ok })
   } catch {

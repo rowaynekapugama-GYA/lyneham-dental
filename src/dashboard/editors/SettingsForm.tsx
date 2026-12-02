@@ -17,15 +17,17 @@ type Settings = {
 };
 
 /** Only settings the website actually shows. Each one says where it appears. */
-export function SettingsForm({ initial, recipients, isAdmin }: { initial: Settings; recipients: string | null; isAdmin: boolean }) {
+export function SettingsForm({ initial, recipients, copies, isAdmin }: { initial: Settings; recipients: string | null; copies: string | null; isAdmin: boolean }) {
   const toast = useToast();
   const [s, setS] = useState<Settings>(initial);
   const [saved, setSaved] = useState<Settings>(initial);
   const [rec, setRec] = useState(recipients || '');
   const [savedRec, setSavedRec] = useState(recipients || '');
+  const [cc, setCc] = useState(copies || '');
+  const [savedCc, setSavedCc] = useState(copies || '');
   const [busy, setBusy] = useState(false);
   const [pick, setPick] = useState(false);
-  const dirty = useMemo(() => JSON.stringify(s) !== JSON.stringify(saved) || rec !== savedRec, [s, saved, rec, savedRec]);
+  const dirty = useMemo(() => JSON.stringify(s) !== JSON.stringify(saved) || rec !== savedRec || cc !== savedCc, [s, saved, rec, savedRec, cc, savedCc]);
   useEffect(() => {
     setDirty(dirty);
     const warn = (e: BeforeUnloadEvent) => {
@@ -42,12 +44,14 @@ export function SettingsForm({ initial, recipients, isAdmin }: { initial: Settin
   const save = async () => {
     setBusy(true);
     try {
-      const r = await api.patch('/api/dashboard/settings', { settings: s, enquiryRecipients: isAdmin ? rec : undefined });
+      const r = await api.patch('/api/dashboard/settings', { settings: s, enquiryRecipients: isAdmin ? rec : undefined, enquiryCc: isAdmin ? cc : undefined });
       setS(r.settings);
       setSaved(r.settings);
       if (isAdmin) {
         setRec(r.enquiryRecipients || '');
         setSavedRec(r.enquiryRecipients || '');
+        setCc(r.enquiryCc || '');
+        setSavedCc(r.enquiryCc || '');
       }
       toast('Saved. Click Publish website on the dashboard to update every page.', 'success');
     } catch (e) {
@@ -148,7 +152,10 @@ export function SettingsForm({ initial, recipients, isAdmin }: { initial: Settin
           <h2>GYA only</h2>
           <TextArea label="Map embed address" value={s.mapEmbed} onChange={(mapEmbed) => setS({ ...s, mapEmbed })} rows={2} help="The Google map on the contact page (the address of the embed, not the whole iframe)." />
           <TextInput label="Google Tag Manager container ID" value={s.tracking.gtmId} onChange={(gtmId) => setS({ ...s, tracking: { gtmId } })} placeholder="GTM-XXXXXXX" help="Empty loads no tracking at all. GA4 and the Meta Pixel are added inside Tag Manager. Never loads in the dashboard." />
-          <TextInput label="Enquiry recipients" value={rec} onChange={setRec} help="Comma separated. Empty uses ENQUIRY_TO in Vercel, then admin@lynehamdentalcare.com.au and rowayne@gyaclients.com." />
+          <div className="d-row">
+            <TextInput label="Enquiry recipients" value={rec} onChange={setRec} help="Who the enquiry emails go to (To), comma separated. Empty uses ENQUIRY_TO in Vercel, then admin@lynehamdentalcare.com.au." />
+            <TextInput label="Enquiry copies (CC)" value={cc} onChange={setCc} help="Copied on every enquiry (CC), comma separated. Empty uses ENQUIRY_CC in Vercel, then rowayne@gyaclients.com. Anyone already in To is left out." />
+          </div>
           <div className="d-row">
             <TextInput label="Google Maps place number (CID)" value={s.mapCid} onChange={(mapCid) => setS({ ...s, mapCid })} help="For the practice's details given to Google." />
             <TextInput label="Area served" value={s.areaServed} onChange={(areaServed) => setS({ ...s, areaServed })} help="For the practice's details given to Google." />

@@ -26,14 +26,14 @@ export async function logEnquiry(data: EnquiryRecord): Promise<void> {
   }
 }
 
-/** Recipients set in Site Settings (GYA only), if any. */
-export async function savedRecipients(): Promise<string[]> {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return []
+/** Enquiry recipients and copies (CC) set in Site Settings (GYA only), as typed; blank when not set. */
+export async function savedRecipients(): Promise<{ to: string; cc: string }> {
+  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return { to: '', cc: '' }
   try {
     const payload = await getPayload({ config })
-    const g = (await payload.findGlobal({ slug: 'site-settings', overrideAccess: true, depth: 0 })) as { enquiryRecipients?: string }
-    return String(g?.enquiryRecipients || '').split(',').map((s) => s.trim()).filter((s) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s))
+    const g = (await payload.findGlobal({ slug: 'site-settings', overrideAccess: true, depth: 0 })) as { enquiryRecipients?: string; enquiryCc?: string }
+    return { to: String(g?.enquiryRecipients || ''), cc: String(g?.enquiryCc || '') }
   } catch {
-    return []
+    return { to: '', cc: '' }
   }
 }

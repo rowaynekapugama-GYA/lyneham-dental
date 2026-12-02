@@ -1,11 +1,12 @@
 /**
  * Save Site Settings. Practice staff (editors) can change the practice details, hours, links and the default
  * share image; the GYA-only parts (map embed, Tag Manager, hiding the whole site from Google, Google business
- * details and enquiry recipients) are kept as they were unless an admin sends them.
+ * details, enquiry recipients and copies) are kept as they were unless an admin sends them.
  */
 import { json, sameOrigin, signedIn } from '@/dashboard/lib/routeAuth'
 import { repoContent } from '@/dashboard/lib/content'
 import { cleanHref, cleanText } from '@/cms/sanitize'
+import { validEmail } from '@/lib/recipients'
 import type { HoursDay, Settings } from '@/render/types'
 
 export const dynamic = 'force-dynamic'
@@ -21,7 +22,7 @@ export async function PATCH(req: Request) {
   if (auth instanceof Response) return auth
   const { payload, user } = auth
   const admin = user.role === 'admin'
-  let body: { settings?: Partial<Settings>; enquiryRecipients?: string } = {}
+  let body: { settings?: Partial<Settings>; enquiryRecipients?: string; enquiryCc?: string } = {}
   try { body = await req.json() } catch { return json(400, { error: 'That did not arrive properly. Please try again.' }) }
   const g = (await payload.findGlobal({ slug: 'site-settings', overrideAccess: true, depth: 0 })) as Record<string, any>
   const prev: Settings = g?.model ? JSON.parse(g.model) : repoContent().settings
@@ -80,12 +81,18 @@ export async function PATCH(req: Request) {
   }
   const data: Record<string, unknown> = {}
   if (JSON.stringify(settings) !== JSON.stringify(prev)) data.model = JSON.stringify(settings)
-  if (admin && typeof body.enquiryRecipients === 'string') {
-    const list = body.enquiryRecipients.split(',').map((s) => s.trim()).filter(Boolean)
-    const bad = list.filter((s) => !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s))
-    if (bad.length) return json(400, { error: `Please check these addresses: ${bad.join(', ')}` })
-    if (list.join(', ') !== (g?.enquiryRecipients || '')) data.enquiryRecipients = list.join(', ')
+  // GYA only: who gets the enquiry emails (To) and the copies (CC). Blank falls back to ENQUIRY_TO / ENQUIRY_CC.
+  for (const [field, label] of [['enquiryRecipients', 'Enquiry recipients'], ['enquiryCc', 'Enquiry copies (CC)']] as const) {
+    if (!admin || typeof body[field] !== 'string') continue
+    const list = [...new Set(String(body[field]).split(/[,;]/).map((x) => x.trim()).filter(Boolean))]
+    const bad = list.filter((x) => !validEmail(x))
+    if (bad.length) return json(400, { error: `${label}: please check ${bad.join(', ')}` })
+    if (list.join(', ') !== (g?.[field] || '')) data[field] = list.join(', ')
   }
   if (Object.keys(data).length) await payload.updateGlobal({ slug: 'site-settings', data, overrideAccess: true })
-  return json(200, { ok: true, settings, enquiryRecipients: admin ? (data.enquiryRecipients ?? g?.enquiryRecipients ?? '') : undefined })
+  return json(200, {
+    ok: true, settings,
+    enquiryRecipients: admin ? (data.enquiryRecipients ?? g?.enquiryRecipients ?? '') : undefined,
+    enquiryCc: admin ? (data.enquiryCc ?? g?.enquiryCc ?? '') : undefined,
+  })
 }

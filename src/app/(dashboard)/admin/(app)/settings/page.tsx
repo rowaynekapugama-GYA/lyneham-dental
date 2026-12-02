@@ -17,7 +17,12 @@ export default async function Settings() {
           <p>The practice details used across the website: in the header and footer, on the contact page, in the shaded details on every page and in what Google is told about the practice. Change them once here.</p>
         </div>
       </div>
-      <SettingsForm initial={settings} recipients={user.role === 'admin' ? String(g?.enquiryRecipients || '') : null} isAdmin={user.role === 'admin'} />
+      <SettingsForm
+        initial={settings}
+        recipients={user.role === 'admin' ? String(g?.enquiryRecipients || '') : null}
+        copies={user.role === 'admin' ? String(g?.enquiryCc || '') : null}
+        isAdmin={user.role === 'admin'}
+      />
     </>
   )
 }
