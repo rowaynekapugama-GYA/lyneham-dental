@@ -23,7 +23,8 @@ Local:
 - `next.config.mjs`: HSTS, Content-Security-Policy (allows Google Fonts, the Maps embed, Zavy, GTM and GA4, the Meta Pixel), X-Content-Type-Options, Referrer-Policy, X-Frame-Options, Permissions-Policy; `X-Robots-Tag: noindex, nofollow` on `*.vercel.app` and on `/admin`, `/cms` and `/api`, which have their own CSP; CSS and JS revalidated on every visit and images cached for a day.
 - `sitemap.xml` and `robots.txt` are written at build time (`src/render/site.ts`): 40 addresses with real `lastmod` dates, `/blog/` added automatically once it has a published post; robots blocks `/api/`, `/admin/` and `/cms/`. Schema: Dentist on the homepage, contact and suburb pages; FAQPage on treatment and suburb pages; BreadcrumbList on every inner page; Article on blog posts. Open Graph image `images/og-lyneham-dental-care.jpg` (1200 x 630) and Twitter card on every page.
 - `/blog/` has no articles yet, so it is `noindex, follow` and out of the sitemap until the first post is published. See `docs/SEO-HANDOVER.md` before publishing it.
-- Google Tag Manager: Site Settings, Tag Manager container ID (GYA only). Empty means nothing loads. Never loads in the dashboard.
+- Google Tag Manager: `GTM-WWWFKFSP` (v2.0.3), set in Site Settings, Tag Manager container ID (GYA only). In the head of every page on the live domain only; never on `*.vercel.app`, previews or the dashboard. Empty means nothing loads.
+- Google Search Console verification tag (HTML tag method) in the head of every page (`src/render/tracking.ts`).
 - Online booking: every Book button goes to `/book-online/`, which embeds Zavy360. The Zavy address is Site Settings, Booking link.
 - Booking clicks push a `book_online` event to `window.dataLayer`, ready for a GTM trigger.
 - `CHANGELOG.md` lists every release, including wording removed so it can be restored later.

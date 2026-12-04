@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0.3 (4 December 2026): Search Console and Tag Manager
+
+Same repo, an update. Built from main at 7dbae0c (v2.0.2).
+
+- Google Search Console verification tag and Google Tag Manager (GTM-WWWFKFSP) on every public page of the live domain; GTM not loaded on previews or the dashboard.
+- Both tags are exactly as supplied, in the server HTML, right after the charset and viewport tags (Tag Manager first, then the verification tag): `src/render/tracking.ts`, used by `headHtml` in `src/render/page.ts`. The verification tag is on every page on every address; Tag Manager is once per page and only on lynehamdentalcare.com.au (and www).
+- How Tag Manager stays off previews: the build writes each page twice, `public/<page>` without it and `public/_live/<page>` with it. `src/middleware.ts` serves the `_live` copy only when the host is the live domain and the deployment is not a Vercel preview (the same host test as the `noindex` on `*.vercel.app`). `/_live/` is never served directly. The 404 page follows the same rule (`/site-404/live`). The dashboard, `/cms` and the page editor's preview never carry it.
+- The container ID comes from Site Settings, Tracking (GYA only). Database migration `20261204_031500_gtm_container` fills that field with GTM-WWWFKFSP only if it is empty and logs one line; a different ID already there is kept. Nothing else in Site Settings or any page changes. `content/site-settings.json` holds the same ID for a build without the database.
+- The old Tag Manager loader in `main.js` (never switched on) is removed, so there is only one snippet.
+- The Content-Security-Policy already allowed Google Tag Manager and GA4: unchanged.
+- No other changes: no wording, layout, redirects, forms or email settings.
+
 ## v2.0.2 (2 December 2026): enquiry copies (CC)
 
 Same repo, an update. Built from main at c61ae81 (v2.0.1).

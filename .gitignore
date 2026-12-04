@@ -16,3 +16,4 @@ next-env.d.ts
 /public/robots.txt
 /public/main.js
 /src/generated/
+/public/_live/

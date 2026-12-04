@@ -64,7 +64,7 @@
   "logo": "/logo.png",
   "schemaImage": "/images/hero-a.webp",
   "tracking": {
-    "gtmId": ""
+    "gtmId": "GTM-WWWFKFSP"
   },
   "hideFromGoogle": false,
   "seoDefaults": {

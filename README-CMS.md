@@ -79,7 +79,14 @@ Notes:
 - The Blob store: Storage, Create, Blob, **public**, region **Sydney (syd1)**, connected to the project; it adds `BLOB_READ_WRITE_TOKEN`.
 - `PAYLOAD_SECRET`: generate one with `openssl rand -base64 48`. Changing it later signs everyone out.
 - `PUBLISH_HOOK_URL`: Project Settings, Git, Deploy Hooks: name `Publish website`, branch `main` (production). Copy the URL into the variable. For the staging rollout below, a second hook on the `cms` branch can be used for Preview.
-- No tracking IDs are variables any more: the Tag Manager container ID moved to Site Settings (GYA only). Empty loads nothing. GA4 and the Meta Pixel are added inside Tag Manager.
+- No tracking IDs are variables any more: the Tag Manager container ID is in Site Settings (GYA only). Empty loads nothing. GA4 and the Meta Pixel are added inside Tag Manager.
+
+## Search Console and Tag Manager (since v2.0.3)
+
+- **Search Console verification tag:** in the head of every public page, in the server HTML, on every address. The value is in `src/render/tracking.ts` (`SEARCH_CONSOLE_VERIFICATION`). Keep it while Search Console uses the HTML tag method; remove it only if the property is later verified another way (for example a DNS TXT record).
+- **Google Tag Manager:** the container is **GTM-WWWFKFSP**. To change it (or empty it to switch tracking off): dashboard, **Site Settings**, Tracking, **Google Tag Manager container ID** (GYA only), Save settings, then **Publish website**. The ID must look like `GTM-ABC1234`. The snippet itself (Google's current Google tag install for a container) is in `src/render/tracking.ts`; there is no `gtag('config', ...)` line, as GA4 and the Meta Pixel are added inside Tag Manager.
+- **Where it loads:** once per page, at the top of the head, on `lynehamdentalcare.com.au` and `www` only. The build writes every page twice (`public/<page>` and `public/_live/<page>`, the second with Tag Manager); `src/middleware.ts` serves the `_live` copy when the host is the live domain and `VERCEL_ENV` is not `preview`. So `*.vercel.app`, preview deployments, `localhost`, `/admin`, `/cms` and the page editor's preview never load it. Changing the live addresses: `LIVE_HOSTS` in `src/render/tracking.ts`.
+- The `book_online` click event already goes into `window.dataLayer`, so a Tag Manager trigger on that custom event picks up booking clicks.
 
 ## Rollout
 

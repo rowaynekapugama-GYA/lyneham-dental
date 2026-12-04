@@ -3,13 +3,17 @@
  * site in public/ (every page as <address>/index.html, the 404 page, sitemap.xml, robots.txt, main.js),
  * plus src/generated/site-routes.json for the middleware.
  */
-import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, rmSync, readFileSync, statSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { loadContent } from '../src/content/load'
-import { renderSite, siteRoutes } from '../src/render/site'
+import { hasLiveCopies, renderSite, siteRoutes } from '../src/render/site'
+import { LIVE_DIR } from '../src/render/tracking'
 
 const root = process.cwd()
 const content = loadContent()
+// a previous render's live-domain copies go first, so a page removed in the dashboard (or an emptied
+// Tag Manager field) leaves nothing behind
+rmSync(path.join(root, 'public', LIVE_DIR), { recursive: true, force: true })
 const files = renderSite(content, { mainJsSource: readFileSync(path.join(root, 'src/site/main.js'), 'utf8') })
 for (const [rel, body] of files) {
   const out = path.join(root, 'public', rel)
@@ -28,7 +32,8 @@ const walk = (dir: string) => {
 walk(path.join(root, 'public'))
 statics.push('/404.html')
 statics.sort()
-const routes = { routes: siteRoutes(content), files: statics, redirects: (content.redirects || []).filter((r) => r.from && r.to) }
+// live: public/_live/ holds the pages with Tag Manager, served by src/middleware.ts on the live domain only
+const routes = { routes: siteRoutes(content), files: statics, live: hasLiveCopies(content), redirects: (content.redirects || []).filter((r) => r.from && r.to) }
 mkdirSync(path.join(root, 'src/generated'), { recursive: true })
 writeFileSync(path.join(root, 'src/generated/site-routes.json'), JSON.stringify(routes, null, 2) + '\n')
-console.log(`rendered ${files.size} files (${routes.routes.length} pages and posts)`)
+console.log(`rendered ${files.size} files (${routes.routes.length} pages and posts${routes.live ? ', plus the live-domain copies with Tag Manager' : ', no Tag Manager container set'})`)

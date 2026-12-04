@@ -8,7 +8,7 @@
  *   mode    edit (marks and the in-page editor script) | view (exactly as visitors will see it)
  *
  * Everything is checked the same way as a save (src/cms/pageSave.ts) before it is drawn. Never cached, never
- * indexed, and Tag Manager never loads here (main.js skips /admin).
+ * indexed, and Tag Manager never loads here (only the live-domain copies of the pages carry it).
  */
 import { getPayload } from 'payload'
 import config from '@payload-config'

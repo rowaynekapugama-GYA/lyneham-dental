@@ -7,9 +7,6 @@
 var SITE = {
   // Every "Book an appointment" button goes to /book-online/, which embeds Zavy.
   BOOKING_URL: '/book-online/',
-  // Google Tag Manager container ID. Set in the dashboard: Site Settings, Tracking (GYA only).
-  // The build writes it here; empty means off and no tag loads.
-  GTM_ID: '',
   PHONE: '02 6249 1785',
   TEL: 'tel:0262491785',
   // Smile Gallery is designed but switched off until there are consented cases.
@@ -22,15 +19,7 @@ var SITE = {
   doc.classList.remove('no-js');
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Google Tag Manager: loads only when SITE.GTM_ID holds a container ID, and never in the dashboard or its editor */
-  if (/^GTM-[A-Z0-9]+$/.test(SITE.GTM_ID) && !/^\/(admin|cms)(\/|$)/.test(location.pathname)) {
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-    var gtm = document.createElement('script');
-    gtm.async = true;
-    gtm.src = 'https://www.googletagmanager.com/gtm.js?id=' + SITE.GTM_ID;
-    document.head.appendChild(gtm);
-  }
+  /* Google Tag Manager is in the head of the live-domain pages (src/render/tracking.ts), not loaded from here */
 
   /* Booking links: one setting feeds every button */
   document.querySelectorAll('[data-book]').forEach(function (a) { a.setAttribute('href', SITE.BOOKING_URL); });

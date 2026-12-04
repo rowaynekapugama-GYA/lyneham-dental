@@ -523,9 +523,10 @@ with sync_playwright() as p:
     check('editor: import API refused', rr['status'] == 403, str(rr['status']))
     ep.goto(BASE + '/admin/settings')
     check('editor: GYA-only settings hidden', ep.locator('text=GYA only').count() == 0 and ep.locator('text=Tag Manager').count() == 0)
+    gtm_before = json.loads(api(pg, 'GET', '/api/globals/site-settings?depth=0')['json']['model'])['tracking']['gtmId']
     rr = api(ep, 'PATCH', '/api/dashboard/settings', {'settings': {'tracking': {'gtmId': 'GTM-EVIL1'}, 'hideFromGoogle': True}})
     g = json.loads(api(pg, 'GET', '/api/globals/site-settings?depth=0')['json']['model'])
-    check('editor: GYA-only settings cannot be changed through the API', g['tracking']['gtmId'] == '' and g['hideFromGoogle'] is False)
+    check('editor: GYA-only settings cannot be changed through the API', g['tracking']['gtmId'] == gtm_before != 'GTM-EVIL1' and g['hideFromGoogle'] is False)
     ep.goto(BASE + '/admin/pages/home')
     wait_canvas(ep)
     ep.click('.v-tabs button:has-text("SEO")')

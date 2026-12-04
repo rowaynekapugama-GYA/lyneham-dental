@@ -2,6 +2,7 @@
 import type { Content } from './types'
 import { makeCtx, renderPage, renderPostPage } from './page'
 import { livePosts, postUrl } from './posts'
+import { LIVE_DIR, validGtmId } from './tracking'
 import { ORIGIN } from './util'
 
 /** Where a page is written: /about-us/ -> about-us/index.html, the 404 page -> 404.html */
@@ -54,23 +55,30 @@ export function robotsTxt(content: Content): string {
   return `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /cms/\n\nSitemap: ${ORIGIN}/sitemap.xml\n`
 }
 
-/** main.js with the Tag Manager container and phone number from Site Settings (empty container: nothing loads). */
+/** main.js with the phone number from Site Settings. (Tag Manager is in the head of the live-domain pages, not here.) */
 export function mainJs(source: string, content: Content): string {
-  const id = String(content.settings.tracking?.gtmId || '').trim().toUpperCase()
-  const safe = /^GTM-[A-Z0-9]+$/.test(id) ? id : ''
   const phone = String(content.settings.phone || '').replace(/[^\d +()]/g, '')
   return source
-    .replace("GTM_ID: '',", `GTM_ID: '${safe}',`)
     .replace(/PHONE: '[^']*',/, `PHONE: '${phone}',`)
     .replace(/TEL: 'tel:[^']*',/, `TEL: 'tel:${phone.replace(/[^\d+]/g, '')}',`)
 }
 
+/** Is there a valid Tag Manager container in Site Settings (so the live-domain copies are written)? */
+export const hasLiveCopies = (content: Content) => validGtmId(content.settings.tracking?.gtmId) !== ''
+
+/**
+ * Every page twice when Site Settings has a Tag Manager container: public/<page> (previews, *.vercel.app) and
+ * public/_live/<page> (lynehamdentalcare.com.au, with Tag Manager in the head). See src/render/tracking.ts.
+ */
 export function renderSite(input: Content, opts: { media?: Map<string, string>; mainJsSource?: string } = {}): Map<string, string> {
   const content = withBlogState(input)
-  const ctx = makeCtx(content, { media: opts.media })
   const out = new Map<string, string>()
-  for (const pg of content.pages) out.set(fileFor(pg.route), renderPage(pg, ctx))
-  for (const p of livePosts(content.posts)) out.set(`blog/${p.slug}/index.html`, renderPostPage(p, ctx))
+  const variants: [string, boolean][] = hasLiveCopies(content) ? [['', false], [LIVE_DIR + '/', true]] : [['', false]]
+  for (const [dir, tracking] of variants) {
+    const ctx = makeCtx(content, { media: opts.media, tracking })
+    for (const pg of content.pages) out.set(dir + fileFor(pg.route), renderPage(pg, ctx))
+    for (const p of livePosts(content.posts)) out.set(`${dir}blog/${p.slug}/index.html`, renderPostPage(p, ctx))
+  }
   out.set('sitemap.xml', sitemapXml(content))
   out.set('robots.txt', robotsTxt(content))
   if (opts.mainJsSource) out.set('main.js', mainJs(opts.mainJsSource, content))

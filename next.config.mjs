@@ -40,6 +40,7 @@ const nextConfig = {
     '/admin/**/*': ['./content/**/*'],
     '/api/dashboard/**/*': ['./content/**/*'],
     '/site-404': ['./public/404.html'],
+    '/site-404/live': ['./public/404.html', './public/_live/404.html'],
   },
   async headers() {
     return [

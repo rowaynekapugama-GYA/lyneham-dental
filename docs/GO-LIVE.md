@@ -13,7 +13,7 @@ GYA does the switch. Nothing has been changed at the registrar, the DNS host or 
 1. **The DNS host login** (or the person who manages it). We don't know yet whether it is Agileware, the registrar or someone else: `bash docs/check-golive.sh dns` names it (the `NS` lines and the whois registrar).
 2. **Where email is hosted** for admin@lynehamdentalcare.com.au. The `MX` lines from the same check show it. See the warning in section 1.
 3. **SMTP2GO access** for the practice's account, to verify the domain for the form's From address (section 3, step 2).
-4. **The GTM container ID** from our team, when it is ready (section 6).
+4. **The GTM container ID** from our team: done in v2.0.3, `GTM-WWWFKFSP` (section 6).
 5. **Google Search Console and Google Business Profile access** for the practice.
 6. **A launch time outside clinic hours** (the practice is open Monday to Friday, 8.30am to 5.30pm), agreed with Dr Huang.
 
@@ -144,7 +144,7 @@ If MX points at Microsoft 365 (`*.mail.protection.outlook.com`), Google (`*.goog
     - use URL Inspection to request indexing of the homepage, `/services/`, `/services/general/dental-emergencies/`, `/services/restorative/cerec-one-visit-crowns/`, `/services/preventative/check-up-and-clean/` and `/contact/`.
 12. **Bing Webmaster Tools:** import the site from Search Console.
 13. **Google Business Profile:** website link `https://lynehamdentalcare.com.au/`, and appointment link `https://lynehamdentalcare.com.au/book-online/`.
-14. **GTM:** once our team has the container ID, enter it in the dashboard: Site Settings, Tag Manager container ID (GYA only), Save settings, Publish website (section 6).
+14. **GTM:** done in v2.0.3. `GTM-WWWFKFSP` is in Site Settings and loads on the live domain only (section 6). In Tag Assistant, confirm the container connects on `https://lynehamdentalcare.com.au/`.
 14a. **The dashboard on the domain:** change `NEXT_PUBLIC_SERVER_URL` (Production) to `https://lynehamdentalcare.com.au`, redeploy, sign in at `https://lynehamdentalcare.com.au/admin` and check a page opens in the editor. Tell the practice their dashboard address and send them `docs/HOW-TO-UPDATE.md`.
 
 ### For two weeks
@@ -170,7 +170,14 @@ How it works since v2.0.0: `src/middleware.ts` checks the old-site addresses fir
 
 ## 6. Tracking
 
-Dashboard, Site Settings, **Tag Manager container ID** (GYA only). Empty means off: no tag loads. Enter the container ID (for example `GTM-ABC1234`), Save settings, Publish website: the build writes it into `main.js` and GTM loads on every public page, never in the dashboard. The existing `book_online` click event already goes into `window.dataLayer`, so a GTM trigger on the custom event `book_online` picks it up. GA4 and the Meta Pixel are added inside Tag Manager. The Content-Security-Policy already allows Google Tag Manager, GA4 and the Meta Pixel.
+**Status: done (v2.0.3).** Search Console verification tag (HTML tag method) on every public page, and Google Tag Manager `GTM-WWWFKFSP` at the top of the head of every public page on `lynehamdentalcare.com.au` and `www` only: never on `*.vercel.app`, previews, the dashboard or the editor preview. How it works and how to change it: README-CMS.md, "Search Console and Tag Manager".
+
+- [x] Search Console verification tag in the head of every page (server HTML).
+- [x] Tag Manager `GTM-WWWFKFSP`, once per page, live domain only.
+- [ ] Search Console: Verify (HTML tag method), then submit `https://lynehamdentalcare.com.au/sitemap.xml`.
+- [ ] Tag Assistant: `GTM-WWWFKFSP` connects. The container is empty until tags (GA4, Meta Pixel) are added and published in Tag Manager.
+
+Dashboard, Site Settings, **Tag Manager container ID** (GYA only). Empty means off: no tag loads. Change the container ID (for example `GTM-ABC1234`), Save settings, Publish website: the build puts it in the head of the live-domain pages. The existing `book_online` click event already goes into `window.dataLayer`, so a GTM trigger on the custom event `book_online` picks it up. GA4 and the Meta Pixel are added inside Tag Manager. The Content-Security-Policy already allows Google Tag Manager, GA4 and the Meta Pixel.
 
 ## 7. Security headers (production)
 

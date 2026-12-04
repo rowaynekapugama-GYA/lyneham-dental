@@ -151,7 +151,7 @@ export function SettingsForm({ initial, recipients, copies, isAdmin }: { initial
         <div className="d-card" style={{ borderColor: 'var(--d-cyan)' }}>
           <h2>GYA only</h2>
           <TextArea label="Map embed address" value={s.mapEmbed} onChange={(mapEmbed) => setS({ ...s, mapEmbed })} rows={2} help="The Google map on the contact page (the address of the embed, not the whole iframe)." />
-          <TextInput label="Google Tag Manager container ID" value={s.tracking.gtmId} onChange={(gtmId) => setS({ ...s, tracking: { gtmId } })} placeholder="GTM-XXXXXXX" help="Empty loads no tracking at all. GA4 and the Meta Pixel are added inside Tag Manager. Never loads in the dashboard." />
+          <TextInput label="Google Tag Manager container ID" value={s.tracking.gtmId} onChange={(gtmId) => setS({ ...s, tracking: { gtmId } })} placeholder="GTM-XXXXXXX" help="Loads at the top of every page on lynehamdentalcare.com.au only, after Publish website; never on vercel.app or preview addresses, or in the dashboard. Empty loads no tracking at all. GA4 and the Meta Pixel are added inside Tag Manager." />
           <div className="d-row">
             <TextInput label="Enquiry recipients" value={rec} onChange={setRec} help="Who the enquiry emails go to (To), comma separated. Empty uses ENQUIRY_TO in Vercel, then admin@lynehamdentalcare.com.au." />
             <TextInput label="Enquiry copies (CC)" value={cc} onChange={setCc} help="Copied on every enquiry (CC), comma separated. Empty uses ENQUIRY_CC in Vercel, then rowayne@gyaclients.com. Anyone already in To is left out." />

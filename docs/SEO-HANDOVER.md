@@ -165,5 +165,5 @@ Inbound links to these posts can't be measured from here; check Search Console's
 1. Search Console Domain property (TXT record), submit the sitemap, request indexing of the homepage and main service pages.
 2. Bing Webmaster Tools: import from Search Console.
 3. Google Business Profile: website `https://lynehamdentalcare.com.au/`, appointment link `/book-online/`. Hours, phone and address on the profile should match the site: Monday to Friday 8.30am to 5.30pm, 02 6249 1785, 45 Hall Street, Lyneham ACT 2602 (healthdirect's listing matches; the profile itself couldn't be checked from here).
-4. GTM and GA4: set `GTM_ID` in `main.js`. The `book_online` dataLayer event is ready for a GA4 conversion.
+4. GTM and GA4: done in v2.0.3, Tag Manager `GTM-WWWFKFSP` on the live domain and the Search Console verification tag on every page (README-CMS.md, "Search Console and Tag Manager"). Add GA4 inside Tag Manager; the `book_online` dataLayer event is ready for a GA4 conversion.
 5. Two weeks of 404 watching (Vercel logs, Search Console), adding redirects as needed.

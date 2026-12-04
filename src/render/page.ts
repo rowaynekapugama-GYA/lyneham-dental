@@ -8,6 +8,7 @@
  * data-edit-section, data-edit-note and the shaded Site Settings chips). stripEditMarks() takes them out again,
  * and the result must equal the public page byte for byte (npm run qa:editor).
  */
+import { gtmTag, validGtmId, verificationTag } from './tracking'
 import type { Content, FieldValue, Page, Post, Section, TemplateDef } from './types'
 import { dentistNode, siteTokens, siteTokensPlain, TOKEN_LABELS } from './settings'
 import { abs, attr, esc, ORIGIN, plainText, pyJson1, unescapeHtml } from './util'
@@ -25,15 +26,18 @@ export interface RenderCtx {
   plainTokens: Record<string, string>
   media: Map<string, string>
   edit?: EditCtx
+  /** true: the live-domain copy, with Tag Manager in the head (never in the dashboard) */
+  tracking?: boolean
 }
 
-export function makeCtx(content: Content, opts: { edit?: boolean; editSections?: boolean; media?: Map<string, string> } = {}): RenderCtx {
+export function makeCtx(content: Content, opts: { edit?: boolean; editSections?: boolean; media?: Map<string, string>; tracking?: boolean } = {}): RenderCtx {
   return {
     content,
     tokens: siteTokens(content.settings),
     plainTokens: siteTokensPlain(content.settings),
     media: opts.media || new Map(),
     edit: opts.edit ? { on: true, sections: opts.editSections !== false } : undefined,
+    tracking: !!opts.tracking && !opts.edit,
   }
 }
 
@@ -285,7 +289,9 @@ export function seoFor(page: Page, ctx: RenderCtx): SeoValues {
 
 export function headHtml(seo: SeoValues, extra: string, schema: string, ctx: RenderCtx): string {
   const ch = ctx.content.chrome
-  return ch.headTop +
+  const gtm = ctx.tracking ? validGtmId(ctx.content.settings.tracking?.gtmId) : ''
+  // right after the charset and viewport tags: Tag Manager (live domain only), then the Search Console tag
+  return ch.headTop + (gtm ? gtmTag(gtm) : '') + verificationTag() +
     `<title>${seo.title.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</title>\n` +
     `<meta name="description" content="${esc(seo.description)}">\n` +
     (seo.robots ? `<meta name="robots" content="${esc(seo.robots)}">\n` : '') +
